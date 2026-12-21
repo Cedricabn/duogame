@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <meta name="theme-color" content="#FBF2F1">
 <meta name="csrf-token" content="{{ csrf_token() }}">
-<title>Duogame : jeux à deux voix</title>
+<title>DuoGame : jeux à deux voix</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,450;0,9..144,600;1,9..144,450&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 
@@ -50,6 +50,7 @@
     padding-right:max(18px, env(safe-area-inset-right));
     line-height:1.5;
   }
+  body.app-started{ align-items:flex-start; }
   .display{ font-family:'Fraunces', serif; }
 
   .app{ width:100%; max-width:640px; }
@@ -137,7 +138,11 @@
   .main{ display:none; }
   .main.active{ display:block; animation:rise .6s ease both; }
 
-  .topbar{ display:flex; align-items:center; justify-content:space-between; margin-bottom:8px; gap:10px; flex-wrap:wrap; }
+  .topbar{
+    position:sticky; top:env(safe-area-inset-top, 0px); z-index:30;
+    display:flex; align-items:center; justify-content:space-between;
+    margin-bottom:8px; gap:10px; flex-wrap:wrap; background:var(--bg);
+  }
   .brand{ font-family:'Fraunces', serif; font-style:italic; font-size:20px; }
   .reset-link{
     font-size:12px; color:var(--cream-dim); text-decoration:none; border-bottom:1px solid transparent;
@@ -891,7 +896,7 @@
   <!-- MAIN -->
   <section class="main" id="main">
     <div class="topbar">
-      <div class="brand">Deux</div>
+      <div class="brand">DuoGame</div>
       <div class="topbar-actions">
         <button type="button" class="msg-fab" id="openChatBtn" title="Messages à deux" aria-label="Ouvrir la discussion">
           💬
@@ -1776,6 +1781,7 @@
       }
     }
     setupEl.style.display = 'none';
+    document.body.classList.add('app-started');
     mainEl.classList.add('active');
     document.getElementById('codeLabel').textContent = session.code;
     document.getElementById('nameLabelA').textContent = session.nameA;
