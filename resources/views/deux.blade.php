@@ -80,6 +80,8 @@
   .panel.active{ display:block; }
 
   .name-row{ display:flex; gap:14px; margin-bottom:16px; }
+  .pin-row{ display:flex; gap:14px; margin-bottom:16px; }
+  .pin-row .field-solo{ flex:1; min-width:0; margin-bottom:0; }
   .name-field{ flex:1; text-align:left; min-width:0; }
   .name-field label{
     font-size:11px; letter-spacing:.14em; text-transform:uppercase;
@@ -859,15 +861,17 @@
           <input type="text" id="nameB" placeholder="ex. RenardCurieux" maxlength="18">
         </div>
       </div>
-      <div class="field-solo">
-        <label for="pinA">Ton PIN personnel (6 chiffres)</label>
-        <input type="password" id="pinA" inputmode="numeric" pattern="[0-9]{6}" maxlength="6" autocomplete="new-password" placeholder="Choisis ton PIN">
+      <div class="pin-row">
+        <div class="field-solo">
+          <label for="pinA">PIN perso (6 chiffres)</label>
+          <input type="password" id="pinA" inputmode="numeric" pattern="[0-9]{6}" maxlength="6" autocomplete="new-password" placeholder="Choisis ton PIN">
+        </div>
+        <div class="field-solo">
+          <label for="pinAConfirmation">Confirme ton PIN</label>
+          <input type="password" id="pinAConfirmation" inputmode="numeric" pattern="[0-9]{6}" maxlength="6" autocomplete="new-password" placeholder="Répète ton PIN">
+        </div>
       </div>
-      <div class="field-solo">
-        <label for="pinAConfirmation">Confirme ton PIN</label>
-        <input type="password" id="pinAConfirmation" inputmode="numeric" pattern="[0-9]{6}" maxlength="6" autocomplete="new-password" placeholder="Répète ton PIN">
-        <small class="pin-hint">Garde ce PIN : il te permettra de retrouver ton rôle si tu reviens plus tard.</small>
-      </div>
+      <small class="pin-hint">Garde ce PIN : il te permettra de retrouver ton rôle si tu reviens plus tard.</small>
       <div class="err-msg" id="createErr" aria-live="polite"></div>
       <div class="question-count-picker" role="group" aria-label="Nombre de questions de la partie">
         <div class="question-count-copy">
