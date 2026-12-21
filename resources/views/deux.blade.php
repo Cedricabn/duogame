@@ -387,6 +387,8 @@
   @media (max-width:600px){
     body{ padding:20px 14px; align-items:center; }
     .app{ max-width:100%; }
+    .app-mode-switch{ gap:6px; padding:3px; }
+    .app-mode-switch .mode-btn{ padding-block:8px; min-height:38px; }
     .setup h1{ font-size:clamp(28px,9vw,44px); }
     .question-card{ padding:22px 18px; }
     .prompt-card{ padding:20px 16px; }
