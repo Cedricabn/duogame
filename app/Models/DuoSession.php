@@ -18,7 +18,7 @@ class DuoSession extends Model
         'chat' => '[]',
     ];
 
-    protected $fillable = ['code', 'name_a', 'name_b', 'answers', 'game', 'questions', 'ttt', 'chat', 'idx'];
+    protected $fillable = ['code', 'name_a', 'name_b', 'pin_a_hash', 'pin_b_hash', 'answers', 'game', 'questions', 'ttt', 'chat', 'idx'];
     protected $casts = [
         'answers' => 'array',
         'game' => 'array',
@@ -40,6 +40,8 @@ public function toArray(): array
         'ttt'       => $this->ttt ?? (object) [],
         'chat'      => $this->chat ?? [],
         'idx'       => $this->idx,
+        'pinConfiguredA' => $this->pin_a_hash !== null,
+        'pinConfiguredB' => $this->pin_b_hash !== null,
     ];
 }
 }

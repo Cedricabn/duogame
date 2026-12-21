@@ -88,17 +88,18 @@
   .name-field:nth-child(1) label{ color:var(--rose-dim); }
   .name-field:nth-child(2) label{ color:var(--gold-dim); }
 
-  input[type=text]{
+  input[type=text],input[type=password]{
     width:100%; background:rgba(26,27,46,0.06); border:1px solid var(--line);
     border-radius:14px; padding:14px 16px; color:var(--cream);
     font-family:'Inter', sans-serif; font-size:16px; outline:none;
     transition:border-color .2s, background .2s;
   }
-  input[type=text]:focus{ border-color:var(--rose-dim); background:rgba(26,27,46,0.1); }
+  input[type=text]:focus,input[type=password]:focus{ border-color:var(--rose-dim); background:rgba(26,27,46,0.1); }
   .name-field:nth-child(2) input:focus{ border-color:var(--gold-dim); }
   input[type=text].code-input{ text-align:center; letter-spacing:.3em; text-transform:uppercase; font-weight:600; }
 
   .field-solo{ text-align:left; margin-bottom:16px; }
+  .pin-hint{ display:block; margin-top:6px; color:var(--cream-dim); font-size:12px; }
   .field-solo label{
     font-size:11px; letter-spacing:.14em; text-transform:uppercase; color:var(--rose-dim);
     display:block; margin-bottom:8px;
@@ -856,6 +857,16 @@
           <input type="text" id="nameB" placeholder="ex. RenardCurieux" maxlength="18">
         </div>
       </div>
+      <div class="field-solo">
+        <label for="pinA">Ton PIN personnel (6 chiffres)</label>
+        <input type="password" id="pinA" inputmode="numeric" pattern="[0-9]{6}" maxlength="6" autocomplete="new-password" placeholder="Choisis ton PIN">
+      </div>
+      <div class="field-solo">
+        <label for="pinAConfirmation">Confirme ton PIN</label>
+        <input type="password" id="pinAConfirmation" inputmode="numeric" pattern="[0-9]{6}" maxlength="6" autocomplete="new-password" placeholder="Répète ton PIN">
+        <small class="pin-hint">Garde ce PIN : il te permettra de retrouver ton rôle si tu reviens plus tard.</small>
+      </div>
+      <div class="err-msg" id="createErr" aria-live="polite"></div>
       <div class="question-count-picker" role="group" aria-label="Nombre de questions de la partie">
         <div class="question-count-copy">
           <strong>Longueur de la partie</strong>
@@ -885,8 +896,17 @@
         <input type="text" id="joinCode" class="code-input" placeholder="XXXXXX" maxlength="6">
       </div>
       <div class="field-solo">
-        <label>Ton pseudo</label>
-        <input type="text" id="joinName" placeholder="ex. RenardCurieux" maxlength="18">
+        <label for="joinName">Ton pseudo choisi à la création</label>
+        <input type="text" id="joinName" placeholder="ex. RenardCurieux" maxlength="18" autocomplete="username">
+      </div>
+      <div class="field-solo">
+        <label for="joinPin">Ton PIN personnel (6 chiffres)</label>
+        <input type="password" id="joinPin" inputmode="numeric" pattern="[0-9]{6}" maxlength="6" autocomplete="current-password" placeholder="Ton PIN">
+      </div>
+      <div class="field-solo">
+        <label for="joinPinConfirmation">Confirme-le si c’est ta première connexion</label>
+        <input type="password" id="joinPinConfirmation" inputmode="numeric" pattern="[0-9]{6}" maxlength="6" autocomplete="new-password" placeholder="Confirmation du PIN">
+        <small class="pin-hint">Garde ce PIN pour retrouver ton rôle. La confirmation n’est nécessaire qu’à la première connexion.</small>
       </div>
       <button class="start-btn" id="joinBtn" disabled>Rejoindre</button>
       <div class="err-msg" id="joinErr"></div>
@@ -1642,6 +1662,9 @@
 
   const nameA = document.getElementById('nameA');
   const nameB = document.getElementById('nameB');
+  const pinA = document.getElementById('pinA');
+  const pinAConfirmation = document.getElementById('pinAConfirmation');
+  const createErr = document.getElementById('createErr');
   const createBtn = document.getElementById('createBtn');
   const shareBox = document.getElementById('shareBox');
   const shareCode = document.getElementById('shareCode');
@@ -1664,9 +1687,27 @@
     });
   });
 
-  function checkCreate(){ createBtn.disabled = !(nameA.value.trim() && nameB.value.trim()); }
+  function checkCreate(){
+    const firstName = nameA.value.trim();
+    const secondName = nameB.value.trim();
+    const namesAreDistinct = firstName.toLocaleLowerCase() !== secondName.toLocaleLowerCase();
+    const pinHasSixDigits = /^\d{6}$/.test(pinA.value);
+    const pinIsValid = pinHasSixDigits && pinA.value === pinAConfirmation.value;
+    if(firstName && secondName && !namesAreDistinct){
+      createErr.textContent = 'Choisis deux pseudos différents pour distinguer les joueurs.';
+    }else if((pinA.value || pinAConfirmation.value) && !pinHasSixDigits){
+      createErr.textContent = 'Le PIN doit contenir exactement 6 chiffres.';
+    }else if(pinAConfirmation.value && pinA.value !== pinAConfirmation.value){
+      createErr.textContent = 'La confirmation du PIN ne correspond pas.';
+    }else{
+      createErr.textContent = '';
+    }
+    createBtn.disabled = !(firstName && secondName && namesAreDistinct && pinIsValid);
+  }
   nameA.addEventListener('input', checkCreate);
   nameB.addEventListener('input', checkCreate);
+  pinA.addEventListener('input', checkCreate);
+  pinAConfirmation.addEventListener('input', checkCreate);
 
   let pendingSession = null;
 
@@ -1677,6 +1718,8 @@
       code,
       nameA: nameA.value.trim(),
       nameB: nameB.value.trim(),
+      pinA: pinA.value,
+      pinA_confirmation: pinAConfirmation.value,
       answers: {},
       questions: buildQuestionDeck(selectedQuestionCount),
       idx: 0,
@@ -1685,8 +1728,7 @@
       chat: []
     };
     try{
-      await saveSession(s);
-      pendingSession = s;
+      pendingSession = await saveSession(s);
       shareCode.textContent = code;
       shareTarget.textContent = s.nameB;
       shareBox.classList.add('show');
@@ -1717,12 +1759,17 @@
 
   const joinCode = document.getElementById('joinCode');
   const joinName = document.getElementById('joinName');
+  const joinPin = document.getElementById('joinPin');
+  const joinPinConfirmation = document.getElementById('joinPinConfirmation');
   const joinBtn = document.getElementById('joinBtn');
   const joinErr = document.getElementById('joinErr');
 
-  function checkJoin(){ joinBtn.disabled = !(joinCode.value.trim() && joinName.value.trim()); }
+  function checkJoin(){
+    joinBtn.disabled = !(joinCode.value.trim() && joinName.value.trim() && /^\d{6}$/.test(joinPin.value));
+  }
   joinCode.addEventListener('input', checkJoin);
   joinName.addEventListener('input', checkJoin);
+  joinPin.addEventListener('input', checkJoin);
   joinCode.addEventListener('input', () => { joinCode.value = joinCode.value.toUpperCase(); });
 
   joinBtn.addEventListener('click', async () => {
@@ -1736,9 +1783,55 @@
         joinBtn.disabled = false; joinBtn.textContent = 'Rejoindre';
         return;
       }
+      const enteredName = joinName.value.trim().toLocaleLowerCase();
+      const matchingRoles = ['a', 'b'].filter(role => {
+        const playerName = role === 'a' ? s.nameA : s.nameB;
+        return String(playerName || '').trim().toLocaleLowerCase() === enteredName;
+      });
+      if(matchingRoles.length !== 1){
+        joinErr.textContent = matchingRoles.length
+          ? 'Les deux pseudos de cet espace sont identiques. Contacte l’autre joueur pour les distinguer.'
+          : 'Ce pseudo ne correspond à aucun joueur de cet espace.';
+        joinBtn.disabled = false; joinBtn.textContent = 'Rejoindre';
+        return;
+      }
+
+      const role = matchingRoles[0];
+      const pinConfirmation = joinPinConfirmation.value.trim();
+      if(pinConfirmation && pinConfirmation !== joinPin.value){
+        joinErr.textContent = 'La confirmation du PIN ne correspond pas.';
+        joinBtn.disabled = false; joinBtn.textContent = 'Rejoindre';
+        return;
+      }
+      if(!(role === 'a' ? s.pinConfiguredA : s.pinConfiguredB) && !pinConfirmation){
+        joinErr.textContent = 'Première connexion : confirme ton PIN pour l’enregistrer.';
+        joinBtn.disabled = false; joinBtn.textContent = 'Rejoindre';
+        return;
+      }
+
+      const identifyResponse = await fetch(`${API}/${encodeURIComponent(code)}/identify`, {
+        method:'POST',
+        headers:{
+          'Content-Type':'application/json',
+          'Accept':'application/json',
+          'X-CSRF-TOKEN':csrfToken,
+        },
+        body:JSON.stringify({
+          role,
+          pin:joinPin.value,
+          pinConfirmation:pinConfirmation || null,
+        })
+      });
+      if(!identifyResponse.ok){
+        const error = await identifyResponse.json().catch(() => ({}));
+        joinErr.textContent = error.message || error.errors?.pin?.[0] || 'PIN incorrect. Vérifie-le et réessaie.';
+        joinBtn.disabled = false; joinBtn.textContent = 'Rejoindre';
+        return;
+      }
+
       session = s;
-      myRole = 'b';
-      local.set({code:session.code, role:'b'});
+      myRole = role;
+      local.set({code:session.code, role});
       boot();
     }catch(e){
       joinErr.textContent = "Connexion impossible pour l'instant. Réessaie dans un instant.";

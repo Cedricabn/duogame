@@ -23,13 +23,26 @@ class DuoGameQuestionOrderTest extends TestCase
             'code' => 'QST123',
             'nameA' => 'Léa',
             'nameB' => 'Noé',
+            'pinA' => '123456',
+            'pinA_confirmation' => '123456',
             'questions' => array_fill(0, 30, $question),
         ])->assertOk()
             ->assertJsonCount(30, 'questions');
 
         $this->getJson('/session/QST123')
             ->assertOk()
-            ->assertJsonPath('questions.0.text', $question['text']);
+            ->assertJsonPath('questions.0.text', $question['text'])
+            ->assertJsonPath('pinConfiguredA', true)
+            ->assertJsonPath('pinConfiguredB', false)
+            ->assertJsonMissingPath('pin_a_hash')
+            ->assertJsonMissingPath('pin_b_hash');
+
+        $this->postJson('/session/QST123/identify', [
+            'role' => 'a',
+            'pin' => '123456',
+        ])->assertOk()
+            ->assertJsonPath('role', 'a')
+            ->assertJsonPath('name', 'Léa');
     }
 
     public function test_session_rejects_question_counts_outside_the_available_choices(): void
@@ -45,6 +58,68 @@ class DuoGameQuestionOrderTest extends TestCase
             'questions' => array_fill(0, 31, $question),
         ])->assertUnprocessable()
             ->assertJsonValidationErrors('questions');
+    }
+
+    public function test_player_pin_is_hashed_and_used_to_recover_a_role(): void
+    {
+        DuoSession::create([
+            'code' => 'PIN123',
+            'name_a' => 'Léa',
+            'name_b' => 'Noé',
+        ]);
+
+        $this->postJson('/session/PIN123/identify', [
+            'role' => 'b',
+            'pin' => '654321',
+            'pinConfirmation' => '111111',
+        ])->assertUnprocessable();
+        $this->assertNull(DuoSession::findOrFail('PIN123')->pin_b_hash);
+
+        $this->postJson('/session/PIN123/identify', [
+            'role' => 'b',
+            'pin' => '654321',
+            'pinConfirmation' => '654321',
+        ])->assertOk()
+            ->assertJson([
+                'role' => 'b',
+                'name' => 'Noé',
+            ]);
+
+        $session = DuoSession::findOrFail('PIN123');
+        $this->assertNotSame('654321', $session->pin_b_hash);
+        $this->assertTrue(password_verify('654321', $session->pin_b_hash));
+
+        $this->postJson('/session/PIN123/identify', [
+            'role' => 'b',
+            'pin' => '654321',
+        ])->assertOk()
+            ->assertJsonPath('role', 'b');
+
+        $this->postJson('/session/PIN123/identify', [
+            'role' => 'b',
+            'pin' => '111111',
+        ])->assertUnprocessable();
+    }
+
+    public function test_creator_pin_must_be_confirmed_and_pseudos_must_be_distinct(): void
+    {
+        $this->postJson('/session', [
+            'code' => 'PIN456',
+            'nameA' => 'Léa',
+            'nameB' => 'LÉA',
+            'pinA' => '123456',
+            'pinA_confirmation' => '123456',
+        ])->assertUnprocessable()
+            ->assertJsonValidationErrors('nameB');
+
+        $this->postJson('/session', [
+            'code' => 'PIN789',
+            'nameA' => 'Léa',
+            'nameB' => 'Noé',
+            'pinA' => '123456',
+            'pinA_confirmation' => '654321',
+        ])->assertUnprocessable()
+            ->assertJsonValidationErrors('pinA');
     }
 
     public function test_question_order_is_initialized_once_and_other_game_patches_are_merged(): void

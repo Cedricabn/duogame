@@ -6,6 +6,7 @@ use App\Models\DuoSession;
 use Illuminate\Http\Request;
 use Illuminate\Http\JsonResponse;
 use Illuminate\Support\Facades\DB;
+use Illuminate\Support\Facades\Hash;
 
 class DuoSessionController extends Controller
 {
@@ -26,8 +27,22 @@ class DuoSessionController extends Controller
     {
         $data = $request->validate([
             'code'    => ['required', 'string', 'max:6'],
-            'nameA'   => ['nullable', 'string', 'max:32'],
-            'nameB'   => ['nullable', 'string', 'max:32'],
+            'nameA'   => ['required', 'string', 'max:32'],
+            'nameB'   => [
+                'required',
+                'string',
+                'max:32',
+                function (string $attribute, mixed $value, \Closure $fail) use ($request): void {
+                    $nameA = $request->input('nameA');
+                    if (is_string($nameA) && is_string($value)
+                        && trim($nameA) !== ''
+                        && mb_strtolower(trim($value)) === mb_strtolower(trim($nameA))) {
+                        $fail('Les deux pseudos doivent être différents pour distinguer les joueurs.');
+                    }
+                },
+            ],
+            'pinA' => ['required', 'digits:6', 'confirmed'],
+            'pinA_confirmation' => ['required', 'digits:6'],
             'answers' => ['nullable', 'array'],
             'questions' => [
                 'nullable',
@@ -56,6 +71,8 @@ class DuoSessionController extends Controller
             [
                 'name_a'  => $data['nameA']   ?? null,
                 'name_b'  => $data['nameB']   ?? null,
+                'pin_a_hash' => Hash::make($data['pinA']),
+                'pin_b_hash' => null,
                 'answers' => $data['answers'] ?? [],
                 'questions' => $data['questions'] ?? null,
                 'idx'     => $data['idx']     ?? 0,
@@ -66,6 +83,54 @@ class DuoSessionController extends Controller
         );
 
         return response()->json($session);
+    }
+
+    // POST /session/{code}/identify
+    // Each player registers a PIN once, then uses it to recover their role.
+    public function identify(Request $request, string $code): JsonResponse
+    {
+        $data = $request->validate([
+            'role' => ['required', 'in:a,b'],
+            'pin' => ['required', 'digits:6'],
+            'pinConfirmation' => ['nullable', 'digits:6'],
+        ]);
+
+        $code = strtoupper($code);
+
+        $identity = DB::transaction(function () use ($code, $data) {
+            $session = DuoSession::where('code', $code)->lockForUpdate()->first();
+
+            if (!$session) {
+                abort(404, 'session introuvable');
+            }
+
+            $pinColumn = $data['role'] === 'a' ? 'pin_a_hash' : 'pin_b_hash';
+            $pinHash = $session->{$pinColumn};
+
+            if ($pinHash !== null) {
+                if (!Hash::check($data['pin'], $pinHash)) {
+                    abort(422, 'PIN incorrect.');
+                }
+
+                if (isset($data['pinConfirmation']) && $data['pinConfirmation'] !== $data['pin']) {
+                    abort(422, 'La confirmation du PIN ne correspond pas.');
+                }
+            } else {
+                if (($data['pinConfirmation'] ?? null) !== $data['pin']) {
+                    abort(422, 'À la première connexion, confirme ton PIN à 6 chiffres.');
+                }
+
+                $session->{$pinColumn} = Hash::make($data['pin']);
+                $session->save();
+            }
+
+            return [
+                'role' => $data['role'],
+                'name' => $data['role'] === 'a' ? $session->name_a : $session->name_b,
+            ];
+        });
+
+        return response()->json($identity);
     }
 
     // POST /api/session/{code}/game
