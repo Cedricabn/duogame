@@ -871,7 +871,7 @@
           <input type="password" id="pinAConfirmation" inputmode="numeric" pattern="[0-9]{6}" maxlength="6" autocomplete="new-password" placeholder="Répète ton PIN">
         </div>
       </div>
-      <small class="pin-hint">Garde ce PIN : il te permettra de retrouver ton rôle si tu reviens plus tard.</small>
+      <small class="pin-hint">Garde ce PIN : il te permet de retrouver ton rôle si tu reviens plus tard</small>
       <div class="err-msg" id="createErr" aria-live="polite"></div>
       <div class="question-count-picker" role="group" aria-label="Nombre de questions de la partie">
         <div class="question-count-copy">
