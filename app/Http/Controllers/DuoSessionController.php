@@ -29,6 +29,20 @@ class DuoSessionController extends Controller
             'nameA'   => ['nullable', 'string', 'max:32'],
             'nameB'   => ['nullable', 'string', 'max:32'],
             'answers' => ['nullable', 'array'],
+            'questions' => [
+                'nullable',
+                'array',
+                'max:90',
+                function (string $attribute, mixed $value, \Closure $fail): void {
+                    if ($value !== null && !in_array(count($value), [30, 45, 60, 90], true)) {
+                        $fail('Le nombre de questions doit être de 30, 45, 60 ou 90.');
+                    }
+                },
+            ],
+            'questions.*.theme' => ['required_with:questions', 'string', 'max:32'],
+            'questions.*.label' => ['required_with:questions', 'string', 'max:80'],
+            'questions.*.tagClass' => ['nullable', 'string', 'max:32'],
+            'questions.*.text' => ['required_with:questions', 'string', 'max:1000'],
             'idx'     => ['nullable', 'integer', 'min:0'],
             'game'    => ['nullable', 'array'], // <-- AJOUTÉ : sans ça, l'état du jeu (dés, choix...) était jeté silencieusement
             'ttt'     => ['nullable', 'array'],
@@ -43,6 +57,7 @@ class DuoSessionController extends Controller
                 'name_a'  => $data['nameA']   ?? null,
                 'name_b'  => $data['nameB']   ?? null,
                 'answers' => $data['answers'] ?? [],
+                'questions' => $data['questions'] ?? null,
                 'idx'     => $data['idx']     ?? 0,
                 'game'    => $data['game']    ?? null,
                 'ttt'     => $data['ttt']     ?? null,
@@ -73,7 +88,15 @@ class DuoSessionController extends Controller
                 abort(404, 'session introuvable');
             }
 
-            $session->game = array_merge($session->game ?? [], $data['patch']);
+            $game = $session->game ?? [];
+            foreach ($data['patch'] as $key => $value) {
+                if ($key === 'questionOrder' && !empty($game[$key])) {
+                    continue;
+                }
+
+                $game[$key] = $value;
+            }
+            $session->game = $game;
             $session->save();
 
             return $session;
