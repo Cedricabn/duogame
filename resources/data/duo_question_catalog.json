@@ -1,0 +1,4678 @@
+{
+    "version": 5,
+    "count": 608,
+    "items": [
+        {
+            "id": 1,
+            "theme": "origine",
+            "label": "Notre origine",
+            "tagClass": "cat-leger",
+            "text": "Quelle est la première chose que tu as remarquée chez moi, avant même qu’on se parle ?"
+        },
+        {
+            "id": 2,
+            "theme": "origine",
+            "label": "Notre origine",
+            "tagClass": "cat-leger",
+            "text": "À quel moment as-tu compris que je n’étais pas « juste quelqu’un de plus » dans ta vie ?"
+        },
+        {
+            "id": 3,
+            "theme": "origine",
+            "label": "Notre origine",
+            "tagClass": "cat-leger",
+            "text": "Quel détail de notre première rencontre ai-je sûrement oublié, alors que toi tu ne l’as jamais lâché ?"
+        },
+        {
+            "id": 4,
+            "theme": "origine",
+            "label": "Notre origine",
+            "tagClass": "cat-leger",
+            "text": "Si notre rencontre était une scène de film, quelle musique passerait en fond ?"
+        },
+        {
+            "id": 5,
+            "theme": "origine",
+            "label": "Notre origine",
+            "tagClass": "cat-leger",
+            "text": "Quel message de moi t’a fait sourire bêtement devant ton téléphone ?"
+        },
+        {
+            "id": 6,
+            "theme": "origine",
+            "label": "Notre origine",
+            "tagClass": "cat-leger",
+            "text": "Qu’as-tu raconté de moi à tes proches la toute première fois que tu leur as parlé de moi ?"
+        },
+        {
+            "id": 7,
+            "theme": "origine",
+            "label": "Notre origine",
+            "tagClass": "cat-leger",
+            "text": "Quelle a été ta pire maladresse au début de notre histoire, celle dont tu rougis encore ?"
+        },
+        {
+            "id": 8,
+            "theme": "origine",
+            "label": "Notre origine",
+            "tagClass": "cat-leger",
+            "text": "À quel moment précis as-tu senti que tu étais en train de tomber ?"
+        },
+        {
+            "id": 9,
+            "theme": "origine",
+            "label": "Notre origine",
+            "tagClass": "cat-leger",
+            "text": "Quel lieu de nos débuts mériterait une plaque « Ici, tout a commencé » ?"
+        },
+        {
+            "id": 10,
+            "theme": "origine",
+            "label": "Notre origine",
+            "tagClass": "cat-leger",
+            "text": "Que faisais-tu le jour où je suis entré(e) dans ta vie sans que tu le saches ?"
+        },
+        {
+            "id": 11,
+            "theme": "origine",
+            "label": "Notre origine",
+            "tagClass": "cat-leger",
+            "text": "Quelle phrase de moi, dite tout au début, t’a marqué(e) sans que je m’en rende compte ?"
+        },
+        {
+            "id": 12,
+            "theme": "origine",
+            "label": "Notre origine",
+            "tagClass": "cat-leger",
+            "text": "Quel a été notre premier vrai fou rire ensemble, et de quoi riait-on déjà ?"
+        },
+        {
+            "id": 13,
+            "theme": "origine",
+            "label": "Notre origine",
+            "tagClass": "cat-leger",
+            "text": "Quelle idée reçue sur moi s’est effondrée dès que tu m’as vraiment connu(e) ?"
+        },
+        {
+            "id": 14,
+            "theme": "origine",
+            "label": "Notre origine",
+            "tagClass": "cat-leger",
+            "text": "Quel a été ton premier doute sur nous, et qu’est-ce qui l’a fait disparaître ?"
+        },
+        {
+            "id": 15,
+            "theme": "origine",
+            "label": "Notre origine",
+            "tagClass": "cat-leger",
+            "text": "Si tu devais choisir un objet qui symbolise nos débuts, ce serait lequel ?"
+        },
+        {
+            "id": 16,
+            "theme": "origine",
+            "label": "Notre origine",
+            "tagClass": "cat-leger",
+            "text": "Quel plat, quelle boisson ou quelle odeur te ramène directement à nos premières semaines ?"
+        },
+        {
+            "id": 17,
+            "theme": "origine",
+            "label": "Notre origine",
+            "tagClass": "cat-leger",
+            "text": "Qu’as-tu fait pour m’impressionner au début et que tu ne referais plus aujourd’hui ?"
+        },
+        {
+            "id": 18,
+            "theme": "origine",
+            "label": "Notre origine",
+            "tagClass": "cat-leger",
+            "text": "Quel a été ton plus gros stress avant notre premier rendez-vous ?"
+        },
+        {
+            "id": 19,
+            "theme": "origine",
+            "label": "Notre origine",
+            "tagClass": "cat-leger",
+            "text": "Qu’aurais-tu voulu me dire dès le début mais n’as osé dire que bien plus tard ?"
+        },
+        {
+            "id": 20,
+            "theme": "origine",
+            "label": "Notre origine",
+            "tagClass": "cat-leger",
+            "text": "À quel moment as-tu arrêté de faire semblant d’être parfait(e) devant moi ?"
+        },
+        {
+            "id": 21,
+            "theme": "origine",
+            "label": "Notre origine",
+            "tagClass": "cat-leger",
+            "text": "Quelle chanson t’évoque « nous » avant toutes les autres, et quel souvenir y est attaché ?"
+        },
+        {
+            "id": 22,
+            "theme": "origine",
+            "label": "Notre origine",
+            "tagClass": "cat-leger",
+            "text": "Quel cadeau as-tu imaginé pour moi au début, sans jamais me l’offrir ?"
+        },
+        {
+            "id": 23,
+            "theme": "origine",
+            "label": "Notre origine",
+            "tagClass": "cat-leger",
+            "text": "Qu’ont dû penser mes amis ou ma famille de toi la première fois, d’après toi ?"
+        },
+        {
+            "id": 24,
+            "theme": "origine",
+            "label": "Notre origine",
+            "tagClass": "cat-leger",
+            "text": "Quelle a été notre première dispute qui nous a appris quelque chose ?"
+        },
+        {
+            "id": 25,
+            "theme": "origine",
+            "label": "Notre origine",
+            "tagClass": "cat-leger",
+            "text": "Quelle petite manie de moi, qui t’agaçait au début, est devenue ce que tu aimes le plus ?"
+        },
+        {
+            "id": 26,
+            "theme": "origine",
+            "label": "Notre origine",
+            "tagClass": "cat-leger",
+            "text": "Si on refaisait notre premier week-end ensemble, qu’est-ce que tu garderais à l’identique ?"
+        },
+        {
+            "id": 27,
+            "theme": "origine",
+            "label": "Notre origine",
+            "tagClass": "cat-leger",
+            "text": "Quel est le premier endroit où tu t’es senti(e) « chez toi » avec moi ?"
+        },
+        {
+            "id": 28,
+            "theme": "origine",
+            "label": "Notre origine",
+            "tagClass": "cat-leger",
+            "text": "Quand t’es-tu dit pour la première fois : « Avec toi, ça pourrait vraiment durer » ?"
+        },
+        {
+            "id": 29,
+            "theme": "origine",
+            "label": "Notre origine",
+            "tagClass": "cat-leger",
+            "text": "Quelle personne a le plus contribué à ce qu’on se rencontre, sans même le savoir ?"
+        },
+        {
+            "id": 30,
+            "theme": "origine",
+            "label": "Notre origine",
+            "tagClass": "cat-leger",
+            "text": "Si on ne s’était jamais croisés, où crois-tu que tu serais en ce moment ?"
+        },
+        {
+            "id": 31,
+            "theme": "origine",
+            "label": "Notre origine",
+            "tagClass": "cat-leger",
+            "text": "Quelle situation gênante de notre histoire est devenue une blague entre nous ?"
+        },
+        {
+            "id": 32,
+            "theme": "origine",
+            "label": "Notre origine",
+            "tagClass": "cat-leger",
+            "text": "Quelle date de nos débuts aimerais-tu célébrer, même si personne d’autre ne la connaît ?"
+        },
+        {
+            "id": 33,
+            "theme": "origine",
+            "label": "Notre origine",
+            "tagClass": "cat-leger",
+            "text": "Quelle a été la première fois où je t’ai vraiment surpris(e) ?"
+        },
+        {
+            "id": 34,
+            "theme": "origine",
+            "label": "Notre origine",
+            "tagClass": "cat-leger",
+            "text": "Quelle habitude avais-tu avant moi que tu as abandonnée sans aucun regret ?"
+        },
+        {
+            "id": 35,
+            "theme": "origine",
+            "label": "Notre origine",
+            "tagClass": "cat-leger",
+            "text": "Quel a été le plus long silence entre nous, et qu’est-ce qu’il voulait dire ?"
+        },
+        {
+            "id": 36,
+            "theme": "origine",
+            "label": "Notre origine",
+            "tagClass": "cat-leger",
+            "text": "Quelle vieille photo de nous deux t’émeut le plus, et pourquoi ?"
+        },
+        {
+            "id": 37,
+            "theme": "origine",
+            "label": "Notre origine",
+            "tagClass": "cat-leger",
+            "text": "Quelle promesse avons-nous faite sans jamais la prononcer à voix haute ?"
+        },
+        {
+            "id": 38,
+            "theme": "origine",
+            "label": "Notre origine",
+            "tagClass": "cat-leger",
+            "text": "Quel tout petit souvenir de nous (un trajet, un café, un silence) compte énormément pour toi ?"
+        },
+        {
+            "id": 39,
+            "theme": "origine",
+            "label": "Notre origine",
+            "tagClass": "cat-leger",
+            "text": "Si tu pouvais écrire un message à toi-même le jour de notre rencontre, que dirais-tu ?"
+        },
+        {
+            "id": 40,
+            "theme": "origine",
+            "label": "Notre origine",
+            "tagClass": "cat-leger",
+            "text": "Quelle coïncidence étonnante avons-nous découverte très tôt ?"
+        },
+        {
+            "id": 41,
+            "theme": "origine",
+            "label": "Notre origine",
+            "tagClass": "cat-leger",
+            "text": "Quelle différence entre nous t’a fait peur au début, et laquelle te plaît aujourd’hui ?"
+        },
+        {
+            "id": 42,
+            "theme": "origine",
+            "label": "Notre origine",
+            "tagClass": "cat-leger",
+            "text": "Quel moment de nos débuts t’a fait te dire : « Ok, je suis vraiment accro » ?"
+        },
+        {
+            "id": 43,
+            "theme": "origine",
+            "label": "Notre origine",
+            "tagClass": "cat-leger",
+            "text": "Quel surnom m’as-tu donné dans ta tête avant de m’en trouver un officiel ?"
+        },
+        {
+            "id": 44,
+            "theme": "origine",
+            "label": "Notre origine",
+            "tagClass": "cat-leger",
+            "text": "Quel est le meilleur conseil qu’on t’ait donné sur moi ou sur nous ?"
+        },
+        {
+            "id": 45,
+            "theme": "origine",
+            "label": "Notre origine",
+            "tagClass": "cat-leger",
+            "text": "Quel petit mensonge m’as-tu dit au début pour paraître plus cool ?"
+        },
+        {
+            "id": 46,
+            "theme": "origine",
+            "label": "Notre origine",
+            "tagClass": "cat-leger",
+            "text": "Quel moment de nos débuts raconterais-tu à ceux qui nous connaîtront dans trente ans ?"
+        },
+        {
+            "id": 47,
+            "theme": "origine",
+            "label": "Notre origine",
+            "tagClass": "cat-leger",
+            "text": "Quel a été le premier vrai sacrifice, petit ou grand, que tu as fait pour moi ?"
+        },
+        {
+            "id": 48,
+            "theme": "origine",
+            "label": "Notre origine",
+            "tagClass": "cat-leger",
+            "text": "Quelle chose t’a surpris(e) en moi la première fois que tu l’as découverte ?"
+        },
+        {
+            "id": 49,
+            "theme": "origine",
+            "label": "Notre origine",
+            "tagClass": "cat-leger",
+            "text": "Quand as-tu arrêté de te demander si tu me plaisais, pour enfin le savoir ?"
+        },
+        {
+            "id": 50,
+            "theme": "origine",
+            "label": "Notre origine",
+            "tagClass": "cat-leger",
+            "text": "Quelle réaction de mon entourage t’a le plus marqué(e) au début ?"
+        },
+        {
+            "id": 51,
+            "theme": "origine",
+            "label": "Notre origine",
+            "tagClass": "cat-leger",
+            "text": "Quelle journée de notre histoire rejouerais-tu avec exactement les mêmes détails ?"
+        },
+        {
+            "id": 52,
+            "theme": "origine",
+            "label": "Notre origine",
+            "tagClass": "cat-leger",
+            "text": "Quelle soirée ensemble est restée parfaite malgré tout ce qui avait mal tourné ?"
+        },
+        {
+            "id": 53,
+            "theme": "origine",
+            "label": "Notre origine",
+            "tagClass": "cat-leger",
+            "text": "Quand as-tu senti que je te comprenais sans que tu aies à tout expliquer ?"
+        },
+        {
+            "id": 54,
+            "theme": "origine",
+            "label": "Notre origine",
+            "tagClass": "cat-leger",
+            "text": "Quelle a été la première fois où on s’est sentis comme une vraie équipe ?"
+        },
+        {
+            "id": 55,
+            "theme": "origine",
+            "label": "Notre origine",
+            "tagClass": "cat-leger",
+            "text": "Quel voyage, même court, t’a fait découvrir un autre côté de moi ?"
+        },
+        {
+            "id": 56,
+            "theme": "origine",
+            "label": "Notre origine",
+            "tagClass": "cat-leger",
+            "text": "Quelle erreur de nos débuts nous a finalement rapprochés ?"
+        },
+        {
+            "id": 57,
+            "theme": "origine",
+            "label": "Notre origine",
+            "tagClass": "cat-leger",
+            "text": "Si les premiers mois de notre histoire étaient un chapitre, quel titre lui donnerais-tu ?"
+        },
+        {
+            "id": 58,
+            "theme": "origine",
+            "label": "Notre origine",
+            "tagClass": "cat-leger",
+            "text": "Quelle question aurais-tu aimé me poser dès notre première rencontre ?"
+        },
+        {
+            "id": 59,
+            "theme": "origine",
+            "label": "Notre origine",
+            "tagClass": "cat-leger",
+            "text": "Quelle partie de ton passé m’as-tu confiée plus vite que prévu ?"
+        },
+        {
+            "id": 60,
+            "theme": "origine",
+            "label": "Notre origine",
+            "tagClass": "cat-leger",
+            "text": "Quel moment de notre histoire te fait dire « on s’est bien trouvés » ?"
+        },
+        {
+            "id": 61,
+            "theme": "origine",
+            "label": "Notre origine",
+            "tagClass": "cat-leger",
+            "text": "Quel est le premier endroit où l’on s’est dit quelque chose d’important ?"
+        },
+        {
+            "id": 62,
+            "theme": "origine",
+            "label": "Notre origine",
+            "tagClass": "cat-leger",
+            "text": "Que penserait ton « toi d’avant moi » de ta vie aujourd’hui ?"
+        },
+        {
+            "id": 63,
+            "theme": "origine",
+            "label": "Notre origine",
+            "tagClass": "cat-leger",
+            "text": "Quelle scène de nos débuts mériterait d’être filmée au ralenti ?"
+        },
+        {
+            "id": 64,
+            "theme": "origine",
+            "label": "Notre origine",
+            "tagClass": "cat-leger",
+            "text": "Quelle attention de ma part, au début, n’ai-je peut-être pas su mesurer ?"
+        },
+        {
+            "id": 65,
+            "theme": "origine",
+            "label": "Notre origine",
+            "tagClass": "cat-leger",
+            "text": "Quelle qualité de moi as-tu remarquée en dernier, et qui compte beaucoup maintenant ?"
+        },
+        {
+            "id": 66,
+            "theme": "origine",
+            "label": "Notre origine",
+            "tagClass": "cat-leger",
+            "text": "Qu’est-ce que tu retrouves encore en moi de la personne que j’étais au début ?"
+        },
+        {
+            "id": 67,
+            "theme": "origine",
+            "label": "Notre origine",
+            "tagClass": "cat-leger",
+            "text": "Qu’est-ce qui a changé en moi depuis notre rencontre, et que tu trouves beau ?"
+        },
+        {
+            "id": 68,
+            "theme": "origine",
+            "label": "Notre origine",
+            "tagClass": "cat-leger",
+            "text": "Quel rituel avons-nous inventé sans nous en rendre compte ?"
+        },
+        {
+            "id": 69,
+            "theme": "origine",
+            "label": "Notre origine",
+            "tagClass": "cat-leger",
+            "text": "Si on ouvrait une capsule temporelle de nos débuts, qu’est-ce que tu mettrais dedans ?"
+        },
+        {
+            "id": 70,
+            "theme": "origine",
+            "label": "Notre origine",
+            "tagClass": "cat-leger",
+            "text": "Quelle phrase résume pour toi pourquoi c’est moi que tu as choisi(e) ?"
+        },
+        {
+            "id": 71,
+            "theme": "profond",
+            "label": "Profondeurs",
+            "tagClass": "cat-profond",
+            "text": "Quelle pièce de ton enfance te revient avec le plus de précision, et que s’y passait-il ?"
+        },
+        {
+            "id": 72,
+            "theme": "profond",
+            "label": "Profondeurs",
+            "tagClass": "cat-profond",
+            "text": "Quelle phrase entendue dans ton enfance te suit encore aujourd’hui, pour le meilleur ou pour le pire ?"
+        },
+        {
+            "id": 73,
+            "theme": "profond",
+            "label": "Profondeurs",
+            "tagClass": "cat-profond",
+            "text": "De quoi es-tu le plus fier(ère) sans presque jamais le dire à voix haute ?"
+        },
+        {
+            "id": 74,
+            "theme": "profond",
+            "label": "Profondeurs",
+            "tagClass": "cat-profond",
+            "text": "Quelle peur que les autres trouveraient ridicule est pourtant très réelle pour toi ?"
+        },
+        {
+            "id": 75,
+            "theme": "profond",
+            "label": "Profondeurs",
+            "tagClass": "cat-profond",
+            "text": "Si tu pouvais effacer un regret, lequel choisirais-tu, et qu’est-ce que tu perdrais en l’effaçant ?"
+        },
+        {
+            "id": 76,
+            "theme": "profond",
+            "label": "Profondeurs",
+            "tagClass": "cat-profond",
+            "text": "Quelle version de toi-même as-tu laissée derrière, et te manque-t-elle parfois ?"
+        },
+        {
+            "id": 77,
+            "theme": "profond",
+            "label": "Profondeurs",
+            "tagClass": "cat-profond",
+            "text": "À quel moment de ta vie t’es-tu senti(e) le plus seul(e), même entouré(e) ?"
+        },
+        {
+            "id": 78,
+            "theme": "profond",
+            "label": "Profondeurs",
+            "tagClass": "cat-profond",
+            "text": "Qu’est-ce qui te redonne de l’énergie quand plus rien ne marche ?"
+        },
+        {
+            "id": 79,
+            "theme": "profond",
+            "label": "Profondeurs",
+            "tagClass": "cat-profond",
+            "text": "Quelle décision a changé le cours de ta vie sans que personne ne s’en rende compte ?"
+        },
+        {
+            "id": 80,
+            "theme": "profond",
+            "label": "Profondeurs",
+            "tagClass": "cat-profond",
+            "text": "Qui t’a appris à aimer, en bien ou en mal, sans le vouloir ?"
+        },
+        {
+            "id": 81,
+            "theme": "profond",
+            "label": "Profondeurs",
+            "tagClass": "cat-profond",
+            "text": "Quel compliment te touche le plus, celui qui te fait baisser les yeux ?"
+        },
+        {
+            "id": 82,
+            "theme": "profond",
+            "label": "Profondeurs",
+            "tagClass": "cat-profond",
+            "text": "Quelle critique reçue t’a fait mal parce qu’elle contenait une part de vérité ?"
+        },
+        {
+            "id": 83,
+            "theme": "profond",
+            "label": "Profondeurs",
+            "tagClass": "cat-profond",
+            "text": "À quoi ressemblerait ta journée parfaite si l’argent et le temps n’étaient pas un problème ?"
+        },
+        {
+            "id": 84,
+            "theme": "profond",
+            "label": "Profondeurs",
+            "tagClass": "cat-profond",
+            "text": "Quelle valeur ne vendrais-tu jamais, même pour une énorme somme ou un rêve immense ?"
+        },
+        {
+            "id": 85,
+            "theme": "profond",
+            "label": "Profondeurs",
+            "tagClass": "cat-profond",
+            "text": "De quelle manière te mens-tu parfois à toi-même ?"
+        },
+        {
+            "id": 86,
+            "theme": "profond",
+            "label": "Profondeurs",
+            "tagClass": "cat-profond",
+            "text": "Quelle injustice as-tu subie, et as-tu fini par la pardonner ?"
+        },
+        {
+            "id": 87,
+            "theme": "profond",
+            "label": "Profondeurs",
+            "tagClass": "cat-profond",
+            "text": "Quel talent caché aimerais-tu que quelqu’un remarque enfin chez toi ?"
+        },
+        {
+            "id": 88,
+            "theme": "profond",
+            "label": "Profondeurs",
+            "tagClass": "cat-profond",
+            "text": "Qu’est-ce qui te fait pleurer plus facilement que tu ne voudrais l’admettre ?"
+        },
+        {
+            "id": 89,
+            "theme": "profond",
+            "label": "Profondeurs",
+            "tagClass": "cat-profond",
+            "text": "Quel est ton plus beau souvenir sans moi dedans, et peux-tu me le raconter ?"
+        },
+        {
+            "id": 90,
+            "theme": "profond",
+            "label": "Profondeurs",
+            "tagClass": "cat-profond",
+            "text": "Quelle croyance sur l’amour as-tu héritée de ta famille ?"
+        },
+        {
+            "id": 91,
+            "theme": "profond",
+            "label": "Profondeurs",
+            "tagClass": "cat-profond",
+            "text": "Quel est ton rapport à l’échec : ennemi, professeur ou fantôme ?"
+        },
+        {
+            "id": 92,
+            "theme": "profond",
+            "label": "Profondeurs",
+            "tagClass": "cat-profond",
+            "text": "Que voudrais-tu que les gens retiennent de toi dans cinquante ans ?"
+        },
+        {
+            "id": 93,
+            "theme": "profond",
+            "label": "Profondeurs",
+            "tagClass": "cat-profond",
+            "text": "Quelle blessure, même ancienne, se rouvre encore quand on touche au bon endroit ?"
+        },
+        {
+            "id": 94,
+            "theme": "profond",
+            "label": "Profondeurs",
+            "tagClass": "cat-profond",
+            "text": "Quand te sens-tu le plus toi-même, sans aucun rôle à jouer ?"
+        },
+        {
+            "id": 95,
+            "theme": "profond",
+            "label": "Profondeurs",
+            "tagClass": "cat-profond",
+            "text": "Quel rôle joues-tu le plus souvent devant les autres (le fort, le drôle, le gentil…), et qu’est-ce que ça te coûte ?"
+        },
+        {
+            "id": 96,
+            "theme": "profond",
+            "label": "Profondeurs",
+            "tagClass": "cat-profond",
+            "text": "Qu’est-ce qui te donne la sensation d’être en sécurité, au point de pouvoir enfin respirer ?"
+        },
+        {
+            "id": 97,
+            "theme": "profond",
+            "label": "Profondeurs",
+            "tagClass": "cat-profond",
+            "text": "À quel âge as-tu cessé de te sentir enfant, et que s’est-il passé ?"
+        },
+        {
+            "id": 98,
+            "theme": "profond",
+            "label": "Profondeurs",
+            "tagClass": "cat-profond",
+            "text": "Quelle personne, vivante ou non, inviterais-tu à dîner, et que lui dirais-tu ?"
+        },
+        {
+            "id": 99,
+            "theme": "profond",
+            "label": "Profondeurs",
+            "tagClass": "cat-profond",
+            "text": "Si ta vie était un livre, quel chapitre voudrais-tu réécrire ?"
+        },
+        {
+            "id": 100,
+            "theme": "profond",
+            "label": "Profondeurs",
+            "tagClass": "cat-profond",
+            "text": "De quoi as-tu besoin plus que tu ne le demandes ?"
+        },
+        {
+            "id": 101,
+            "theme": "profond",
+            "label": "Profondeurs",
+            "tagClass": "cat-profond",
+            "text": "Qu’est-ce qui t’agace chez les autres parce que tu le reconnais en toi ?"
+        },
+        {
+            "id": 102,
+            "theme": "profond",
+            "label": "Profondeurs",
+            "tagClass": "cat-profond",
+            "text": "Quelle est ta plus grande peur pour l’avenir, formulée sans l’adoucir ?"
+        },
+        {
+            "id": 103,
+            "theme": "profond",
+            "label": "Profondeurs",
+            "tagClass": "cat-profond",
+            "text": "Qu’as-tu compris très tard dans la vie, et qu’aurais-tu aimé savoir à vingt ans ?"
+        },
+        {
+            "id": 104,
+            "theme": "profond",
+            "label": "Profondeurs",
+            "tagClass": "cat-profond",
+            "text": "Quel geste de gentillesse d’un(e) inconnu(e) ne t’a jamais quitté(e) ?"
+        },
+        {
+            "id": 105,
+            "theme": "profond",
+            "label": "Profondeurs",
+            "tagClass": "cat-profond",
+            "text": "Que ferais-tu pendant une semaine si tu n’avais plus peur du regard des autres ?"
+        },
+        {
+            "id": 106,
+            "theme": "profond",
+            "label": "Profondeurs",
+            "tagClass": "cat-profond",
+            "text": "Quelle émotion as-tu le plus de mal à montrer, et pourquoi, à ton avis ?"
+        },
+        {
+            "id": 107,
+            "theme": "profond",
+            "label": "Profondeurs",
+            "tagClass": "cat-profond",
+            "text": "Comment réagis-tu sous pression, et comment puis-je t’aider à ce moment-là ?"
+        },
+        {
+            "id": 108,
+            "theme": "profond",
+            "label": "Profondeurs",
+            "tagClass": "cat-profond",
+            "text": "Qu’est-ce qui t’a rendu(e) plus fort(e), même si tu aurais préféré t’en passer ?"
+        },
+        {
+            "id": 109,
+            "theme": "profond",
+            "label": "Profondeurs",
+            "tagClass": "cat-profond",
+            "text": "Quel rêve d’enfant as-tu abandonné, et un petit morceau pourrait-il revivre aujourd’hui ?"
+        },
+        {
+            "id": 110,
+            "theme": "profond",
+            "label": "Profondeurs",
+            "tagClass": "cat-profond",
+            "text": "Si tu pouvais poser une seule question à ceux qui t’ont élevé(e), ce serait laquelle ?"
+        },
+        {
+            "id": 111,
+            "theme": "profond",
+            "label": "Profondeurs",
+            "tagClass": "cat-profond",
+            "text": "Qu’est-ce qui te donne le sentiment d’avoir une vie qui a du sens ?"
+        },
+        {
+            "id": 112,
+            "theme": "profond",
+            "label": "Profondeurs",
+            "tagClass": "cat-profond",
+            "text": "Quelle porte n’as-tu jamais ouverte, et pense-t-on encore à elle ?"
+        },
+        {
+            "id": 113,
+            "theme": "profond",
+            "label": "Profondeurs",
+            "tagClass": "cat-profond",
+            "text": "Quand as-tu eu le plus honte de toi, et comment en parles-tu aujourd’hui ?"
+        },
+        {
+            "id": 114,
+            "theme": "profond",
+            "label": "Profondeurs",
+            "tagClass": "cat-profond",
+            "text": "Comment aimes-tu être consolé(e) : en parlant, en silence, en agissant ?"
+        },
+        {
+            "id": 115,
+            "theme": "profond",
+            "label": "Profondeurs",
+            "tagClass": "cat-profond",
+            "text": "Quelle cause ou quelle idée te met en colère au point de vouloir agir ?"
+        },
+        {
+            "id": 116,
+            "theme": "profond",
+            "label": "Profondeurs",
+            "tagClass": "cat-profond",
+            "text": "Quelle part de toi voudrais-tu qu’on prenne plus au sérieux ?"
+        },
+        {
+            "id": 117,
+            "theme": "profond",
+            "label": "Profondeurs",
+            "tagClass": "cat-profond",
+            "text": "Si tu pouvais vivre un an dans un autre pays ou une autre vie, laquelle choisirais-tu ?"
+        },
+        {
+            "id": 118,
+            "theme": "profond",
+            "label": "Profondeurs",
+            "tagClass": "cat-profond",
+            "text": "Quel parfum, quelle rue ou quel goût te rend nostalgique ?"
+        },
+        {
+            "id": 119,
+            "theme": "profond",
+            "label": "Profondeurs",
+            "tagClass": "cat-profond",
+            "text": "Quelle décision remets-tu encore en question, des années après ?"
+        },
+        {
+            "id": 120,
+            "theme": "profond",
+            "label": "Profondeurs",
+            "tagClass": "cat-profond",
+            "text": "À quoi reconnais-tu qu’une personne est vraiment digne de confiance ?"
+        },
+        {
+            "id": 121,
+            "theme": "profond",
+            "label": "Profondeurs",
+            "tagClass": "cat-profond",
+            "text": "Quel pardon as-tu du mal à accorder, à quelqu’un d’autre ou à toi-même ?"
+        },
+        {
+            "id": 122,
+            "theme": "profond",
+            "label": "Profondeurs",
+            "tagClass": "cat-profond",
+            "text": "Si ton « toi » de dix ans te voyait aujourd’hui, serait-il fier ou surpris ?"
+        },
+        {
+            "id": 123,
+            "theme": "profond",
+            "label": "Profondeurs",
+            "tagClass": "cat-profond",
+            "text": "Que fais-tu quand tu te sens nul(le), pour de vrai ?"
+        },
+        {
+            "id": 124,
+            "theme": "profond",
+            "label": "Profondeurs",
+            "tagClass": "cat-profond",
+            "text": "Qu’aimerais-tu absolument transmettre un jour, à des proches ou au monde ?"
+        },
+        {
+            "id": 125,
+            "theme": "profond",
+            "label": "Profondeurs",
+            "tagClass": "cat-profond",
+            "text": "Quelle conversation aimerais-tu avoir avec quelqu’un avant qu’il ne soit trop tard ?"
+        },
+        {
+            "id": 126,
+            "theme": "profond",
+            "label": "Profondeurs",
+            "tagClass": "cat-profond",
+            "text": "Quelle habitude te protège… et t’empêche en même temps d’avancer ?"
+        },
+        {
+            "id": 127,
+            "theme": "profond",
+            "label": "Profondeurs",
+            "tagClass": "cat-profond",
+            "text": "Qu’est-ce que tu envies chez moi, sans jalousie, juste par admiration ?"
+        },
+        {
+            "id": 128,
+            "theme": "profond",
+            "label": "Profondeurs",
+            "tagClass": "cat-profond",
+            "text": "Quelle qualité en toi est trop rarement vue ?"
+        },
+        {
+            "id": 129,
+            "theme": "profond",
+            "label": "Profondeurs",
+            "tagClass": "cat-profond",
+            "text": "Quelle question évites-tu de te poser vraiment ?"
+        },
+        {
+            "id": 130,
+            "theme": "profond",
+            "label": "Profondeurs",
+            "tagClass": "cat-profond",
+            "text": "Sur quel sujet important as-tu le plus changé d’avis dans ta vie ?"
+        },
+        {
+            "id": 131,
+            "theme": "profond",
+            "label": "Profondeurs",
+            "tagClass": "cat-profond",
+            "text": "Quel mot te décrit dans tes bons jours, et lequel dans tes mauvais ?"
+        },
+        {
+            "id": 132,
+            "theme": "profond",
+            "label": "Profondeurs",
+            "tagClass": "cat-profond",
+            "text": "À quoi sens-tu que tu vas bien, avant même de le dire ?"
+        },
+        {
+            "id": 133,
+            "theme": "profond",
+            "label": "Profondeurs",
+            "tagClass": "cat-profond",
+            "text": "Quelle musique, quel film ou quel livre t’a changé(e) plus que tu ne l’as jamais dit ?"
+        },
+        {
+            "id": 134,
+            "theme": "profond",
+            "label": "Profondeurs",
+            "tagClass": "cat-profond",
+            "text": "Quels trois mots te définissent, et lequel te gêne le plus ?"
+        },
+        {
+            "id": 135,
+            "theme": "profond",
+            "label": "Profondeurs",
+            "tagClass": "cat-profond",
+            "text": "Quelle peur d’enfant est devenue une peur d’adulte sous un autre masque ?"
+        },
+        {
+            "id": 136,
+            "theme": "profond",
+            "label": "Profondeurs",
+            "tagClass": "cat-profond",
+            "text": "Qu’est-ce qui te manque le plus dans ta vie actuelle, sans te juger ?"
+        },
+        {
+            "id": 137,
+            "theme": "profond",
+            "label": "Profondeurs",
+            "tagClass": "cat-profond",
+            "text": "Quand tu aimes vraiment, qu’offres-tu en premier : ton temps, tes mots, tes actes ou ton attention ?"
+        },
+        {
+            "id": 138,
+            "theme": "profond",
+            "label": "Profondeurs",
+            "tagClass": "cat-profond",
+            "text": "À quel moment t’es-tu senti(e) réellement vu(e) par quelqu’un ?"
+        },
+        {
+            "id": 139,
+            "theme": "profond",
+            "label": "Profondeurs",
+            "tagClass": "cat-profond",
+            "text": "Quelle question aimerais-tu qu’on te pose plus souvent ?"
+        },
+        {
+            "id": 140,
+            "theme": "ombres",
+            "label": "Ce qu'on ne dit pas",
+            "tagClass": "cat-profond",
+            "text": "Quelle petite chose que je fais t’agace, sans que tu aies jamais osé me le dire ?"
+        },
+        {
+            "id": 141,
+            "theme": "ombres",
+            "label": "Ce qu'on ne dit pas",
+            "tagClass": "cat-profond",
+            "text": "Quand t’es-tu senti(e) un peu jaloux(se) sans me le montrer ?"
+        },
+        {
+            "id": 142,
+            "theme": "ombres",
+            "label": "Ce qu'on ne dit pas",
+            "tagClass": "cat-profond",
+            "text": "Quelle conversation repousses-tu depuis des semaines ?"
+        },
+        {
+            "id": 143,
+            "theme": "ombres",
+            "label": "Ce qu'on ne dit pas",
+            "tagClass": "cat-profond",
+            "text": "Quel sujet évites-tu avec moi par peur de ma réaction ?"
+        },
+        {
+            "id": 144,
+            "theme": "ombres",
+            "label": "Ce qu'on ne dit pas",
+            "tagClass": "cat-profond",
+            "text": "Quelle insécurité te traverse quand je suis occupé(e) ou distant(e) ?"
+        },
+        {
+            "id": 145,
+            "theme": "ombres",
+            "label": "Ce qu'on ne dit pas",
+            "tagClass": "cat-profond",
+            "text": "Quelle comparaison avec d’autres couples te traverse l’esprit de temps en temps ?"
+        },
+        {
+            "id": 146,
+            "theme": "ombres",
+            "label": "Ce qu'on ne dit pas",
+            "tagClass": "cat-profond",
+            "text": "Quel petit mensonge as-tu dit pour éviter une dispute ?"
+        },
+        {
+            "id": 147,
+            "theme": "ombres",
+            "label": "Ce qu'on ne dit pas",
+            "tagClass": "cat-profond",
+            "text": "Quel petit plaisir coupable me caches-tu encore ?"
+        },
+        {
+            "id": 148,
+            "theme": "ombres",
+            "label": "Ce qu'on ne dit pas",
+            "tagClass": "cat-profond",
+            "text": "Quelle phrase te brûle les lèvres depuis longtemps ?"
+        },
+        {
+            "id": 149,
+            "theme": "ombres",
+            "label": "Ce qu'on ne dit pas",
+            "tagClass": "cat-profond",
+            "text": "Dans quelles situations te sens-tu moins important(e) pour moi, même si tu sais que c’est faux ?"
+        },
+        {
+            "id": 150,
+            "theme": "ombres",
+            "label": "Ce qu'on ne dit pas",
+            "tagClass": "cat-profond",
+            "text": "Qu’est-ce que tu n’as jamais complètement pardonné dans notre histoire ?"
+        },
+        {
+            "id": 151,
+            "theme": "ombres",
+            "label": "Ce qu'on ne dit pas",
+            "tagClass": "cat-profond",
+            "text": "À quelle occasion as-tu fait semblant d’aller bien alors que ça n’allait pas du tout ?"
+        },
+        {
+            "id": 152,
+            "theme": "ombres",
+            "label": "Ce qu'on ne dit pas",
+            "tagClass": "cat-profond",
+            "text": "Qu’aimerais-tu que je devine sans que tu aies à le dire ?"
+        },
+        {
+            "id": 153,
+            "theme": "ombres",
+            "label": "Ce qu'on ne dit pas",
+            "tagClass": "cat-profond",
+            "text": "Laquelle de mes réactions te fait te taire plutôt que de t’exprimer ?"
+        },
+        {
+            "id": 154,
+            "theme": "ombres",
+            "label": "Ce qu'on ne dit pas",
+            "tagClass": "cat-profond",
+            "text": "Quelle histoire passée t’a laissé une peur qui revient avec moi ?"
+        },
+        {
+            "id": 155,
+            "theme": "ombres",
+            "label": "Ce qu'on ne dit pas",
+            "tagClass": "cat-profond",
+            "text": "Quel comportement de mon entourage (amis, famille) te met mal à l’aise ?"
+        },
+        {
+            "id": 156,
+            "theme": "ombres",
+            "label": "Ce qu'on ne dit pas",
+            "tagClass": "cat-profond",
+            "text": "Gardes-tu un reproche en réserve « au cas où » ?"
+        },
+        {
+            "id": 157,
+            "theme": "ombres",
+            "label": "Ce qu'on ne dit pas",
+            "tagClass": "cat-profond",
+            "text": "Quand t’es-tu dit : « Je ne suis peut-être pas à la hauteur de cette relation » ?"
+        },
+        {
+            "id": 158,
+            "theme": "ombres",
+            "label": "Ce qu'on ne dit pas",
+            "tagClass": "cat-profond",
+            "text": "Quelle décision de ma part t’a déçu(e) en silence ?"
+        },
+        {
+            "id": 159,
+            "theme": "ombres",
+            "label": "Ce qu'on ne dit pas",
+            "tagClass": "cat-profond",
+            "text": "À quel moment as-tu eu envie de t’éloigner un peu, juste pour respirer ?"
+        },
+        {
+            "id": 160,
+            "theme": "ombres",
+            "label": "Ce qu'on ne dit pas",
+            "tagClass": "cat-profond",
+            "text": "Quelle blague de ma part t’a blessé(e) alors que tu as ri quand même ?"
+        },
+        {
+            "id": 161,
+            "theme": "ombres",
+            "label": "Ce qu'on ne dit pas",
+            "tagClass": "cat-profond",
+            "text": "Quelle règle non écrite de notre couple te pèse parfois ?"
+        },
+        {
+            "id": 162,
+            "theme": "ombres",
+            "label": "Ce qu'on ne dit pas",
+            "tagClass": "cat-profond",
+            "text": "Que ressens-tu quand je parle de mes ex ou de mes anciennes histoires ?"
+        },
+        {
+            "id": 163,
+            "theme": "ombres",
+            "label": "Ce qu'on ne dit pas",
+            "tagClass": "cat-profond",
+            "text": "Qu’est-ce que tu n’oses pas demander, de peur de passer pour quelqu’un d’exigeant ?"
+        },
+        {
+            "id": 164,
+            "theme": "ombres",
+            "label": "Ce qu'on ne dit pas",
+            "tagClass": "cat-profond",
+            "text": "Quand t’es-tu senti(e) seul(e) alors que j’étais juste à côté ?"
+        },
+        {
+            "id": 165,
+            "theme": "ombres",
+            "label": "Ce qu'on ne dit pas",
+            "tagClass": "cat-profond",
+            "text": "Quel petit mensonge aimerais-tu avouer pour te sentir plus léger(ère) ?"
+        },
+        {
+            "id": 166,
+            "theme": "ombres",
+            "label": "Ce qu'on ne dit pas",
+            "tagClass": "cat-profond",
+            "text": "Qu’est-ce que tu n’as jamais compris chez moi, malgré tous tes efforts ?"
+        },
+        {
+            "id": 167,
+            "theme": "ombres",
+            "label": "Ce qu'on ne dit pas",
+            "tagClass": "cat-profond",
+            "text": "Quelle partie de ta vie gardes-tu volontairement pour toi, et pourquoi ?"
+        },
+        {
+            "id": 168,
+            "theme": "ombres",
+            "label": "Ce qu'on ne dit pas",
+            "tagClass": "cat-profond",
+            "text": "Quand t’ai-je déçu(e) sans que tu me le dises ?"
+        },
+        {
+            "id": 169,
+            "theme": "ombres",
+            "label": "Ce qu'on ne dit pas",
+            "tagClass": "cat-profond",
+            "text": "Y a-t-il quelqu’un dans mon entourage dont tu te méfies un peu ?"
+        },
+        {
+            "id": 170,
+            "theme": "ombres",
+            "label": "Ce qu'on ne dit pas",
+            "tagClass": "cat-profond",
+            "text": "Dans notre dernière vraie dispute, quelle réaction de ma part aurais-tu voulue différente ?"
+        },
+        {
+            "id": 171,
+            "theme": "ombres",
+            "label": "Ce qu'on ne dit pas",
+            "tagClass": "cat-profond",
+            "text": "Quelle émotion ressens-tu après une dispute sans jamais la montrer ?"
+        },
+        {
+            "id": 172,
+            "theme": "ombres",
+            "label": "Ce qu'on ne dit pas",
+            "tagClass": "cat-profond",
+            "text": "Que crains-tu de perdre si tu es totalement honnête avec moi ?"
+        },
+        {
+            "id": 173,
+            "theme": "ombres",
+            "label": "Ce qu'on ne dit pas",
+            "tagClass": "cat-profond",
+            "text": "Quel rôle t’es-tu donné dans le couple (le raisonnable, le tampon, l’organisateur…), et en as-tu marre ?"
+        },
+        {
+            "id": 174,
+            "theme": "ombres",
+            "label": "Ce qu'on ne dit pas",
+            "tagClass": "cat-profond",
+            "text": "Quelle attente envers moi n’as-tu jamais exprimée clairement ?"
+        },
+        {
+            "id": 175,
+            "theme": "ombres",
+            "label": "Ce qu'on ne dit pas",
+            "tagClass": "cat-profond",
+            "text": "Quelle peur de l’abandon te traverse parfois, même sans raison apparente ?"
+        },
+        {
+            "id": 176,
+            "theme": "ombres",
+            "label": "Ce qu'on ne dit pas",
+            "tagClass": "cat-profond",
+            "text": "Quand as-tu préféré te taire plutôt que de dire que tu étais triste ?"
+        },
+        {
+            "id": 177,
+            "theme": "ombres",
+            "label": "Ce qu'on ne dit pas",
+            "tagClass": "cat-profond",
+            "text": "Dans quelles situations te sens-tu invisible dans notre relation ?"
+        },
+        {
+            "id": 178,
+            "theme": "ombres",
+            "label": "Ce qu'on ne dit pas",
+            "tagClass": "cat-profond",
+            "text": "Quelle jalousie, professionnelle ou amicale, te ronge un peu ?"
+        },
+        {
+            "id": 179,
+            "theme": "ombres",
+            "label": "Ce qu'on ne dit pas",
+            "tagClass": "cat-profond",
+            "text": "Quelle qualité en moi te fait parfois douter de toi ?"
+        },
+        {
+            "id": 180,
+            "theme": "ombres",
+            "label": "Ce qu'on ne dit pas",
+            "tagClass": "cat-profond",
+            "text": "Quel secret sans gravité aimerais-tu me confier juste pour le plaisir d’être complices ?"
+        },
+        {
+            "id": 181,
+            "theme": "ombres",
+            "label": "Ce qu'on ne dit pas",
+            "tagClass": "cat-profond",
+            "text": "Sur quel sujet fais-tu semblant d’être d’accord avec moi ?"
+        },
+        {
+            "id": 182,
+            "theme": "ombres",
+            "label": "Ce qu'on ne dit pas",
+            "tagClass": "cat-profond",
+            "text": "Quel sujet voudrais-tu aborder un jour, quand tu auras trouvé le bon moment ?"
+        },
+        {
+            "id": 183,
+            "theme": "ombres",
+            "label": "Ce qu'on ne dit pas",
+            "tagClass": "cat-profond",
+            "text": "À quel moment t’es-tu senti(e) comme un poids, ne serait-ce qu’une minute ?"
+        },
+        {
+            "id": 184,
+            "theme": "ombres",
+            "label": "Ce qu'on ne dit pas",
+            "tagClass": "cat-profond",
+            "text": "Dans quel domaine de ta vie te sens-tu en retard par rapport aux autres, et l’as-tu déjà dit ?"
+        },
+        {
+            "id": 185,
+            "theme": "ombres",
+            "label": "Ce qu'on ne dit pas",
+            "tagClass": "cat-profond",
+            "text": "Quelle peur ressens-tu quand tu imagines nos prochaines années, sans me la dire ?"
+        },
+        {
+            "id": 186,
+            "theme": "ombres",
+            "label": "Ce qu'on ne dit pas",
+            "tagClass": "cat-profond",
+            "text": "Quelle situation passée te hante encore, et voudrais-tu que je la connaisse ?"
+        },
+        {
+            "id": 187,
+            "theme": "ombres",
+            "label": "Ce qu'on ne dit pas",
+            "tagClass": "cat-profond",
+            "text": "Quand voudrais-tu que je te dise « Je suis là », sans que tu aies à le demander ?"
+        },
+        {
+            "id": 188,
+            "theme": "ombres",
+            "label": "Ce qu'on ne dit pas",
+            "tagClass": "cat-profond",
+            "text": "Quelle habitude liée aux écrans (téléphone, réseaux, séries) te dérange sans que tu l’aies dit ?"
+        },
+        {
+            "id": 189,
+            "theme": "ombres",
+            "label": "Ce qu'on ne dit pas",
+            "tagClass": "cat-profond",
+            "text": "Si tu devais compléter « Ce qui me manque dans notre couple, c’est… », que dirais-tu ?"
+        },
+        {
+            "id": 190,
+            "theme": "ombres",
+            "label": "Ce qu'on ne dit pas",
+            "tagClass": "cat-profond",
+            "text": "Quelle phrase dite pendant une dispute est restée gravée en toi ?"
+        },
+        {
+            "id": 191,
+            "theme": "ombres",
+            "label": "Ce qu'on ne dit pas",
+            "tagClass": "cat-profond",
+            "text": "Quelle partie de moi aimerais-tu mieux comprendre mais n’oses pas poser la question ?"
+        },
+        {
+            "id": 192,
+            "theme": "ombres",
+            "label": "Ce qu'on ne dit pas",
+            "tagClass": "cat-profond",
+            "text": "Quel geste de ma part te donne le sentiment d’être jugé(e) ?"
+        },
+        {
+            "id": 193,
+            "theme": "ombres",
+            "label": "Ce qu'on ne dit pas",
+            "tagClass": "cat-profond",
+            "text": "Y a-t-il une promesse de ma part que tu attends encore ?"
+        },
+        {
+            "id": 194,
+            "theme": "ombres",
+            "label": "Ce qu'on ne dit pas",
+            "tagClass": "cat-profond",
+            "text": "Que retiens-tu de dire pour ne pas gâcher l’ambiance ?"
+        },
+        {
+            "id": 195,
+            "theme": "ombres",
+            "label": "Ce qu'on ne dit pas",
+            "tagClass": "cat-profond",
+            "text": "Quel moment de notre histoire aurais-tu aimé gérer autrement, de ton côté ?"
+        },
+        {
+            "id": 196,
+            "theme": "ombres",
+            "label": "Ce qu'on ne dit pas",
+            "tagClass": "cat-profond",
+            "text": "Quand dois-tu te forcer à être « agréable » avec mon entourage ?"
+        },
+        {
+            "id": 197,
+            "theme": "ombres",
+            "label": "Ce qu'on ne dit pas",
+            "tagClass": "cat-profond",
+            "text": "Qu’as-tu déjà fait pour me protéger sans que je le sache ?"
+        },
+        {
+            "id": 198,
+            "theme": "ombres",
+            "label": "Ce qu'on ne dit pas",
+            "tagClass": "cat-profond",
+            "text": "Quelle émotion crois-tu que je ne vois pas chez toi ?"
+        },
+        {
+            "id": 199,
+            "theme": "ombres",
+            "label": "Ce qu'on ne dit pas",
+            "tagClass": "cat-profond",
+            "text": "De quelle responsabilité te sens-tu seul(e) dans le couple ?"
+        },
+        {
+            "id": 200,
+            "theme": "ombres",
+            "label": "Ce qu'on ne dit pas",
+            "tagClass": "cat-profond",
+            "text": "Quel scénario catastrophe te traverse la tête quand je ne réponds pas à un message ?"
+        },
+        {
+            "id": 201,
+            "theme": "ombres",
+            "label": "Ce qu'on ne dit pas",
+            "tagClass": "cat-profond",
+            "text": "Qu’est-ce qui te donne envie de me demander « Tu m’aimes toujours ? » sans oser ?"
+        },
+        {
+            "id": 202,
+            "theme": "ombres",
+            "label": "Ce qu'on ne dit pas",
+            "tagClass": "cat-profond",
+            "text": "Quelle conversation difficile pourrions-nous avoir ce soir pour alléger les semaines à venir ?"
+        },
+        {
+            "id": 203,
+            "theme": "ombres",
+            "label": "Ce qu'on ne dit pas",
+            "tagClass": "cat-profond",
+            "text": "Qu’as-tu longtemps pris pour de l’indifférence chez moi, alors que c’était autre chose ?"
+        },
+        {
+            "id": 204,
+            "theme": "ombres",
+            "label": "Ce qu'on ne dit pas",
+            "tagClass": "cat-profond",
+            "text": "Qu’as-tu cessé de me demander parce que j’avais dit non une fois ?"
+        },
+        {
+            "id": 205,
+            "theme": "ombres",
+            "label": "Ce qu'on ne dit pas",
+            "tagClass": "cat-profond",
+            "text": "Si je te donnais cinq minutes de parole sans t’interrompre, que dirais-tu ?"
+        },
+        {
+            "id": 206,
+            "theme": "ombres",
+            "label": "Ce qu'on ne dit pas",
+            "tagClass": "cat-profond",
+            "text": "Quel compromis acceptes-tu en silence, mais qui te coûte ?"
+        },
+        {
+            "id": 207,
+            "theme": "ombres",
+            "label": "Ce qu'on ne dit pas",
+            "tagClass": "cat-profond",
+            "text": "Comment aimerais-tu que je réagisse quand tu me dis quelque chose de difficile ?"
+        },
+        {
+            "id": 208,
+            "theme": "engagement",
+            "label": "Nous, pour de vrai",
+            "tagClass": "cat-profond",
+            "text": "Comment décrirais-tu notre dynamique de couple en trois mots, et lequel changerais-tu ?"
+        },
+        {
+            "id": 209,
+            "theme": "engagement",
+            "label": "Nous, pour de vrai",
+            "tagClass": "cat-profond",
+            "text": "Qui de nous deux cède le plus souvent lors d’un désaccord, et est-ce que ça te va ?"
+        },
+        {
+            "id": 210,
+            "theme": "engagement",
+            "label": "Nous, pour de vrai",
+            "tagClass": "cat-profond",
+            "text": "Quelle tâche ménagère supportes-tu le moins, et laquelle ferais-tu volontiers à ma place ?"
+        },
+        {
+            "id": 211,
+            "theme": "engagement",
+            "label": "Nous, pour de vrai",
+            "tagClass": "cat-profond",
+            "text": "Comment aimerais-tu gérer l’argent à deux : tout en commun, séparé, un mélange ?"
+        },
+        {
+            "id": 212,
+            "theme": "engagement",
+            "label": "Nous, pour de vrai",
+            "tagClass": "cat-profond",
+            "text": "Quelle dépense te paraît justifiée même si elle est inutile, et laquelle te fait grincer des dents ?"
+        },
+        {
+            "id": 213,
+            "theme": "engagement",
+            "label": "Nous, pour de vrai",
+            "tagClass": "cat-profond",
+            "text": "Quel rituel du quotidien ne devrait jamais disparaître chez nous (café, série, balade…) ?"
+        },
+        {
+            "id": 214,
+            "theme": "engagement",
+            "label": "Nous, pour de vrai",
+            "tagClass": "cat-profond",
+            "text": "Combien de temps seul(e) te faut-il par semaine pour rester en forme, et comment puis-je t’aider ?"
+        },
+        {
+            "id": 215,
+            "theme": "engagement",
+            "label": "Nous, pour de vrai",
+            "tagClass": "cat-profond",
+            "text": "À quoi ressemble une dispute idéale pour toi : calme, directe, avec une pause ?"
+        },
+        {
+            "id": 216,
+            "theme": "engagement",
+            "label": "Nous, pour de vrai",
+            "tagClass": "cat-profond",
+            "text": "Quel est notre plus gros défi en ce moment, et que pourrions-nous tester dès cette semaine ?"
+        },
+        {
+            "id": 217,
+            "theme": "engagement",
+            "label": "Nous, pour de vrai",
+            "tagClass": "cat-profond",
+            "text": "Qu’est-ce qui te fait sentir que je suis vraiment de ton côté ?"
+        },
+        {
+            "id": 218,
+            "theme": "engagement",
+            "label": "Nous, pour de vrai",
+            "tagClass": "cat-profond",
+            "text": "Quand veux-tu que je te laisse tranquille, et quand veux-tu que j’insiste ?"
+        },
+        {
+            "id": 219,
+            "theme": "engagement",
+            "label": "Nous, pour de vrai",
+            "tagClass": "cat-profond",
+            "text": "Quelle place nos familles doivent-elles avoir dans notre vie, selon toi ?"
+        },
+        {
+            "id": 220,
+            "theme": "engagement",
+            "label": "Nous, pour de vrai",
+            "tagClass": "cat-profond",
+            "text": "Comment aimerais-tu qu’on fête nos anniversaires et nos dates importantes ?"
+        },
+        {
+            "id": 221,
+            "theme": "engagement",
+            "label": "Nous, pour de vrai",
+            "tagClass": "cat-profond",
+            "text": "Quelle règle inventerais-tu pour les soirs où l’on est trop fatigués pour discuter ?"
+        },
+        {
+            "id": 222,
+            "theme": "engagement",
+            "label": "Nous, pour de vrai",
+            "tagClass": "cat-profond",
+            "text": "Quel projet un peu fou aimerais-tu qu’on réalise avant les prochaines années ?"
+        },
+        {
+            "id": 223,
+            "theme": "engagement",
+            "label": "Nous, pour de vrai",
+            "tagClass": "cat-profond",
+            "text": "Sur quel sujet avons-nous le plus de mal à nous accorder, et pourquoi, à ton avis ?"
+        },
+        {
+            "id": 224,
+            "theme": "engagement",
+            "label": "Nous, pour de vrai",
+            "tagClass": "cat-profond",
+            "text": "Si je perdais mon travail demain, comment réagirais-tu, et comment s’organiserait-on ?"
+        },
+        {
+            "id": 225,
+            "theme": "engagement",
+            "label": "Nous, pour de vrai",
+            "tagClass": "cat-profond",
+            "text": "Comment aimerais-tu qu’on se soutienne quand l’un de nous traverse une grosse période de stress ?"
+        },
+        {
+            "id": 226,
+            "theme": "engagement",
+            "label": "Nous, pour de vrai",
+            "tagClass": "cat-profond",
+            "text": "Que représente pour toi la fidélité, au-delà de la définition évidente ?"
+        },
+        {
+            "id": 227,
+            "theme": "engagement",
+            "label": "Nous, pour de vrai",
+            "tagClass": "cat-profond",
+            "text": "Quelles limites poser avec les réseaux sociaux, les ex ou les amis très proches ?"
+        },
+        {
+            "id": 228,
+            "theme": "engagement",
+            "label": "Nous, pour de vrai",
+            "tagClass": "cat-profond",
+            "text": "Combien de temps passer sur nos téléphones quand on est ensemble te semble raisonnable ?"
+        },
+        {
+            "id": 229,
+            "theme": "engagement",
+            "label": "Nous, pour de vrai",
+            "tagClass": "cat-profond",
+            "text": "Quel métier, quel lieu de vie ou quel rythme aimerais-tu qu’on ait dans cinq ans ?"
+        },
+        {
+            "id": 230,
+            "theme": "engagement",
+            "label": "Nous, pour de vrai",
+            "tagClass": "cat-profond",
+            "text": "Qu’est-ce qui te donne confiance en nous quand tout est compliqué ?"
+        },
+        {
+            "id": 231,
+            "theme": "engagement",
+            "label": "Nous, pour de vrai",
+            "tagClass": "cat-profond",
+            "text": "À quel point as-tu besoin que je partage tes passions ?"
+        },
+        {
+            "id": 232,
+            "theme": "engagement",
+            "label": "Nous, pour de vrai",
+            "tagClass": "cat-profond",
+            "text": "Si on devait écrire notre « charte du couple » en cinq règles, lesquelles ?"
+        },
+        {
+            "id": 233,
+            "theme": "engagement",
+            "label": "Nous, pour de vrai",
+            "tagClass": "cat-profond",
+            "text": "Quel geste du quotidien te fait te sentir aimé(e) plus qu’un grand discours ?"
+        },
+        {
+            "id": 234,
+            "theme": "engagement",
+            "label": "Nous, pour de vrai",
+            "tagClass": "cat-profond",
+            "text": "Comment pourrait-on mieux se dire merci pour les petites choses ?"
+        },
+        {
+            "id": 235,
+            "theme": "engagement",
+            "label": "Nous, pour de vrai",
+            "tagClass": "cat-profond",
+            "text": "Quel désaccord politique, religieux ou culturel pourrait être difficile pour nous, selon toi ?"
+        },
+        {
+            "id": 236,
+            "theme": "engagement",
+            "label": "Nous, pour de vrai",
+            "tagClass": "cat-profond",
+            "text": "Que fait-on quand on n’a pas la même vision d’une décision importante ?"
+        },
+        {
+            "id": 237,
+            "theme": "engagement",
+            "label": "Nous, pour de vrai",
+            "tagClass": "cat-profond",
+            "text": "Comment réagirais-tu si je te proposais de déménager pour mon travail ?"
+        },
+        {
+            "id": 238,
+            "theme": "engagement",
+            "label": "Nous, pour de vrai",
+            "tagClass": "cat-profond",
+            "text": "Quelle importance donnes-tu à notre vie sociale (amis, sorties) par rapport au temps à deux ?"
+        },
+        {
+            "id": 239,
+            "theme": "engagement",
+            "label": "Nous, pour de vrai",
+            "tagClass": "cat-profond",
+            "text": "Que veux-tu garder de nos habitudes de célibataires, et que veux-tu abandonner ?"
+        },
+        {
+            "id": 240,
+            "theme": "engagement",
+            "label": "Nous, pour de vrai",
+            "tagClass": "cat-profond",
+            "text": "Qu’est-ce qui, selon toi, distingue un couple qui dure d’un couple qui s’éteint ?"
+        },
+        {
+            "id": 241,
+            "theme": "engagement",
+            "label": "Nous, pour de vrai",
+            "tagClass": "cat-profond",
+            "text": "Si un jour on a des enfants, sur quel point d’éducation tiendrais-tu absolument à être d’accord ?"
+        },
+        {
+            "id": 242,
+            "theme": "engagement",
+            "label": "Nous, pour de vrai",
+            "tagClass": "cat-profond",
+            "text": "Quel soir de la semaine pourrait devenir « notre soir » sacré, et qu’y ferait-on ?"
+        },
+        {
+            "id": 243,
+            "theme": "engagement",
+            "label": "Nous, pour de vrai",
+            "tagClass": "cat-profond",
+            "text": "Que fais-tu pour qu’on reste complices dans la routine ?"
+        },
+        {
+            "id": 244,
+            "theme": "engagement",
+            "label": "Nous, pour de vrai",
+            "tagClass": "cat-profond",
+            "text": "Si on ouvrait un compte commun pour un rêve, quel serait-il ?"
+        },
+        {
+            "id": 245,
+            "theme": "engagement",
+            "label": "Nous, pour de vrai",
+            "tagClass": "cat-profond",
+            "text": "Quel est le meilleur compromis que nous ayons trouvé ensemble ?"
+        },
+        {
+            "id": 246,
+            "theme": "engagement",
+            "label": "Nous, pour de vrai",
+            "tagClass": "cat-profond",
+            "text": "Dans quelle situation aimerais-tu que je prenne la décision à ta place ?"
+        },
+        {
+            "id": 247,
+            "theme": "engagement",
+            "label": "Nous, pour de vrai",
+            "tagClass": "cat-profond",
+            "text": "Quelle décision préfères-tu toujours prendre toi-même ?"
+        },
+        {
+            "id": 248,
+            "theme": "engagement",
+            "label": "Nous, pour de vrai",
+            "tagClass": "cat-profond",
+            "text": "Qu’attends-tu de moi quand tu es malade ?"
+        },
+        {
+            "id": 249,
+            "theme": "engagement",
+            "label": "Nous, pour de vrai",
+            "tagClass": "cat-profond",
+            "text": "Comment passerait-on un week-end de rattrapage où rien n’est prévu ?"
+        },
+        {
+            "id": 250,
+            "theme": "engagement",
+            "label": "Nous, pour de vrai",
+            "tagClass": "cat-profond",
+            "text": "Quelle personne extérieure à notre couple compte vraiment pour nous deux ?"
+        },
+        {
+            "id": 251,
+            "theme": "engagement",
+            "label": "Nous, pour de vrai",
+            "tagClass": "cat-profond",
+            "text": "Comment sait-on qu’on a besoin d’une pause, et comment la demander sans blesser ?"
+        },
+        {
+            "id": 252,
+            "theme": "engagement",
+            "label": "Nous, pour de vrai",
+            "tagClass": "cat-profond",
+            "text": "Que signifie « s’engager » pour toi, concrètement, dans la vie de tous les jours ?"
+        },
+        {
+            "id": 253,
+            "theme": "engagement",
+            "label": "Nous, pour de vrai",
+            "tagClass": "cat-profond",
+            "text": "Qu’aimerais-tu qu’on apprenne ensemble cette année ?"
+        },
+        {
+            "id": 254,
+            "theme": "engagement",
+            "label": "Nous, pour de vrai",
+            "tagClass": "cat-profond",
+            "text": "Quel défaut de notre couple te fait sourire plutôt qu’il ne t’énerve ?"
+        },
+        {
+            "id": 255,
+            "theme": "engagement",
+            "label": "Nous, pour de vrai",
+            "tagClass": "cat-profond",
+            "text": "À quel moment as-tu été le plus fier(ère) de nous ?"
+        },
+        {
+            "id": 256,
+            "theme": "engagement",
+            "label": "Nous, pour de vrai",
+            "tagClass": "cat-profond",
+            "text": "Quelle blague interne est devenue un symbole de « nous » ?"
+        },
+        {
+            "id": 257,
+            "theme": "engagement",
+            "label": "Nous, pour de vrai",
+            "tagClass": "cat-profond",
+            "text": "Comment mieux répartir la charge mentale (rendez-vous, courses, anniversaires) ?"
+        },
+        {
+            "id": 258,
+            "theme": "engagement",
+            "label": "Nous, pour de vrai",
+            "tagClass": "cat-profond",
+            "text": "Comment garder du temps pour nous quand la vie est déjà pleine ?"
+        },
+        {
+            "id": 259,
+            "theme": "engagement",
+            "label": "Nous, pour de vrai",
+            "tagClass": "cat-profond",
+            "text": "Quelle habitude saine aimerais-tu qu’on adopte à deux ?"
+        },
+        {
+            "id": 260,
+            "theme": "engagement",
+            "label": "Nous, pour de vrai",
+            "tagClass": "cat-profond",
+            "text": "Qu’est-ce que tu me pardonnerais facilement, et qu’est-ce qui serait vraiment dur à pardonner ?"
+        },
+        {
+            "id": 261,
+            "theme": "engagement",
+            "label": "Nous, pour de vrai",
+            "tagClass": "cat-profond",
+            "text": "Quelle règle ajouterais-tu pour nos disputes : pas de menace de rupture, pas de portes qui claquent… ?"
+        },
+        {
+            "id": 262,
+            "theme": "engagement",
+            "label": "Nous, pour de vrai",
+            "tagClass": "cat-profond",
+            "text": "Comment faire le point sur notre relation : un rendez-vous mensuel ou un moment spontané ?"
+        },
+        {
+            "id": 263,
+            "theme": "engagement",
+            "label": "Nous, pour de vrai",
+            "tagClass": "cat-profond",
+            "text": "À quoi ressemblerait un « jour sans reproches » pour nous ?"
+        },
+        {
+            "id": 264,
+            "theme": "engagement",
+            "label": "Nous, pour de vrai",
+            "tagClass": "cat-profond",
+            "text": "Qu’est-ce qui te donne l’impression que je te fais passer avant le reste ?"
+        },
+        {
+            "id": 265,
+            "theme": "engagement",
+            "label": "Nous, pour de vrai",
+            "tagClass": "cat-profond",
+            "text": "Comment gérer les amis ou la famille qui s’invitent un peu trop dans notre couple ?"
+        },
+        {
+            "id": 266,
+            "theme": "engagement",
+            "label": "Nous, pour de vrai",
+            "tagClass": "cat-profond",
+            "text": "Avec un budget illimité pour améliorer notre quotidien, que changerais-tu en premier ?"
+        },
+        {
+            "id": 267,
+            "theme": "engagement",
+            "label": "Nous, pour de vrai",
+            "tagClass": "cat-profond",
+            "text": "Comment aimerais-tu qu’on se réconcilie : un mot, un câlin, un repas, du temps ?"
+        },
+        {
+            "id": 268,
+            "theme": "engagement",
+            "label": "Nous, pour de vrai",
+            "tagClass": "cat-profond",
+            "text": "Quelle tradition de ta famille aimerais-tu faire entrer dans la nôtre ?"
+        },
+        {
+            "id": 269,
+            "theme": "engagement",
+            "label": "Nous, pour de vrai",
+            "tagClass": "cat-profond",
+            "text": "Que pourrait-on changer pour moins subir le stress du matin et du soir ?"
+        },
+        {
+            "id": 270,
+            "theme": "engagement",
+            "label": "Nous, pour de vrai",
+            "tagClass": "cat-profond",
+            "text": "Quelles sont tes trois priorités dans la vie en ce moment, et où suis-je dans cette liste ?"
+        },
+        {
+            "id": 271,
+            "theme": "engagement",
+            "label": "Nous, pour de vrai",
+            "tagClass": "cat-profond",
+            "text": "Quand te sens-tu le plus fier(ère) d’être avec moi en public ?"
+        },
+        {
+            "id": 272,
+            "theme": "engagement",
+            "label": "Nous, pour de vrai",
+            "tagClass": "cat-profond",
+            "text": "Qu’est-ce qui doit rester absolument libre dans nos vies, même en couple ?"
+        },
+        {
+            "id": 273,
+            "theme": "engagement",
+            "label": "Nous, pour de vrai",
+            "tagClass": "cat-profond",
+            "text": "Quel ami ou membre de la famille aimerais-tu qu’on voie plus souvent ensemble ?"
+        },
+        {
+            "id": 274,
+            "theme": "engagement",
+            "label": "Nous, pour de vrai",
+            "tagClass": "cat-profond",
+            "text": "Quel engagement concret pourrions-nous prendre ce mois-ci pour nous faire du bien ?"
+        },
+        {
+            "id": 275,
+            "theme": "engagement",
+            "label": "Nous, pour de vrai",
+            "tagClass": "cat-profond",
+            "text": "Quelle promesse simple et tenable me ferais-tu ce soir ?"
+        },
+        {
+            "id": 276,
+            "theme": "engagement",
+            "label": "Nous, pour de vrai",
+            "tagClass": "cat-profond",
+            "text": "Si tu écrivais une lettre à notre couple dans dix ans, que lui promettrais-tu ?"
+        },
+        {
+            "id": 277,
+            "theme": "desir",
+            "label": "Corps & désir",
+            "tagClass": "cat-intime",
+            "text": "Quelle attitude ou quel détail chez moi te fait chavirer sans que je m’en rende compte ?"
+        },
+        {
+            "id": 278,
+            "theme": "desir",
+            "label": "Corps & désir",
+            "tagClass": "cat-intime",
+            "text": "Quel geste te fait te sentir le plus aimé(e) : une main dans le dos, un baiser dans le cou, un long câlin ?"
+        },
+        {
+            "id": 279,
+            "theme": "desir",
+            "label": "Corps & désir",
+            "tagClass": "cat-intime",
+            "text": "Quand me trouves-tu le plus attirant(e) : en tenue de soirée, au réveil, en train de cuisiner ?"
+        },
+        {
+            "id": 280,
+            "theme": "desir",
+            "label": "Corps & désir",
+            "tagClass": "cat-intime",
+            "text": "Quel parfum ou quelle odeur de moi t’apaise ou t’attire ?"
+        },
+        {
+            "id": 281,
+            "theme": "desir",
+            "label": "Corps & désir",
+            "tagClass": "cat-intime",
+            "text": "Quel moment de la journée te donne le plus envie de tendresse ?"
+        },
+        {
+            "id": 282,
+            "theme": "desir",
+            "label": "Corps & désir",
+            "tagClass": "cat-intime",
+            "text": "Quel regard de ma part te fait fondre ?"
+        },
+        {
+            "id": 283,
+            "theme": "desir",
+            "label": "Corps & désir",
+            "tagClass": "cat-intime",
+            "text": "Quelle musique ou quelle ambiance lancerait ta soirée sensuelle idéale ?"
+        },
+        {
+            "id": 284,
+            "theme": "desir",
+            "label": "Corps & désir",
+            "tagClass": "cat-intime",
+            "text": "Qu’est-ce qui te donnerait envie d’être séduit(e) à nouveau, comme au début ?"
+        },
+        {
+            "id": 285,
+            "theme": "desir",
+            "label": "Corps & désir",
+            "tagClass": "cat-intime",
+            "text": "Quelle phrase, au milieu d’une journée ordinaire, te ferait battre le cœur ?"
+        },
+        {
+            "id": 286,
+            "theme": "desir",
+            "label": "Corps & désir",
+            "tagClass": "cat-intime",
+            "text": "Comment aimes-tu que je te dise que tu me plais : avec des mots, un geste, un cadeau ?"
+        },
+        {
+            "id": 287,
+            "theme": "desir",
+            "label": "Corps & désir",
+            "tagClass": "cat-intime",
+            "text": "Quelle tenue me préfères-tu, et pourquoi ?"
+        },
+        {
+            "id": 288,
+            "theme": "desir",
+            "label": "Corps & désir",
+            "tagClass": "cat-intime",
+            "text": "Quel genre de massage aimerais-tu recevoir ce soir, et où ?"
+        },
+        {
+            "id": 289,
+            "theme": "desir",
+            "label": "Corps & désir",
+            "tagClass": "cat-intime",
+            "text": "Si on avait une soirée sans téléphone ni obligations, comment la rendrais-tu inoubliable ?"
+        },
+        {
+            "id": 290,
+            "theme": "desir",
+            "label": "Corps & désir",
+            "tagClass": "cat-intime",
+            "text": "Quel endroit, hors de la maison, te semblerait romantique pour un rendez-vous surprise ?"
+        },
+        {
+            "id": 291,
+            "theme": "desir",
+            "label": "Corps & désir",
+            "tagClass": "cat-intime",
+            "text": "Quel geste simple (une main sur la joue, une mèche remise en place) te fait un effet fou ?"
+        },
+        {
+            "id": 292,
+            "theme": "desir",
+            "label": "Corps & désir",
+            "tagClass": "cat-intime",
+            "text": "Qu’est-ce qui te fait te sentir désirable ?"
+        },
+        {
+            "id": 293,
+            "theme": "desir",
+            "label": "Corps & désir",
+            "tagClass": "cat-intime",
+            "text": "Quelle partie de toi aimerais-tu que je regarde avec plus de tendresse ?"
+        },
+        {
+            "id": 294,
+            "theme": "desir",
+            "label": "Corps & désir",
+            "tagClass": "cat-intime",
+            "text": "Quel souvenir de rapprochement (un slow, un baiser sous la pluie) te fait encore sourire ?"
+        },
+        {
+            "id": 295,
+            "theme": "desir",
+            "label": "Corps & désir",
+            "tagClass": "cat-intime",
+            "text": "Comment aimerais-tu qu’on s’embrasse dans les prochains jours : lentement, par surprise, longuement ?"
+        },
+        {
+            "id": 296,
+            "theme": "desir",
+            "label": "Corps & désir",
+            "tagClass": "cat-intime",
+            "text": "Quelle sensation sur la peau te rend dingue : un tissu, un souffle, un frôlement ?"
+        },
+        {
+            "id": 297,
+            "theme": "desir",
+            "label": "Corps & désir",
+            "tagClass": "cat-intime",
+            "text": "Quel petit jeu de séduction pourrait nous amuser sans se prendre au sérieux ?"
+        },
+        {
+            "id": 298,
+            "theme": "desir",
+            "label": "Corps & désir",
+            "tagClass": "cat-intime",
+            "text": "Qu’est-ce qui te donne envie de te rapprocher de moi après une longue journée ?"
+        },
+        {
+            "id": 299,
+            "theme": "desir",
+            "label": "Corps & désir",
+            "tagClass": "cat-intime",
+            "text": "Quel mot doux ou quel surnom te fait vibrer, et lequel te gêne ?"
+        },
+        {
+            "id": 300,
+            "theme": "desir",
+            "label": "Corps & désir",
+            "tagClass": "cat-intime",
+            "text": "Quel baiser a été le plus mémorable de ta vie, et qu’est-ce qui le rendait spécial ?"
+        },
+        {
+            "id": 301,
+            "theme": "desir",
+            "label": "Corps & désir",
+            "tagClass": "cat-intime",
+            "text": "Comment décrirais-tu l’alchimie entre nous en trois mots ?"
+        },
+        {
+            "id": 302,
+            "theme": "desir",
+            "label": "Corps & désir",
+            "tagClass": "cat-intime",
+            "text": "Si nous dansions ensemble ce soir, quelle chanson choisirais-tu ?"
+        },
+        {
+            "id": 303,
+            "theme": "desir",
+            "label": "Corps & désir",
+            "tagClass": "cat-intime",
+            "text": "Quelle pièce de la maison est la plus romantique, et comment l’aménagerais-tu pour une soirée ?"
+        },
+        {
+            "id": 304,
+            "theme": "desir",
+            "label": "Corps & désir",
+            "tagClass": "cat-intime",
+            "text": "Quel moment nous a donné l’impression d’avoir le monde à nous seuls ?"
+        },
+        {
+            "id": 305,
+            "theme": "desir",
+            "label": "Corps & désir",
+            "tagClass": "cat-intime",
+            "text": "À quelle heure de la journée te sens-tu le plus proche de moi ?"
+        },
+        {
+            "id": 306,
+            "theme": "desir",
+            "label": "Corps & désir",
+            "tagClass": "cat-intime",
+            "text": "Quel geste spontané de ma part, sans aucune raison, te ferait fondre ?"
+        },
+        {
+            "id": 307,
+            "theme": "desir",
+            "label": "Corps & désir",
+            "tagClass": "cat-intime",
+            "text": "Qu’aimerais-tu que je remarque plus souvent chez toi, physiquement ?"
+        },
+        {
+            "id": 308,
+            "theme": "desir",
+            "label": "Corps & désir",
+            "tagClass": "cat-intime",
+            "text": "Quel genre de câlin préfères-tu : enveloppant, serré, léger, prolongé ?"
+        },
+        {
+            "id": 309,
+            "theme": "desir",
+            "label": "Corps & désir",
+            "tagClass": "cat-intime",
+            "text": "Quelle ambiance (bougies, musique, lumière tamisée) te met le mieux en confiance pour un moment tendre ?"
+        },
+        {
+            "id": 310,
+            "theme": "desir",
+            "label": "Corps & désir",
+            "tagClass": "cat-intime",
+            "text": "Quel jeu de rôle romantique et inoffensif t’amuserait, comme un faux premier rendez-vous ?"
+        },
+        {
+            "id": 311,
+            "theme": "desir",
+            "label": "Corps & désir",
+            "tagClass": "cat-intime",
+            "text": "Qu’est-ce qui est le plus fort pour toi dans nos retrouvailles après une absence ?"
+        },
+        {
+            "id": 312,
+            "theme": "desir",
+            "label": "Corps & désir",
+            "tagClass": "cat-intime",
+            "text": "Si tu avais trois minutes de contact physique « à volonté » avec moi, que ferais-tu ?"
+        },
+        {
+            "id": 313,
+            "theme": "desir",
+            "label": "Corps & désir",
+            "tagClass": "cat-intime",
+            "text": "Qu’est-ce qui te donne envie de flirter avec moi en pleine journée ?"
+        },
+        {
+            "id": 314,
+            "theme": "desir",
+            "label": "Corps & désir",
+            "tagClass": "cat-intime",
+            "text": "Qu’aimes-tu dans ma voix, mon rire ou ma façon de marcher ?"
+        },
+        {
+            "id": 315,
+            "theme": "desir",
+            "label": "Corps & désir",
+            "tagClass": "cat-intime",
+            "text": "Quel geste de ma part te fait te sentir en sécurité physiquement ?"
+        },
+        {
+            "id": 316,
+            "theme": "desir",
+            "label": "Corps & désir",
+            "tagClass": "cat-intime",
+            "text": "Quelle surprise sensuelle (petit mot, tenue, ambiance) aimerais-tu que je t’organise ?"
+        },
+        {
+            "id": 317,
+            "theme": "desir",
+            "label": "Corps & désir",
+            "tagClass": "cat-intime",
+            "text": "Quel « rituel du soir » tendre et sensuel pourrions-nous inventer rien que pour nous ?"
+        },
+        {
+            "id": 318,
+            "theme": "desir",
+            "label": "Corps & désir",
+            "tagClass": "cat-intime",
+            "text": "Quelle ambiance de soirée t’attire le plus : calme, festive, mystérieuse, aventureuse ?"
+        },
+        {
+            "id": 319,
+            "theme": "desir",
+            "label": "Corps & désir",
+            "tagClass": "cat-intime",
+            "text": "Quelle différence ressens-tu entre être désiré(e) et être aimé(e), et laquelle te manque parfois ?"
+        },
+        {
+            "id": 320,
+            "theme": "desir",
+            "label": "Corps & désir",
+            "tagClass": "cat-intime",
+            "text": "À quel moment de ta journée te sens-tu désirable ?"
+        },
+        {
+            "id": 321,
+            "theme": "desir",
+            "label": "Corps & désir",
+            "tagClass": "cat-intime",
+            "text": "Quel compliment sur ton physique t’a le plus marqué(e), venant de moi ou de quelqu’un d’autre ?"
+        },
+        {
+            "id": 322,
+            "theme": "desir",
+            "label": "Corps & désir",
+            "tagClass": "cat-intime",
+            "text": "Que ferais-tu en silence pour me dire « tu me plais » ?"
+        },
+        {
+            "id": 323,
+            "theme": "desir",
+            "label": "Corps & désir",
+            "tagClass": "cat-intime",
+            "text": "Comment aimes-tu qu’on se réveille ensemble : doucement, en riant, avec du temps ?"
+        },
+        {
+            "id": 324,
+            "theme": "desir",
+            "label": "Corps & désir",
+            "tagClass": "cat-intime",
+            "text": "Quelle distance physique te met mal à l’aise en public, et laquelle te plaît ?"
+        },
+        {
+            "id": 325,
+            "theme": "desir",
+            "label": "Corps & désir",
+            "tagClass": "cat-intime",
+            "text": "Quelle sensation aimes-tu retrouver : ma main dans la tienne, ma tête sur ton épaule, mon bras autour de toi ?"
+        },
+        {
+            "id": 326,
+            "theme": "desir",
+            "label": "Corps & désir",
+            "tagClass": "cat-intime",
+            "text": "Quel baiser aimerais-tu qu’on s’offre avant de se quitter le matin ?"
+        },
+        {
+            "id": 327,
+            "theme": "desir",
+            "label": "Corps & désir",
+            "tagClass": "cat-intime",
+            "text": "Quelle habitude de séduction du début avons-nous perdue, et aimerais-tu la retrouver ?"
+        },
+        {
+            "id": 328,
+            "theme": "desir",
+            "label": "Corps & désir",
+            "tagClass": "cat-intime",
+            "text": "Quel défi romantique relèverais-tu pour me séduire à nouveau ?"
+        },
+        {
+            "id": 329,
+            "theme": "desir",
+            "label": "Corps & désir",
+            "tagClass": "cat-intime",
+            "text": "Quelle est la chose la plus romantique qu’on ait faite ensemble, et comment la rendre encore meilleure ?"
+        },
+        {
+            "id": 330,
+            "theme": "desir",
+            "label": "Corps & désir",
+            "tagClass": "cat-intime",
+            "text": "Quel parfum ou quelle odeur choisirais-tu pour notre chambre ?"
+        },
+        {
+            "id": 331,
+            "theme": "desir",
+            "label": "Corps & désir",
+            "tagClass": "cat-intime",
+            "text": "Quel souvenir de contact (une main prise, un front contre front) a changé quelque chose entre nous ?"
+        },
+        {
+            "id": 332,
+            "theme": "desir",
+            "label": "Corps & désir",
+            "tagClass": "cat-intime",
+            "text": "Qu’est-ce qui te donne envie de rire dans un moment tendre ?"
+        },
+        {
+            "id": 333,
+            "theme": "desir",
+            "label": "Corps & désir",
+            "tagClass": "cat-intime",
+            "text": "Quelle musique mettrais-tu pour un slow improvisé dans la cuisine ?"
+        },
+        {
+            "id": 334,
+            "theme": "desir",
+            "label": "Corps & désir",
+            "tagClass": "cat-intime",
+            "text": "Quelle photo de moi aimerais-tu garder dans ton téléphone, rien que pour toi ?"
+        },
+        {
+            "id": 335,
+            "theme": "desir",
+            "label": "Corps & désir",
+            "tagClass": "cat-intime",
+            "text": "Quelle idée de rendez-vous nous redonnerait des papillons dans le ventre ?"
+        },
+        {
+            "id": 336,
+            "theme": "desir",
+            "label": "Corps & désir",
+            "tagClass": "cat-intime",
+            "text": "Quelle sensation d’être regardé(e) aimes-tu le plus ?"
+        },
+        {
+            "id": 337,
+            "theme": "desir",
+            "label": "Corps & désir",
+            "tagClass": "cat-intime",
+            "text": "Quelle qualité de ma part rend notre intimité plus douce ?"
+        },
+        {
+            "id": 338,
+            "theme": "desir",
+            "label": "Corps & désir",
+            "tagClass": "cat-intime",
+            "text": "Que ferais-tu si nous avions une nuit entière sans obligations, sans voisins, sans horloge ?"
+        },
+        {
+            "id": 339,
+            "theme": "desir",
+            "label": "Corps & désir",
+            "tagClass": "cat-intime",
+            "text": "Comment aimes-tu me montrer ton désir : avec des mots, un regard ou un geste ?"
+        },
+        {
+            "id": 340,
+            "theme": "desir",
+            "label": "Corps & désir",
+            "tagClass": "cat-intime",
+            "text": "Si tu devais décrire mon style de baiser comme une critique de restaurant, que dirais-tu ?"
+        },
+        {
+            "id": 341,
+            "theme": "desir",
+            "label": "Corps & désir",
+            "tagClass": "cat-intime",
+            "text": "Quel lieu de vacances serait le plus propice à nous rapprocher ?"
+        },
+        {
+            "id": 342,
+            "theme": "desir",
+            "label": "Corps & désir",
+            "tagClass": "cat-intime",
+            "text": "Qu’est-ce qui t’aide à te sentir à l’aise dans ton corps avec moi ?"
+        },
+        {
+            "id": 343,
+            "theme": "desir",
+            "label": "Corps & désir",
+            "tagClass": "cat-intime",
+            "text": "Quelle petite audace aimerais-tu tenter ce mois-ci pour nous faire rire et nous rapprocher ?"
+        },
+        {
+            "id": 344,
+            "theme": "desir",
+            "label": "Corps & désir",
+            "tagClass": "cat-intime",
+            "text": "Quel geste d’affection te manque en ce moment ?"
+        },
+        {
+            "id": 345,
+            "theme": "desir",
+            "label": "Corps & désir",
+            "tagClass": "cat-intime",
+            "text": "Quelle phrase aimerais-tu entendre de ma bouche avant de dormir ce soir ?"
+        },
+        {
+            "id": 346,
+            "theme": "intime",
+            "label": "Intimité sans filtre",
+            "tagClass": "cat-intime",
+            "text": "Que pourrions-nous faire plus souvent pour nous sentir proches ?"
+        },
+        {
+            "id": 347,
+            "theme": "intime",
+            "label": "Intimité sans filtre",
+            "tagClass": "cat-intime",
+            "text": "Comment pourrais-tu me dire « non » ou « pas maintenant » sans te sentir coupable ?"
+        },
+        {
+            "id": 348,
+            "theme": "intime",
+            "label": "Intimité sans filtre",
+            "tagClass": "cat-intime",
+            "text": "Quel mot ou quel signe pourrions-nous inventer pour dire « stop, j’ai besoin de souffler » ?"
+        },
+        {
+            "id": 349,
+            "theme": "intime",
+            "label": "Intimité sans filtre",
+            "tagClass": "cat-intime",
+            "text": "Qu’est-ce qui te détend assez pour te laisser aller avec moi ?"
+        },
+        {
+            "id": 350,
+            "theme": "intime",
+            "label": "Intimité sans filtre",
+            "tagClass": "cat-intime",
+            "text": "De quoi as-tu besoin avant, pour être vraiment disponible : du calme, du temps, des mots doux ?"
+        },
+        {
+            "id": 351,
+            "theme": "intime",
+            "label": "Intimité sans filtre",
+            "tagClass": "cat-intime",
+            "text": "Qu’est-ce qui a changé dans nos besoins d’intimité depuis nos débuts ?"
+        },
+        {
+            "id": 352,
+            "theme": "intime",
+            "label": "Intimité sans filtre",
+            "tagClass": "cat-intime",
+            "text": "Qu’est-ce qui te fait te sentir respecté(e) dans notre intimité ?"
+        },
+        {
+            "id": 353,
+            "theme": "intime",
+            "label": "Intimité sans filtre",
+            "tagClass": "cat-intime",
+            "text": "À quoi ressemble une bonne soirée intime pour toi, du début à la fin ?"
+        },
+        {
+            "id": 354,
+            "theme": "intime",
+            "label": "Intimité sans filtre",
+            "tagClass": "cat-intime",
+            "text": "Quel sujet de ce thème aimerais-tu pouvoir aborder sans gêne ?"
+        },
+        {
+            "id": 355,
+            "theme": "intime",
+            "label": "Intimité sans filtre",
+            "tagClass": "cat-intime",
+            "text": "Comment pourrions-nous mieux parler de nos envies, sans jugement ?"
+        },
+        {
+            "id": 356,
+            "theme": "intime",
+            "label": "Intimité sans filtre",
+            "tagClass": "cat-intime",
+            "text": "Quel rythme te semble juste pour nous deux, et comment s’en parler sans pression ?"
+        },
+        {
+            "id": 357,
+            "theme": "intime",
+            "label": "Intimité sans filtre",
+            "tagClass": "cat-intime",
+            "text": "Quel sentiment domine pour toi dans ces moments : joie, vulnérabilité, tendresse, jeu ?"
+        },
+        {
+            "id": 358,
+            "theme": "intime",
+            "label": "Intimité sans filtre",
+            "tagClass": "cat-intime",
+            "text": "Quelle nouveauté douce aimerais-tu essayer, à ton rythme et avec mon accord ?"
+        },
+        {
+            "id": 359,
+            "theme": "intime",
+            "label": "Intimité sans filtre",
+            "tagClass": "cat-intime",
+            "text": "Quel geste te met en confiance quand tu es vulnérable ?"
+        },
+        {
+            "id": 360,
+            "theme": "intime",
+            "label": "Intimité sans filtre",
+            "tagClass": "cat-intime",
+            "text": "Y a-t-il une chose que j’aurais intérêt à faire moins, ou différemment ?"
+        },
+        {
+            "id": 361,
+            "theme": "intime",
+            "label": "Intimité sans filtre",
+            "tagClass": "cat-intime",
+            "text": "Quel moment te fait te sentir le plus proche de moi, au-delà du physique ?"
+        },
+        {
+            "id": 362,
+            "theme": "intime",
+            "label": "Intimité sans filtre",
+            "tagClass": "cat-intime",
+            "text": "Quel rôle joue l’humour dans notre intimité ?"
+        },
+        {
+            "id": 363,
+            "theme": "intime",
+            "label": "Intimité sans filtre",
+            "tagClass": "cat-intime",
+            "text": "Quelle fantaisie inoffensive aimerais-tu me confier un jour, quand tu seras prêt(e) ?"
+        },
+        {
+            "id": 364,
+            "theme": "intime",
+            "label": "Intimité sans filtre",
+            "tagClass": "cat-intime",
+            "text": "Comment savoir que l’autre est vraiment à l’aise, et pas juste poli(e) ?"
+        },
+        {
+            "id": 365,
+            "theme": "intime",
+            "label": "Intimité sans filtre",
+            "tagClass": "cat-intime",
+            "text": "Quelle attention après un moment intime te fait te sentir aimé(e) ?"
+        },
+        {
+            "id": 366,
+            "theme": "intime",
+            "label": "Intimité sans filtre",
+            "tagClass": "cat-intime",
+            "text": "Qu’est-ce qui te met en confiance pour poser une limite avec moi ?"
+        },
+        {
+            "id": 367,
+            "theme": "intime",
+            "label": "Intimité sans filtre",
+            "tagClass": "cat-intime",
+            "text": "Si on faisait un « menu à la carte » de câlins, baisers et moments de proximité, que mettrais-tu dessus ?"
+        },
+        {
+            "id": 368,
+            "theme": "intime",
+            "label": "Intimité sans filtre",
+            "tagClass": "cat-intime",
+            "text": "Qu’est-ce qui t’empêche parfois de te sentir à l’aise, et comment puis-je aider ?"
+        },
+        {
+            "id": 369,
+            "theme": "intime",
+            "label": "Intimité sans filtre",
+            "tagClass": "cat-intime",
+            "text": "Qu’aimes-tu dans ma façon de te toucher, et qu’aimerais-tu que j’essaie ?"
+        },
+        {
+            "id": 370,
+            "theme": "intime",
+            "label": "Intimité sans filtre",
+            "tagClass": "cat-intime",
+            "text": "Quelle émotion remonte parfois après un moment intime : tendresse, vulnérabilité, tristesse sans raison ?"
+        },
+        {
+            "id": 371,
+            "theme": "intime",
+            "label": "Intimité sans filtre",
+            "tagClass": "cat-intime",
+            "text": "Quelles limites devrais-je absolument connaître ?"
+        },
+        {
+            "id": 372,
+            "theme": "intime",
+            "label": "Intimité sans filtre",
+            "tagClass": "cat-intime",
+            "text": "Que t’a appris sur toi ta vie amoureuse ou intime ?"
+        },
+        {
+            "id": 373,
+            "theme": "intime",
+            "label": "Intimité sans filtre",
+            "tagClass": "cat-intime",
+            "text": "À quel point la communication avant, pendant et après compte-t-elle pour toi ?"
+        },
+        {
+            "id": 374,
+            "theme": "intime",
+            "label": "Intimité sans filtre",
+            "tagClass": "cat-intime",
+            "text": "Quelle sorte de proximité te manque quand on est fatigués ?"
+        },
+        {
+            "id": 375,
+            "theme": "intime",
+            "label": "Intimité sans filtre",
+            "tagClass": "cat-intime",
+            "text": "Quel conseil donnerais-tu à ton « toi » plus jeune sur l’intimité ?"
+        },
+        {
+            "id": 376,
+            "theme": "intime",
+            "label": "Intimité sans filtre",
+            "tagClass": "cat-intime",
+            "text": "De quoi as-tu eu peur dans l’intimité, et qu’est-ce qui t’a aidé(e) à la dépasser ?"
+        },
+        {
+            "id": 377,
+            "theme": "intime",
+            "label": "Intimité sans filtre",
+            "tagClass": "cat-intime",
+            "text": "Quelle attitude de ma part te donne envie de t’ouvrir davantage ?"
+        },
+        {
+            "id": 378,
+            "theme": "intime",
+            "label": "Intimité sans filtre",
+            "tagClass": "cat-intime",
+            "text": "Quelle idée reçue sur l’intimité dans le couple t’agace le plus ?"
+        },
+        {
+            "id": 379,
+            "theme": "intime",
+            "label": "Intimité sans filtre",
+            "tagClass": "cat-intime",
+            "text": "Comment aimerais-tu qu’on réagisse si l’un de nous n’a pas envie pendant longtemps ?"
+        },
+        {
+            "id": 380,
+            "theme": "intime",
+            "label": "Intimité sans filtre",
+            "tagClass": "cat-intime",
+            "text": "Quel rôle joue le fait de se sentir désiré(e) dans notre complicité de tous les jours ?"
+        },
+        {
+            "id": 381,
+            "theme": "intime",
+            "label": "Intimité sans filtre",
+            "tagClass": "cat-intime",
+            "text": "Qu’est-ce que ça change pour toi quand on prend le temps plutôt que d’aller vite ?"
+        },
+        {
+            "id": 382,
+            "theme": "intime",
+            "label": "Intimité sans filtre",
+            "tagClass": "cat-intime",
+            "text": "Quelle ambiance (lumière, musique, température) t’est la plus agréable ?"
+        },
+        {
+            "id": 383,
+            "theme": "intime",
+            "label": "Intimité sans filtre",
+            "tagClass": "cat-intime",
+            "text": "Comment gérer les périodes où l’un a envie et l’autre non, sans que ça blesse ?"
+        },
+        {
+            "id": 384,
+            "theme": "intime",
+            "label": "Intimité sans filtre",
+            "tagClass": "cat-intime",
+            "text": "Quel souvenir intime te fait sourire sans te gêner ?"
+        },
+        {
+            "id": 385,
+            "theme": "intime",
+            "label": "Intimité sans filtre",
+            "tagClass": "cat-intime",
+            "text": "Qu’est-ce qui te donne la liberté de dire « oui » avec enthousiasme ?"
+        },
+        {
+            "id": 386,
+            "theme": "intime",
+            "label": "Intimité sans filtre",
+            "tagClass": "cat-intime",
+            "text": "Quelles questions aimerais-tu que je te pose plus souvent sur ce sujet ?"
+        },
+        {
+            "id": 387,
+            "theme": "intime",
+            "label": "Intimité sans filtre",
+            "tagClass": "cat-intime",
+            "text": "Si on rédigeait un mode d’emploi de ce qui te met à l’aise, qu’écrirais-tu en premier ?"
+        },
+        {
+            "id": 388,
+            "theme": "intime",
+            "label": "Intimité sans filtre",
+            "tagClass": "cat-intime",
+            "text": "Quelle différence fais-tu entre intimité physique et intimité émotionnelle ?"
+        },
+        {
+            "id": 389,
+            "theme": "intime",
+            "label": "Intimité sans filtre",
+            "tagClass": "cat-intime",
+            "text": "Préfères-tu la spontanéité ou la planification, et pourquoi ?"
+        },
+        {
+            "id": 390,
+            "theme": "intime",
+            "label": "Intimité sans filtre",
+            "tagClass": "cat-intime",
+            "text": "Qu’est-ce qui te fait te sentir proche de moi sans qu’un seul mot soit prononcé ?"
+        },
+        {
+            "id": 391,
+            "theme": "intime",
+            "label": "Intimité sans filtre",
+            "tagClass": "cat-intime",
+            "text": "Quel moment de tendresse après une dispute t’a le plus touché(e) ?"
+        },
+        {
+            "id": 392,
+            "theme": "intime",
+            "label": "Intimité sans filtre",
+            "tagClass": "cat-intime",
+            "text": "Que t’autorise la confiance totale à dire ou à faire avec moi ?"
+        },
+        {
+            "id": 393,
+            "theme": "intime",
+            "label": "Intimité sans filtre",
+            "tagClass": "cat-intime",
+            "text": "Quelle chose te rend encore timide devant moi, même après tout ce temps ?"
+        },
+        {
+            "id": 394,
+            "theme": "intime",
+            "label": "Intimité sans filtre",
+            "tagClass": "cat-intime",
+            "text": "Quel conseil donnerais-tu à un couple qui peine à parler d’intimité ?"
+        },
+        {
+            "id": 395,
+            "theme": "intime",
+            "label": "Intimité sans filtre",
+            "tagClass": "cat-intime",
+            "text": "Comment aimerais-tu qu’on se reconnecte après une période d’éloignement ?"
+        },
+        {
+            "id": 396,
+            "theme": "intime",
+            "label": "Intimité sans filtre",
+            "tagClass": "cat-intime",
+            "text": "Qu’est-ce qui te rassure quand tu te sens vulnérable à côté de moi ?"
+        },
+        {
+            "id": 397,
+            "theme": "intime",
+            "label": "Intimité sans filtre",
+            "tagClass": "cat-intime",
+            "text": "Quelle différence ressens-tu entre un câlin pour se rassurer et un câlin pour se désirer ?"
+        },
+        {
+            "id": 398,
+            "theme": "intime",
+            "label": "Intimité sans filtre",
+            "tagClass": "cat-intime",
+            "text": "Quel geste de ma part te donne l’impression que je te connais vraiment ?"
+        },
+        {
+            "id": 399,
+            "theme": "intime",
+            "label": "Intimité sans filtre",
+            "tagClass": "cat-intime",
+            "text": "Quand te sens-tu le plus libre d’être toi-même, sans pudeur ?"
+        },
+        {
+            "id": 400,
+            "theme": "intime",
+            "label": "Intimité sans filtre",
+            "tagClass": "cat-intime",
+            "text": "Quelle ambiance de rendez-vous romantique éveille chez toi l’envie de te rapprocher ?"
+        },
+        {
+            "id": 401,
+            "theme": "intime",
+            "label": "Intimité sans filtre",
+            "tagClass": "cat-intime",
+            "text": "Si tu pouvais changer une chose dans notre façon de parler d’intimité, ce serait quoi ?"
+        },
+        {
+            "id": 402,
+            "theme": "intime",
+            "label": "Intimité sans filtre",
+            "tagClass": "cat-intime",
+            "text": "Comment rendre ce sujet plus léger, plus drôle, moins tabou ?"
+        },
+        {
+            "id": 403,
+            "theme": "intime",
+            "label": "Intimité sans filtre",
+            "tagClass": "cat-intime",
+            "text": "Qui lance, qui répond ? Comment te sens-tu dans ces rôles ?"
+        },
+        {
+            "id": 404,
+            "theme": "intime",
+            "label": "Intimité sans filtre",
+            "tagClass": "cat-intime",
+            "text": "Qu’est-ce que l’intimité t’apporte que rien d’autre ne remplace ?"
+        },
+        {
+            "id": 405,
+            "theme": "intime",
+            "label": "Intimité sans filtre",
+            "tagClass": "cat-intime",
+            "text": "Quelle fatigue, quel stress ou quelle pensée coupe ton envie de proximité ?"
+        },
+        {
+            "id": 406,
+            "theme": "intime",
+            "label": "Intimité sans filtre",
+            "tagClass": "cat-intime",
+            "text": "Quel mot décrit le mieux ce que tu ressens après un vrai moment de complicité ?"
+        },
+        {
+            "id": 407,
+            "theme": "intime",
+            "label": "Intimité sans filtre",
+            "tagClass": "cat-intime",
+            "text": "Comment aimerais-tu qu’on reparle de cette conversation dans quelques mois ?"
+        },
+        {
+            "id": 408,
+            "theme": "intime",
+            "label": "Intimité sans filtre",
+            "tagClass": "cat-intime",
+            "text": "Qu’est-ce qui te donne l’impression d’être sur le même tempo que moi ?"
+        },
+        {
+            "id": 409,
+            "theme": "intime",
+            "label": "Intimité sans filtre",
+            "tagClass": "cat-intime",
+            "text": "Quelle promesse de respect mutuel aimerais-tu qu’on se fasse ?"
+        },
+        {
+            "id": 410,
+            "theme": "intime",
+            "label": "Intimité sans filtre",
+            "tagClass": "cat-intime",
+            "text": "Quelle surprise tendre te ferait plaisir, sans aucune pression ?"
+        },
+        {
+            "id": 411,
+            "theme": "intime",
+            "label": "Intimité sans filtre",
+            "tagClass": "cat-intime",
+            "text": "Quelle discussion sur nos besoins devrions-nous avoir plus souvent, avant que ça devienne un problème ?"
+        },
+        {
+            "id": 412,
+            "theme": "intime",
+            "label": "Intimité sans filtre",
+            "tagClass": "cat-intime",
+            "text": "Que me dirais-tu si tu étais certain(e) que je ne te jugerais jamais ?"
+        },
+        {
+            "id": 413,
+            "theme": "intime",
+            "label": "Intimité sans filtre",
+            "tagClass": "cat-intime",
+            "text": "Quel mot ou quel geste juste avant de s’endormir te fait te sentir aimé(e) ?"
+        },
+        {
+            "id": 414,
+            "theme": "intime",
+            "label": "Intimité sans filtre",
+            "tagClass": "cat-intime",
+            "text": "Quel conseil de communication t’a vraiment aidé(e) dans ta vie amoureuse ?"
+        },
+        {
+            "id": 415,
+            "theme": "avenir",
+            "label": "Notre avenir",
+            "tagClass": "cat-leger",
+            "text": "Dans dix ans, où habitons-nous et que voit-on depuis la fenêtre ?"
+        },
+        {
+            "id": 416,
+            "theme": "avenir",
+            "label": "Notre avenir",
+            "tagClass": "cat-leger",
+            "text": "Si on gagnait un million demain, quelles seraient les trois premières choses qu’on ferait ?"
+        },
+        {
+            "id": 417,
+            "theme": "avenir",
+            "label": "Notre avenir",
+            "tagClass": "cat-leger",
+            "text": "Quel voyage devons-nous absolument faire avant de vieillir, même avec un budget fou ?"
+        },
+        {
+            "id": 418,
+            "theme": "avenir",
+            "label": "Notre avenir",
+            "tagClass": "cat-leger",
+            "text": "Si on ouvrait un petit commerce ensemble, ce serait quoi et comment l’appellerait-on ?"
+        },
+        {
+            "id": 419,
+            "theme": "avenir",
+            "label": "Notre avenir",
+            "tagClass": "cat-leger",
+            "text": "Quelle maison de rêve imagines-tu : au bord de l’eau, en pleine nature, au cœur d’une ville ?"
+        },
+        {
+            "id": 420,
+            "theme": "avenir",
+            "label": "Notre avenir",
+            "tagClass": "cat-leger",
+            "text": "Quelle activité aimerais-tu faire chaque année à la même date, comme un rituel ?"
+        },
+        {
+            "id": 421,
+            "theme": "avenir",
+            "label": "Notre avenir",
+            "tagClass": "cat-leger",
+            "text": "Quel animal, réel ou imaginaire, aimerais-tu qu’on adopte, et quel nom lui donnerait-on ?"
+        },
+        {
+            "id": 422,
+            "theme": "avenir",
+            "label": "Notre avenir",
+            "tagClass": "cat-leger",
+            "text": "À quoi ressemblerait notre soirée idéale dans trente ans ?"
+        },
+        {
+            "id": 423,
+            "theme": "avenir",
+            "label": "Notre avenir",
+            "tagClass": "cat-leger",
+            "text": "Quelle langue aimerais-tu qu’on apprenne à deux, et pour aller où ?"
+        },
+        {
+            "id": 424,
+            "theme": "avenir",
+            "label": "Notre avenir",
+            "tagClass": "cat-leger",
+            "text": "Si on devait tout plaquer pour un an, où irait-on et que ferait-on ?"
+        },
+        {
+            "id": 425,
+            "theme": "avenir",
+            "label": "Notre avenir",
+            "tagClass": "cat-leger",
+            "text": "Quel défi sportif ou créatif relèverions-nous ensemble en six mois ?"
+        },
+        {
+            "id": 426,
+            "theme": "avenir",
+            "label": "Notre avenir",
+            "tagClass": "cat-leger",
+            "text": "Quelle est la première chose que tu ajouterais à notre « liste de rêves à deux » ?"
+        },
+        {
+            "id": 427,
+            "theme": "avenir",
+            "label": "Notre avenir",
+            "tagClass": "cat-leger",
+            "text": "Si nous pouvions voyager dans le temps ensemble, vers quelle époque irions-nous ?"
+        },
+        {
+            "id": 428,
+            "theme": "avenir",
+            "label": "Notre avenir",
+            "tagClass": "cat-leger",
+            "text": "Quel projet démarrerais-tu cette année pour être fier(ère) de nous dans cinq ans ?"
+        },
+        {
+            "id": 429,
+            "theme": "avenir",
+            "label": "Notre avenir",
+            "tagClass": "cat-leger",
+            "text": "À quoi ressemblerait notre jardin, notre balcon ou notre terrasse idéale ?"
+        },
+        {
+            "id": 430,
+            "theme": "avenir",
+            "label": "Notre avenir",
+            "tagClass": "cat-leger",
+            "text": "Quelle recette aimerais-tu maîtriser à deux pour la servir à nos invités ?"
+        },
+        {
+            "id": 431,
+            "theme": "avenir",
+            "label": "Notre avenir",
+            "tagClass": "cat-leger",
+            "text": "Comment imagines-tu une fête pour nous (mariage ou autre) : grande, petite, au bout du monde ?"
+        },
+        {
+            "id": 432,
+            "theme": "avenir",
+            "label": "Notre avenir",
+            "tagClass": "cat-leger",
+            "text": "Quelle chose absurde et géniale aimerais-tu faire un jour, juste pour dire « on l’a fait » ?"
+        },
+        {
+            "id": 433,
+            "theme": "avenir",
+            "label": "Notre avenir",
+            "tagClass": "cat-leger",
+            "text": "Quelle place la famille (enfants ou non) occupe-t-elle dans l’avenir que tu imagines ?"
+        },
+        {
+            "id": 434,
+            "theme": "avenir",
+            "label": "Notre avenir",
+            "tagClass": "cat-leger",
+            "text": "Quel souci de notre quotidien aimerais-tu avoir résolu d’ici un an ?"
+        },
+        {
+            "id": 435,
+            "theme": "avenir",
+            "label": "Notre avenir",
+            "tagClass": "cat-leger",
+            "text": "Quel métier ou quel projet rêves-tu de faire, et comment puis-je t’aider ?"
+        },
+        {
+            "id": 436,
+            "theme": "avenir",
+            "label": "Notre avenir",
+            "tagClass": "cat-leger",
+            "text": "Si on pouvait choisir une saison pour y vivre toute l’année, laquelle ?"
+        },
+        {
+            "id": 437,
+            "theme": "avenir",
+            "label": "Notre avenir",
+            "tagClass": "cat-leger",
+            "text": "Quelle destination dont personne n’a jamais entendu parler aimerais-tu explorer ?"
+        },
+        {
+            "id": 438,
+            "theme": "avenir",
+            "label": "Notre avenir",
+            "tagClass": "cat-leger",
+            "text": "Quelle tradition de fin d’année aimerais-tu créer rien que pour nous ?"
+        },
+        {
+            "id": 439,
+            "theme": "avenir",
+            "label": "Notre avenir",
+            "tagClass": "cat-leger",
+            "text": "Quel concert, festival, match ou exposition aimerais-tu vivre avec moi ?"
+        },
+        {
+            "id": 440,
+            "theme": "avenir",
+            "label": "Notre avenir",
+            "tagClass": "cat-leger",
+            "text": "Si on écrivait un livre ensemble, de quoi parlerait-il ?"
+        },
+        {
+            "id": 441,
+            "theme": "avenir",
+            "label": "Notre avenir",
+            "tagClass": "cat-leger",
+            "text": "Quelle compétence aimerais-tu que chacun de nous maîtrise dans cinq ans ?"
+        },
+        {
+            "id": 442,
+            "theme": "avenir",
+            "label": "Notre avenir",
+            "tagClass": "cat-leger",
+            "text": "Si on devait changer de ville demain, quels critères seraient indispensables ?"
+        },
+        {
+            "id": 443,
+            "theme": "avenir",
+            "label": "Notre avenir",
+            "tagClass": "cat-leger",
+            "text": "Quel budget « rêve » (voyage, atelier, projet) voudrais-tu qu’on épargne ensemble ?"
+        },
+        {
+            "id": 444,
+            "theme": "avenir",
+            "label": "Notre avenir",
+            "tagClass": "cat-leger",
+            "text": "Quel titre donnerais-tu au film de notre vie dans vingt ans ?"
+        },
+        {
+            "id": 445,
+            "theme": "avenir",
+            "label": "Notre avenir",
+            "tagClass": "cat-leger",
+            "text": "Que voudrais-tu faire ensemble pour les autres : bénévolat, soutien, projet solidaire ?"
+        },
+        {
+            "id": 446,
+            "theme": "avenir",
+            "label": "Notre avenir",
+            "tagClass": "cat-leger",
+            "text": "Si nous organisions une grande réunion avec toutes les personnes importantes pour nous, où et comment ?"
+        },
+        {
+            "id": 447,
+            "theme": "avenir",
+            "label": "Notre avenir",
+            "tagClass": "cat-leger",
+            "text": "Quelle routine matinale rêves-tu de partager avec moi plus tard ?"
+        },
+        {
+            "id": 448,
+            "theme": "avenir",
+            "label": "Notre avenir",
+            "tagClass": "cat-leger",
+            "text": "Quel cadeau aimerais-tu recevoir de la version de nous dans dix ans ?"
+        },
+        {
+            "id": 449,
+            "theme": "avenir",
+            "label": "Notre avenir",
+            "tagClass": "cat-leger",
+            "text": "Quelle activité pas du tout romantique rêves-tu de faire avec moi, comme monter un meuble sans se disputer ?"
+        },
+        {
+            "id": 450,
+            "theme": "avenir",
+            "label": "Notre avenir",
+            "tagClass": "cat-leger",
+            "text": "Quel genre de voisins, d’amis ou de grands-parents voudrions-nous être pour les autres ?"
+        },
+        {
+            "id": 451,
+            "theme": "avenir",
+            "label": "Notre avenir",
+            "tagClass": "cat-leger",
+            "text": "Quelle ville du monde mériterait qu’on y passe un mois entier, pas juste un week-end ?"
+        },
+        {
+            "id": 452,
+            "theme": "avenir",
+            "label": "Notre avenir",
+            "tagClass": "cat-leger",
+            "text": "Si on partait en road trip sans limite, quel itinéraire et quelle playlist ?"
+        },
+        {
+            "id": 453,
+            "theme": "avenir",
+            "label": "Notre avenir",
+            "tagClass": "cat-leger",
+            "text": "Quelle photo aimerais-tu reprendre dans dix ans, au même endroit qu’une photo d’aujourd’hui ?"
+        },
+        {
+            "id": 454,
+            "theme": "avenir",
+            "label": "Notre avenir",
+            "tagClass": "cat-leger",
+            "text": "Si on devait recommencer de zéro quelque part, que prendrais-tu avec toi ?"
+        },
+        {
+            "id": 455,
+            "theme": "avenir",
+            "label": "Notre avenir",
+            "tagClass": "cat-leger",
+            "text": "Quel rôle voudrais-tu que je joue dans la réalisation de ton plus grand rêve ?"
+        },
+        {
+            "id": 456,
+            "theme": "avenir",
+            "label": "Notre avenir",
+            "tagClass": "cat-leger",
+            "text": "Qu’est-ce qui te ferait dire dans dix ans : « Je suis fier(ère) de ce qu’on a construit » ?"
+        },
+        {
+            "id": 457,
+            "theme": "avenir",
+            "label": "Notre avenir",
+            "tagClass": "cat-leger",
+            "text": "Quel changement de style de vie (moins d’écrans, plus de nature, plus de sport) aimerais-tu qu’on mène ensemble ?"
+        },
+        {
+            "id": 458,
+            "theme": "avenir",
+            "label": "Notre avenir",
+            "tagClass": "cat-leger",
+            "text": "Quel petit luxe resterait indispensable pour nous, même fauchés ?"
+        },
+        {
+            "id": 459,
+            "theme": "avenir",
+            "label": "Notre avenir",
+            "tagClass": "cat-leger",
+            "text": "Si nous passions un mois dans un endroit sans internet, que ferions-nous de nos journées ?"
+        },
+        {
+            "id": 460,
+            "theme": "avenir",
+            "label": "Notre avenir",
+            "tagClass": "cat-leger",
+            "text": "Quelle aventure te fait un peu peur, mais aimerais-tu la vivre avec moi ?"
+        },
+        {
+            "id": 461,
+            "theme": "avenir",
+            "label": "Notre avenir",
+            "tagClass": "cat-leger",
+            "text": "Quel souvenir voudrais-tu créer cette année, pour qu’il devienne une histoire qu’on racontera ?"
+        },
+        {
+            "id": 462,
+            "theme": "avenir",
+            "label": "Notre avenir",
+            "tagClass": "cat-leger",
+            "text": "Quelle nouvelle tradition de couple pourrait démarrer dès demain ?"
+        },
+        {
+            "id": 463,
+            "theme": "avenir",
+            "label": "Notre avenir",
+            "tagClass": "cat-leger",
+            "text": "Si on pouvait réaliser un seul vœu pour nous deux, que choisirais-tu ?"
+        },
+        {
+            "id": 464,
+            "theme": "avenir",
+            "label": "Notre avenir",
+            "tagClass": "cat-leger",
+            "text": "Qu’aimerais-tu qu’on ait arrêté de faire d’ici un an ?"
+        },
+        {
+            "id": 465,
+            "theme": "avenir",
+            "label": "Notre avenir",
+            "tagClass": "cat-leger",
+            "text": "Dans quel pays voudrais-tu qu’on passe une saison, et pour y apprendre quoi ?"
+        },
+        {
+            "id": 466,
+            "theme": "avenir",
+            "label": "Notre avenir",
+            "tagClass": "cat-leger",
+            "text": "Quel endroit près de chez nous n’avons-nous jamais exploré, alors qu’on s’est promis d’y aller ?"
+        },
+        {
+            "id": 467,
+            "theme": "avenir",
+            "label": "Notre avenir",
+            "tagClass": "cat-leger",
+            "text": "Quel talent ou passe-temps aimerais-tu développer, chacun de ton côté, pour pouvoir épater l’autre ?"
+        },
+        {
+            "id": 468,
+            "theme": "avenir",
+            "label": "Notre avenir",
+            "tagClass": "cat-leger",
+            "text": "Quel cadeau aimerais-tu me faire dans dix ans, quand tu auras le temps et les moyens ?"
+        },
+        {
+            "id": 469,
+            "theme": "avenir",
+            "label": "Notre avenir",
+            "tagClass": "cat-leger",
+            "text": "Si on avait un vieux camping-car, où irait-il en premier ?"
+        },
+        {
+            "id": 470,
+            "theme": "avenir",
+            "label": "Notre avenir",
+            "tagClass": "cat-leger",
+            "text": "Si on se réveillait dans notre vie de dans cinq ans, quel détail te ferait le plus sourire ?"
+        },
+        {
+            "id": 471,
+            "theme": "avenir",
+            "label": "Notre avenir",
+            "tagClass": "cat-leger",
+            "text": "Quel livre, jeu ou film voudrais-tu relire ou revoir avec moi à quatre-vingts ans ?"
+        },
+        {
+            "id": 472,
+            "theme": "avenir",
+            "label": "Notre avenir",
+            "tagClass": "cat-leger",
+            "text": "À quoi ressemblerait la maison de nos rêves, pièce par pièce (cuisine, salon, atelier) ?"
+        },
+        {
+            "id": 473,
+            "theme": "avenir",
+            "label": "Notre avenir",
+            "tagClass": "cat-leger",
+            "text": "Quelle peur pourrait nous empêcher de réaliser un rêve commun, et comment la dépasser ?"
+        },
+        {
+            "id": 474,
+            "theme": "avenir",
+            "label": "Notre avenir",
+            "tagClass": "cat-leger",
+            "text": "Que feras-tu en premier quand on aura enfin « du temps » ?"
+        },
+        {
+            "id": 475,
+            "theme": "avenir",
+            "label": "Notre avenir",
+            "tagClass": "cat-leger",
+            "text": "Quel rêve n’as-tu jamais dit à voix haute, et aimerais-tu me le confier ?"
+        },
+        {
+            "id": 476,
+            "theme": "avenir",
+            "label": "Notre avenir",
+            "tagClass": "cat-leger",
+            "text": "Quelle vie rêves-tu de mener à la retraite : calme, aventureuse, très entourée ?"
+        },
+        {
+            "id": 477,
+            "theme": "avenir",
+            "label": "Notre avenir",
+            "tagClass": "cat-leger",
+            "text": "Si on lançait un petit projet créatif ensemble (podcast, chaîne vidéo, blog, atelier), ce serait quoi ?"
+        },
+        {
+            "id": 478,
+            "theme": "avenir",
+            "label": "Notre avenir",
+            "tagClass": "cat-leger",
+            "text": "Quelle promesse de voyage jamais tenue aimerais-tu enfin tenir ?"
+        },
+        {
+            "id": 479,
+            "theme": "avenir",
+            "label": "Notre avenir",
+            "tagClass": "cat-leger",
+            "text": "Quel moment du futur attends-tu avec le plus d’impatience, tout simplement ?"
+        },
+        {
+            "id": 480,
+            "theme": "avenir",
+            "label": "Notre avenir",
+            "tagClass": "cat-leger",
+            "text": "Quel endroit du monde te donne envie de disparaître à deux, loin de tout ?"
+        },
+        {
+            "id": 481,
+            "theme": "avenir",
+            "label": "Notre avenir",
+            "tagClass": "cat-leger",
+            "text": "Si on se donnait un an pour réaliser trois choses, lesquelles choisirais-tu ?"
+        },
+        {
+            "id": 482,
+            "theme": "avenir",
+            "label": "Notre avenir",
+            "tagClass": "cat-leger",
+            "text": "Quelle musique passera dans notre salon quand on aura cinquante ans de vie commune ?"
+        },
+        {
+            "id": 483,
+            "theme": "avenir",
+            "label": "Notre avenir",
+            "tagClass": "cat-leger",
+            "text": "Dans quelle situation voudrais-tu que je te surprenne un jour ?"
+        },
+        {
+            "id": 484,
+            "theme": "avenir",
+            "label": "Notre avenir",
+            "tagClass": "cat-leger",
+            "text": "Quelle petite chose voudrais-tu qu’on fasse ensemble dès cette semaine ?"
+        },
+        {
+            "id": 485,
+            "theme": "origine",
+            "label": "Notre origine",
+            "tagClass": "cat-leger",
+            "text": "Pourquoi as-tu accepté de mener une vie de couple avec moi, au fond, qu'est-ce qui t'a décidé(e) ?"
+        },
+        {
+            "id": 486,
+            "theme": "origine",
+            "label": "Notre origine",
+            "tagClass": "cat-leger",
+            "text": "Quel a été le moment exact où tu as su que tu voulais vraiment que ça devienne quelque chose entre nous ?"
+        },
+        {
+            "id": 487,
+            "theme": "origine",
+            "label": "Notre origine",
+            "tagClass": "cat-leger",
+            "text": "Qu'est-ce qui t'a séduit(e) chez moi avant même qu'on se parle vraiment, une chose que tu n'as jamais dite ?"
+        },
+        {
+            "id": 488,
+            "theme": "origine",
+            "label": "Notre origine",
+            "tagClass": "cat-leger",
+            "text": "Qu'est-ce que tu t'es dit la première nuit passée avec moi, dans ta tête la plus honnête ?"
+        },
+        {
+            "id": 489,
+            "theme": "origine",
+            "label": "Notre origine",
+            "tagClass": "cat-leger",
+            "text": "Si tu devais expliquer pourquoi tu m'as choisi(e), toi parmi tous, quelle serait ta vraie réponse, pas la jolie version ?"
+        },
+        {
+            "id": 490,
+            "theme": "origine",
+            "label": "Notre origine",
+            "tagClass": "cat-leger",
+            "text": "Est-ce qu'il y a eu un moment où tu as failli ne pas choisir cette relation, qu'est-ce qui t'a retenu(e) ?"
+        },
+        {
+            "id": 491,
+            "theme": "origine",
+            "label": "Notre origine",
+            "tagClass": "cat-leger",
+            "text": "Qu'est-ce que tu avais peur de perdre en disant oui à nous, et est-ce que tu l'as regretté ?"
+        },
+        {
+            "id": 492,
+            "theme": "origine",
+            "label": "Notre origine",
+            "tagClass": "cat-leger",
+            "text": "À quel moment as-tu arrêté de te demander si c'était une bonne idée de tomber amoureux(se) de moi ?"
+        },
+        {
+            "id": 493,
+            "theme": "origine",
+            "label": "Notre origine",
+            "tagClass": "cat-leger",
+            "text": "Qu'est-ce que notre rencontre a changé dans ta façon de voir l'amour, une croyance que tu as dû abandonner ?"
+        },
+        {
+            "id": 494,
+            "theme": "origine",
+            "label": "Notre origine",
+            "tagClass": "cat-leger",
+            "text": "Quelle version de toi est apparue grâce à moi, une part que tu n'aurais pas découverte sans nous ?"
+        },
+        {
+            "id": 495,
+            "theme": "origine",
+            "label": "Notre origine",
+            "tagClass": "cat-leger",
+            "text": "Qu'est-ce que tu as fait ou dit au tout début pour me plaire, quelque chose que tu n'aurais pas fait avec quelqu'un d'autre ?"
+        },
+        {
+            "id": 496,
+            "theme": "origine",
+            "label": "Notre origine",
+            "tagClass": "cat-leger",
+            "text": "Quel défaut chez moi as-tu remarqué très tôt et décidé d'aimer quand même, consciemment ou non ?"
+        },
+        {
+            "id": 497,
+            "theme": "origine",
+            "label": "Notre origine",
+            "tagClass": "cat-leger",
+            "text": "Quelle image de moi as-tu gardée du tout début qui ne correspond plus tout à fait à qui je suis maintenant ?"
+        },
+        {
+            "id": 498,
+            "theme": "origine",
+            "label": "Notre origine",
+            "tagClass": "cat-leger",
+            "text": "Qu'est-ce que tu as failli ne jamais oser me dire et qui aurait peut-être tout changé si tu ne l'avais pas dit ?"
+        },
+        {
+            "id": 499,
+            "theme": "profond",
+            "label": "Profondeurs",
+            "tagClass": "cat-profond",
+            "text": "Quelle est la chose que tu ressens pour moi et que tu n'as jamais réussi à mettre en mots, essaie maintenant."
+        },
+        {
+            "id": 500,
+            "theme": "profond",
+            "label": "Profondeurs",
+            "tagClass": "cat-profond",
+            "text": "Qu'est-ce que tu penses vraiment de nous deux, quand tu es seul(e) avec toi-même, sans te censurer ?"
+        },
+        {
+            "id": 501,
+            "theme": "profond",
+            "label": "Profondeurs",
+            "tagClass": "cat-profond",
+            "text": "Quel besoin en toi est-ce que je comble sans que tu me l'aies jamais dit clairement ?"
+        },
+        {
+            "id": 502,
+            "theme": "profond",
+            "label": "Profondeurs",
+            "tagClass": "cat-profond",
+            "text": "À quel moment précis as-tu senti que tu m'aimais d'une façon qui te faisait un peu peur ?"
+        },
+        {
+            "id": 503,
+            "theme": "profond",
+            "label": "Profondeurs",
+            "tagClass": "cat-profond",
+            "text": "Qu'est-ce que ma présence change dans ta vie quotidienne, quelque chose de concret que tu remarques quand je ne suis pas là ?"
+        },
+        {
+            "id": 504,
+            "theme": "profond",
+            "label": "Profondeurs",
+            "tagClass": "cat-profond",
+            "text": "Quelle part de toi caches-tu encore pour rester « facile à aimer », et qu'est-ce que ça te coûte ?"
+        },
+        {
+            "id": 505,
+            "theme": "profond",
+            "label": "Profondeurs",
+            "tagClass": "cat-profond",
+            "text": "Si tu pleurais devant moi sans filtre, sans honte, qu'est-ce qui sortirait en premier ?"
+        },
+        {
+            "id": 506,
+            "theme": "profond",
+            "label": "Profondeurs",
+            "tagClass": "cat-profond",
+            "text": "Qu'est-ce que je fais ou dis qui te touche au plus profond, et que tu n'as jamais commenté parce que tu ne sais pas comment ?"
+        },
+        {
+            "id": 507,
+            "theme": "profond",
+            "label": "Profondeurs",
+            "tagClass": "cat-profond",
+            "text": "Y a-t-il quelque chose que tu m'as pardonné sans avoir vraiment digéré, qu'est-ce qu'il te faudrait encore pour tourner la page ?"
+        },
+        {
+            "id": 508,
+            "theme": "profond",
+            "label": "Profondeurs",
+            "tagClass": "cat-profond",
+            "text": "Qu'est-ce que tu ne m'as jamais dit parce que tu avais peur que ça change quelque chose entre nous ?"
+        },
+        {
+            "id": 509,
+            "theme": "profond",
+            "label": "Profondeurs",
+            "tagClass": "cat-profond",
+            "text": "Quand tu imagines le pire pour nous, qu'est-ce que tu vois, et est-ce que tu y penses souvent ?"
+        },
+        {
+            "id": 510,
+            "theme": "profond",
+            "label": "Profondeurs",
+            "tagClass": "cat-profond",
+            "text": "Quelle version de toi est-ce que tu réserves pour moi seul(e), une part que les autres ne voient jamais ?"
+        },
+        {
+            "id": 511,
+            "theme": "profond",
+            "label": "Profondeurs",
+            "tagClass": "cat-profond",
+            "text": "Qu'est-ce que tu ressens quand on est dans le silence tous les deux, est-ce que c'est confortable ou est-ce qu'il y a quelque chose qui flotte ?"
+        },
+        {
+            "id": 512,
+            "theme": "profond",
+            "label": "Profondeurs",
+            "tagClass": "cat-profond",
+            "text": "Quel mot ou geste de ma part peut changer ton humeur de toute une journée, dans un sens ou dans l'autre ?"
+        },
+        {
+            "id": 513,
+            "theme": "profond",
+            "label": "Profondeurs",
+            "tagClass": "cat-profond",
+            "text": "Qu'est-ce que notre couple t'a appris sur toi que tu n'aurais pas voulu savoir ?"
+        },
+        {
+            "id": 514,
+            "theme": "profond",
+            "label": "Profondeurs",
+            "tagClass": "cat-profond",
+            "text": "Quelle peur aimerais-tu que j'accueille sans chercher tout de suite à la résoudre ?"
+        },
+        {
+            "id": 515,
+            "theme": "profond",
+            "label": "Profondeurs",
+            "tagClass": "cat-profond",
+            "text": "Dans quels moments te sens-tu obligé(e) de faire semblant d'aller bien avec moi ?"
+        },
+        {
+            "id": 516,
+            "theme": "profond",
+            "label": "Profondeurs",
+            "tagClass": "cat-profond",
+            "text": "Qu'est-ce que tu aimerais pouvoir me demander sans craindre de paraître trop exigeant(e) ?"
+        },
+        {
+            "id": 517,
+            "theme": "profond",
+            "label": "Profondeurs",
+            "tagClass": "cat-profond",
+            "text": "Quelle part de ton histoire aimerais-tu que je comprenne avec plus de douceur ?"
+        },
+        {
+            "id": 518,
+            "theme": "profond",
+            "label": "Profondeurs",
+            "tagClass": "cat-profond",
+            "text": "Quand te sens-tu le plus seul(e), même quand je suis près de toi ?"
+        },
+        {
+            "id": 519,
+            "theme": "profond",
+            "label": "Profondeurs",
+            "tagClass": "cat-profond",
+            "text": "Qu'est-ce qui t'aide à te sentir vraiment compris(e), au-delà du simple fait qu'on t'écoute ?"
+        },
+        {
+            "id": 520,
+            "theme": "ombres",
+            "label": "Ce qu'on ne dit pas",
+            "tagClass": "cat-profond",
+            "text": "Quelle pensée sombre sur nous as-tu eue et que tu t'es reproché(e) d'avoir ?"
+        },
+        {
+            "id": 521,
+            "theme": "ombres",
+            "label": "Ce qu'on ne dit pas",
+            "tagClass": "cat-profond",
+            "text": "Est-ce qu'il t'arrive de te demander si tu m'aimes vraiment, ou si c'est autre chose, la peur, l'habitude, le confort ?"
+        },
+        {
+            "id": 522,
+            "theme": "ombres",
+            "label": "Ce qu'on ne dit pas",
+            "tagClass": "cat-profond",
+            "text": "Qu'est-ce que tu fais semblant de ne pas remarquer chez moi pour éviter un conflit ?"
+        },
+        {
+            "id": 523,
+            "theme": "ombres",
+            "label": "Ce qu'on ne dit pas",
+            "tagClass": "cat-profond",
+            "text": "Y a-t-il une partie de moi que tu n'arrives pas à accepter entièrement, que tu tolères mais ne choisis pas vraiment ?"
+        },
+        {
+            "id": 524,
+            "theme": "ombres",
+            "label": "Ce qu'on ne dit pas",
+            "tagClass": "cat-profond",
+            "text": "Quelle vérité sur toi-même as-tu évité de me dire parce que tu ne voulais pas changer à mes yeux ?"
+        },
+        {
+            "id": 525,
+            "theme": "ombres",
+            "label": "Ce qu'on ne dit pas",
+            "tagClass": "cat-profond",
+            "text": "Est-ce qu'il y a des moments où tu te demandes ce que serait ta vie sans moi, qu'est-ce que tu y vois ?"
+        },
+        {
+            "id": 526,
+            "theme": "ombres",
+            "label": "Ce qu'on ne dit pas",
+            "tagClass": "cat-profond",
+            "text": "Qu'est-ce que tu retiens quand tu veux me dire quelque chose de blessant mais de vrai, est-ce que tu as raison de le retenir ?"
+        },
+        {
+            "id": 527,
+            "theme": "ombres",
+            "label": "Ce qu'on ne dit pas",
+            "tagClass": "cat-profond",
+            "text": "Quelle chose chez moi t'énerve en silence depuis longtemps et que tu n'oses pas nommer ?"
+        },
+        {
+            "id": 528,
+            "theme": "ombres",
+            "label": "Ce qu'on ne dit pas",
+            "tagClass": "cat-profond",
+            "text": "As-tu déjà eu envie de quelqu'un d'autre depuis qu'on est ensemble, et qu'est-ce que ça t'a fait ?"
+        },
+        {
+            "id": 529,
+            "theme": "ombres",
+            "label": "Ce qu'on ne dit pas",
+            "tagClass": "cat-profond",
+            "text": "Quelle peur de l'abandon ou du rejet gouverne encore ta façon de te comporter avec moi, même inconsciemment ?"
+        },
+        {
+            "id": 530,
+            "theme": "ombres",
+            "label": "Ce qu'on ne dit pas",
+            "tagClass": "cat-profond",
+            "text": "Qu'est-ce que tu gardes pour toi pour te protéger, une réserve, une sortie de secours, et est-ce que tu en as honte ?"
+        },
+        {
+            "id": 531,
+            "theme": "ombres",
+            "label": "Ce qu'on ne dit pas",
+            "tagClass": "cat-profond",
+            "text": "Quel mensonge par omission m'as-tu fait, que tu n'as jamais réparé ?"
+        },
+        {
+            "id": 532,
+            "theme": "ombres",
+            "label": "Ce qu'on ne dit pas",
+            "tagClass": "cat-profond",
+            "text": "Qu'est-ce qui te retient parfois de te donner entièrement à nous ?"
+        },
+        {
+            "id": 533,
+            "theme": "ombres",
+            "label": "Ce qu'on ne dit pas",
+            "tagClass": "cat-profond",
+            "text": "Quelle vérité difficile sur tes besoins as-tu mis du temps à accepter ?"
+        },
+        {
+            "id": 534,
+            "theme": "ombres",
+            "label": "Ce qu'on ne dit pas",
+            "tagClass": "cat-profond",
+            "text": "Y a-t-il une limite que tu as parfois du mal à défendre, même avec moi ?"
+        },
+        {
+            "id": 535,
+            "theme": "ombres",
+            "label": "Ce qu'on ne dit pas",
+            "tagClass": "cat-profond",
+            "text": "Quel sujet crains-tu d'aborder parce que tu redoutes ma réaction ?"
+        },
+        {
+            "id": 536,
+            "theme": "ombres",
+            "label": "Ce qu'on ne dit pas",
+            "tagClass": "cat-profond",
+            "text": "Qu'est-ce qui t'aide à reconnaître que tu t'es trompé(e) sans te sentir attaqué(e) ?"
+        },
+        {
+            "id": 537,
+            "theme": "ombres",
+            "label": "Ce qu'on ne dit pas",
+            "tagClass": "cat-profond",
+            "text": "Quelle habitude entre nous pourrait nous éloigner si on n'en parlait pas ?"
+        },
+        {
+            "id": 538,
+            "theme": "engagement",
+            "label": "Nous, pour de vrai",
+            "tagClass": "cat-profond",
+            "text": "Qu'est-ce que ça signifie pour toi d'être vraiment avec quelqu'un, et est-ce que tu penses qu'on l'est ?"
+        },
+        {
+            "id": 539,
+            "theme": "engagement",
+            "label": "Nous, pour de vrai",
+            "tagClass": "cat-profond",
+            "text": "Quelle trahison serait irréparable pour toi, pas la réponse évidente, la vraie limite que tu n'as jamais formulée ?"
+        },
+        {
+            "id": 540,
+            "theme": "engagement",
+            "label": "Nous, pour de vrai",
+            "tagClass": "cat-profond",
+            "text": "Y a-t-il quelque chose que tu attends de moi depuis longtemps et que tu n'as jamais demandé, par peur que je dise non ?"
+        },
+        {
+            "id": 541,
+            "theme": "engagement",
+            "label": "Nous, pour de vrai",
+            "tagClass": "cat-profond",
+            "text": "Qu'est-ce que « choisir l'autre chaque jour » veut dire pour toi, comment tu le vis concrètement ?"
+        },
+        {
+            "id": 542,
+            "theme": "engagement",
+            "label": "Nous, pour de vrai",
+            "tagClass": "cat-profond",
+            "text": "Si tu devais me demander une seule chose pour que tu te sentes vraiment en sécurité dans ce couple, ce serait quoi ?"
+        },
+        {
+            "id": 543,
+            "theme": "engagement",
+            "label": "Nous, pour de vrai",
+            "tagClass": "cat-profond",
+            "text": "Peux-tu me dire une chose que tu n'as pas encore totalement « choisie » en restant avec moi ?"
+        },
+        {
+            "id": 544,
+            "theme": "engagement",
+            "label": "Nous, pour de vrai",
+            "tagClass": "cat-profond",
+            "text": "Quelle version de notre relation tu portes dans ta tête, est-ce qu'elle ressemble à ce qu'on vit vraiment ?"
+        },
+        {
+            "id": 545,
+            "theme": "engagement",
+            "label": "Nous, pour de vrai",
+            "tagClass": "cat-profond",
+            "text": "Qu'est-ce qui te fait rester, toi, au-delà de l'amour, au-delà des projets, le truc concret qui t'ancre ici ?"
+        },
+        {
+            "id": 546,
+            "theme": "engagement",
+            "label": "Nous, pour de vrai",
+            "tagClass": "cat-profond",
+            "text": "Es-tu pleinement et exclusivement avec moi aujourd'hui, émotionnellement, et y a-t-il une zone grise dont je devrais savoir ?"
+        },
+        {
+            "id": 547,
+            "theme": "engagement",
+            "label": "Nous, pour de vrai",
+            "tagClass": "cat-profond",
+            "text": "Quelle règle non dite gouverne notre couple et que tu voudrais qu'on mette à plat une bonne fois ?"
+        },
+        {
+            "id": 548,
+            "theme": "engagement",
+            "label": "Nous, pour de vrai",
+            "tagClass": "cat-profond",
+            "text": "Qu'est-ce que tu attends encore de moi que tu n'as jamais osé demander par peur de trop exiger ?"
+        },
+        {
+            "id": 549,
+            "theme": "engagement",
+            "label": "Nous, pour de vrai",
+            "tagClass": "cat-profond",
+            "text": "Comment sais-tu que tu m'aimes encore, quel signal intérieur te le dit ?"
+        },
+        {
+            "id": 550,
+            "theme": "engagement",
+            "label": "Nous, pour de vrai",
+            "tagClass": "cat-profond",
+            "text": "Si dans dix ans on regarde en arrière, qu'est-ce que tu veux qu'on se soit dit aujourd'hui ?"
+        },
+        {
+            "id": 551,
+            "theme": "engagement",
+            "label": "Nous, pour de vrai",
+            "tagClass": "cat-profond",
+            "text": "Quelle conversation on n'a pas encore eu et qu'on devrait avoir bientôt, laquelle, et pourquoi maintenant ?"
+        },
+        {
+            "id": 552,
+            "theme": "desir",
+            "label": "Corps & désir",
+            "tagClass": "cat-intime",
+            "text": "Sur une échelle de 1 à 10, ton désir pour moi cette semaine, et qu'est-ce qui l'a monté ou baissé exactement ?"
+        },
+        {
+            "id": 553,
+            "theme": "desir",
+            "label": "Corps & désir",
+            "tagClass": "cat-intime",
+            "text": "Qu'est-ce qui te met instantanément dans l'ambiance chez moi (odeur, voix, tenue, geste), le vrai déclencheur ?"
+        },
+        {
+            "id": 554,
+            "theme": "desir",
+            "label": "Corps & désir",
+            "tagClass": "cat-intime",
+            "text": "Quand as-tu senti pour la dernière fois que je te désirais vraiment, pas par habitude, raconte précisément."
+        },
+        {
+            "id": 555,
+            "theme": "desir",
+            "label": "Corps & désir",
+            "tagClass": "cat-intime",
+            "text": "Qu'est-ce qui te bloque encore pour te montrer à moi sans retenue, lumière, position, image de toi, autre ?"
+        },
+        {
+            "id": 556,
+            "theme": "desir",
+            "label": "Corps & désir",
+            "tagClass": "cat-intime",
+            "text": "Quelle forme de rejet sexuel de ma part te blesse le plus, et comment voudrais-tu que je le formule ?"
+        },
+        {
+            "id": 557,
+            "theme": "desir",
+            "label": "Corps & désir",
+            "tagClass": "cat-intime",
+            "text": "Y a-t-il une pratique ou une énergie que tu avais avant nous et que tu regrettes d'avoir mise de côté ?"
+        },
+        {
+            "id": 558,
+            "theme": "desir",
+            "label": "Corps & désir",
+            "tagClass": "cat-intime",
+            "text": "Quel compliment sur ton corps ou ton énergie veux-tu entendre plus souvent de ma bouche ?"
+        },
+        {
+            "id": 559,
+            "theme": "desir",
+            "label": "Corps & désir",
+            "tagClass": "cat-intime",
+            "text": "Si on avait une nuit sans limite, sans fatigue, sans jugement, par quoi commencerais-tu, étape par étape ?"
+        },
+        {
+            "id": 560,
+            "theme": "desir",
+            "label": "Corps & désir",
+            "tagClass": "cat-intime",
+            "text": "Qu'est-ce que je fais déjà qui te touche profondément au lit, et que tu voudrais que je ne change jamais ?"
+        },
+        {
+            "id": 561,
+            "theme": "desir",
+            "label": "Corps & désir",
+            "tagClass": "cat-intime",
+            "text": "Qu'est-ce que tu voudrais me montrer de toi physiquement mais que tu retiens encore, et pourquoi ?"
+        },
+        {
+            "id": 562,
+            "theme": "desir",
+            "label": "Corps & désir",
+            "tagClass": "cat-intime",
+            "text": "À quel moment de la journée ton désir pour moi est-il le plus fort, et qu'est-ce qui l'allume à ce moment-là ?"
+        },
+        {
+            "id": 563,
+            "theme": "desir",
+            "label": "Corps & désir",
+            "tagClass": "cat-intime",
+            "text": "Est-ce que notre vie sexuelle te comble vraiment, ou il y a quelque chose qui manque que tu n'as jamais osé nommer ?"
+        },
+        {
+            "id": 564,
+            "theme": "desir",
+            "label": "Corps & désir",
+            "tagClass": "cat-intime",
+            "text": "Qu'est-ce que tu aimes dans mon corps que tu ne m'as jamais dit clairement, un détail précis ?"
+        },
+        {
+            "id": 565,
+            "theme": "desir",
+            "label": "Corps & désir",
+            "tagClass": "cat-intime",
+            "text": "Quelle ambiance, quel contexte, quel décor rendrait notre intimité complètement différente, qu'est-ce dont tu rêves en secret ?"
+        },
+        {
+            "id": 566,
+            "theme": "desir",
+            "label": "Corps & désir",
+            "tagClass": "cat-intime",
+            "text": "Quel jeu de séduction un peu audacieux aimerais-tu essayer, en décidant ensemble de nos limites ?"
+        },
+        {
+            "id": 567,
+            "theme": "desir",
+            "label": "Corps & désir",
+            "tagClass": "cat-intime",
+            "text": "Quelle phrase un peu coquine aimerais-tu m'entendre murmurer quand nous sommes seuls ?"
+        },
+        {
+            "id": 568,
+            "theme": "desir",
+            "label": "Corps & désir",
+            "tagClass": "cat-intime",
+            "text": "Quel détail de ma tenue pourrait te faire perdre le fil de la conversation ?"
+        },
+        {
+            "id": 569,
+            "theme": "desir",
+            "label": "Corps & désir",
+            "tagClass": "cat-intime",
+            "text": "Quelle ambiance te donnerait envie de faire durer les préliminaires et de prendre ton temps ?"
+        },
+        {
+            "id": 570,
+            "theme": "desir",
+            "label": "Corps & désir",
+            "tagClass": "cat-intime",
+            "text": "Quel genre de teasing préfères-tu, regards, messages, mots ou gestes, et qu'aimerais-tu éviter ?"
+        },
+        {
+            "id": 571,
+            "theme": "desir",
+            "label": "Corps & désir",
+            "tagClass": "cat-intime",
+            "text": "Quel baiser inattendu te ferait sourire et te donnerait envie de te rapprocher ?"
+        },
+        {
+            "id": 572,
+            "theme": "intime",
+            "label": "Intimité sans filtre",
+            "tagClass": "cat-intime",
+            "text": "Quel est ton fantasme avec moi que tu n'as jamais osé formuler, celui que tu gardes pour toi au fond du lit ?"
+        },
+        {
+            "id": 573,
+            "theme": "intime",
+            "label": "Intimité sans filtre",
+            "tagClass": "cat-intime",
+            "text": "Décris ce que tu veux que je te fasse la prochaine fois, précisément, sans détour, comme si tu me le soufflais à l'oreille."
+        },
+        {
+            "id": 574,
+            "theme": "intime",
+            "label": "Intimité sans filtre",
+            "tagClass": "cat-intime",
+            "text": "Quelle partie de ton corps veux-tu que je prenne plus de temps à explorer, et comment (lent, intense, yeux dans les yeux) ?"
+        },
+        {
+            "id": 575,
+            "theme": "intime",
+            "label": "Intimité sans filtre",
+            "tagClass": "cat-intime",
+            "text": "Quel mot, surnom ou phrase au lit veux-tu m'entendre dire, celui qui te fait perdre pied ?"
+        },
+        {
+            "id": 576,
+            "theme": "intime",
+            "label": "Intimité sans filtre",
+            "tagClass": "cat-intime",
+            "text": "Raconte la dernière fois où tu as pensé à moi dans un moment intime pour toi seul(e), qu'est-ce qui se passait dans ta tête ?"
+        },
+        {
+            "id": 577,
+            "theme": "intime",
+            "label": "Intimité sans filtre",
+            "tagClass": "cat-intime",
+            "text": "Quelle limite que tu t'imposes serais-tu prêt(e) à franchir avec moi si on y allait doucement, laquelle ?"
+        },
+        {
+            "id": 578,
+            "theme": "intime",
+            "label": "Intimité sans filtre",
+            "tagClass": "cat-intime",
+            "text": "Qu'est-ce qui te ferait jouir plus fort que d'habitude, une chose précise que tu n'as jamais demandée ?"
+        },
+        {
+            "id": 579,
+            "theme": "intime",
+            "label": "Intimité sans filtre",
+            "tagClass": "cat-intime",
+            "text": "Quelle pensée intime non dite te traverse quand tu me regardes en silence, dans ces moments calmes entre nous ?"
+        },
+        {
+            "id": 580,
+            "theme": "intime",
+            "label": "Intimité sans filtre",
+            "tagClass": "cat-intime",
+            "text": "Qu'est-ce que tu voudrais qu'on essaie ensemble, quelque chose que tu n'as jamais demandé par peur de ma réaction ?"
+        },
+        {
+            "id": 581,
+            "theme": "intime",
+            "label": "Intimité sans filtre",
+            "tagClass": "cat-intime",
+            "text": "Si tu pouvais me dire une seule chose sur ce que tu aimes dans notre intimité, sans pudeur, sans filtre, ce serait quoi ?"
+        },
+        {
+            "id": 582,
+            "theme": "intime",
+            "label": "Intimité sans filtre",
+            "tagClass": "cat-intime",
+            "text": "Qu'est-ce que je pourrais faire avant même qu'on soit au lit pour que tu aies déjà envie de moi, ce petit geste ou mot qui change tout ?"
+        },
+        {
+            "id": 583,
+            "theme": "intime",
+            "label": "Intimité sans filtre",
+            "tagClass": "cat-intime",
+            "text": "Y a-t-il une scène, une image, une sensation que tu aimes imaginer avec moi mais que tu n'as jamais mise en mots ?"
+        },
+        {
+            "id": 584,
+            "theme": "intime",
+            "label": "Intimité sans filtre",
+            "tagClass": "cat-intime",
+            "text": "Qu'est-ce que tu voudrais que je fasse différemment, une chose que tu te retiens de me dire pour ne pas me blesser ?"
+        },
+        {
+            "id": 585,
+            "theme": "intime",
+            "label": "Intimité sans filtre",
+            "tagClass": "cat-intime",
+            "text": "Quelle est la chose la plus intime que tu m'aies laissé faire et que tu ne laisserais faire qu'à moi ?"
+        },
+        {
+            "id": 586,
+            "theme": "intime",
+            "label": "Intimité sans filtre",
+            "tagClass": "cat-intime",
+            "text": "Y a-t-il un fantasme que tu voudrais raconter sans que cela crée l'obligation de le réaliser ?"
+        },
+        {
+            "id": 587,
+            "theme": "intime",
+            "label": "Intimité sans filtre",
+            "tagClass": "cat-intime",
+            "text": "Quel scénario de jeu de rôle te tenterait, avec un mot ou un signal pour faire une pause ?"
+        },
+        {
+            "id": 588,
+            "theme": "intime",
+            "label": "Intimité sans filtre",
+            "tagClass": "cat-intime",
+            "text": "Quelle chose aimerais-tu que je te demande avant de la faire, plutôt que de la deviner ?"
+        },
+        {
+            "id": 589,
+            "theme": "intime",
+            "label": "Intimité sans filtre",
+            "tagClass": "cat-intime",
+            "text": "Quelle attention ou quelle caresse te fait te sentir désiré(e) et en confiance ?"
+        },
+        {
+            "id": 590,
+            "theme": "intime",
+            "label": "Intimité sans filtre",
+            "tagClass": "cat-intime",
+            "text": "Quel message suggestif aimerais-tu recevoir en journée, si le moment s'y prête ?"
+        },
+        {
+            "id": 591,
+            "theme": "intime",
+            "label": "Intimité sans filtre",
+            "tagClass": "cat-intime",
+            "text": "Quelle limite est importante pour toi, même quand l'ambiance devient très intense ?"
+        },
+        {
+            "id": 592,
+            "theme": "intime",
+            "label": "Intimité sans filtre",
+            "tagClass": "cat-intime",
+            "text": "Y a-t-il une expérience intime que tu serais curieux\/curieuse d'explorer à ton rythme, sans pression ?"
+        },
+        {
+            "id": 593,
+            "theme": "intime",
+            "label": "Intimité sans filtre",
+            "tagClass": "cat-intime",
+            "text": "Quel jeu de rôle un peu audacieux te tenterait si l'on définissait ensemble nos limites avant de commencer ?"
+        },
+        {
+            "id": 594,
+            "theme": "intime",
+            "label": "Intimité sans filtre",
+            "tagClass": "cat-intime",
+            "text": "Aimerais-tu parfois prendre les commandes ou me laisser te guider, et comment savoir que tu es à l'aise ?"
+        },
+        {
+            "id": 595,
+            "theme": "intime",
+            "label": "Intimité sans filtre",
+            "tagClass": "cat-intime",
+            "text": "Quel jeu sensoriel, les yeux fermés, une musique ou une texture, éveillerait ta curiosité, avec la liberté d'arrêter ?"
+        },
+        {
+            "id": 596,
+            "theme": "intime",
+            "label": "Intimité sans filtre",
+            "tagClass": "cat-intime",
+            "text": "Quelle envie très coquine as-tu déjà imaginée avec moi sans jamais oser la dire à voix haute ?"
+        },
+        {
+            "id": 597,
+            "theme": "avenir",
+            "label": "Notre avenir",
+            "tagClass": "cat-leger",
+            "text": "Quelle peur t'empêche parfois de te projeter vraiment avec moi dans l'avenir ?"
+        },
+        {
+            "id": 598,
+            "theme": "avenir",
+            "label": "Notre avenir",
+            "tagClass": "cat-leger",
+            "text": "Quelle chose veux-tu absolument qu'on ait vécue ensemble avant d'avoir des regrets, une expérience, un endroit, un projet ?"
+        },
+        {
+            "id": 599,
+            "theme": "avenir",
+            "label": "Notre avenir",
+            "tagClass": "cat-leger",
+            "text": "Comment veux-tu qu'on vieillisse ensemble, qu'est-ce qui est non négociable dans ce tableau ?"
+        },
+        {
+            "id": 600,
+            "theme": "avenir",
+            "label": "Notre avenir",
+            "tagClass": "cat-leger",
+            "text": "Quelle évolution veux-tu pour toi dans les deux prochaines années, et comment est-ce que je peux te soutenir vraiment ?"
+        },
+        {
+            "id": 601,
+            "theme": "avenir",
+            "label": "Notre avenir",
+            "tagClass": "cat-leger",
+            "text": "Si tu pouvais changer une seule chose dans notre façon de vivre le quotidien ensemble, ce serait quoi, sans ménagement ?"
+        },
+        {
+            "id": 602,
+            "theme": "avenir",
+            "label": "Notre avenir",
+            "tagClass": "cat-leger",
+            "text": "Quel rêve personnel tu n'as pas encore partagé avec moi, celui que tu gardes pour toi par peur que je ne comprenne pas ?"
+        },
+        {
+            "id": 603,
+            "theme": "avenir",
+            "label": "Notre avenir",
+            "tagClass": "cat-leger",
+            "text": "Qu'est-ce que tu veux qu'on construise ensemble que tu n'as jamais su construire seul(e) ?"
+        },
+        {
+            "id": 604,
+            "theme": "avenir",
+            "label": "Notre avenir",
+            "tagClass": "cat-leger",
+            "text": "Comment imagines-tu notre couple dans les moments de crise, qui tient qui, et comment ?"
+        },
+        {
+            "id": 605,
+            "theme": "avenir",
+            "label": "Notre avenir",
+            "tagClass": "cat-leger",
+            "text": "Qu'est-ce que tu aurais besoin que je sois différent(e) pour que notre avenir te ressemble vraiment ?"
+        },
+        {
+            "id": 606,
+            "theme": "avenir",
+            "label": "Notre avenir",
+            "tagClass": "cat-leger",
+            "text": "Si on devait écrire les deux ou trois règles de base de notre couple, celles qui nous ressemblent vraiment, tu mettrais quoi ?"
+        },
+        {
+            "id": 607,
+            "theme": "avenir",
+            "label": "Notre avenir",
+            "tagClass": "cat-leger",
+            "text": "Y a-t-il quelque chose qu'on a évité de décider ensemble et qu'on ne peut plus continuer à éviter, lequel ?"
+        },
+        {
+            "id": 608,
+            "theme": "avenir",
+            "label": "Notre avenir",
+            "tagClass": "cat-leger",
+            "text": "Qu'est-ce qui te donnerait le sentiment qu'on forme une vraie équipe, pas juste deux individus qui s'aiment ?"
+        }
+    ],
+   
+    "prompts": {
+        "soft": {
+            "truth": [
+                "Quelle est la chose la plus étrange que tu trouves attachante chez moi ?",
+                "Quel jour, cette semaine, as-tu le plus pensé à moi sans raison particulière ?",
+                "Quel est ton pire mensonge tout doux pour me faire plaisir (« non non, c'est délicieux ») ?",
+                "Si tu devais me choisir un deuxième prénom, ce serait lequel ?",
+                "Quelle est la chose que je fais et que tu trouves plus drôle que moi je ne le crois ?",
+                "Quel est ton souvenir le plus embarrassant devant moi ?",
+                "Quelle est la dernière chose que tu as apprise sur moi qui t'a surpris(e) ?",
+                "Si on devait fonder un mini-club juste tous les deux, ce serait autour de quoi ?",
+                "Quelle chose du quotidien deviendrait insupportable sans moi à côté ?",
+                "Quel est ton talent caché que je ne connais peut-être pas encore ?",
+                "Quelle habitude de couple aimerais-tu qu'on ajoute à notre liste ?",
+                "Quel est le compliment que tu te fais à toi-même en secret ?",
+                "Quelle photo de toi tu détestes mais que j'adore ?",
+                "Quel est le petit mensonge que tu m'as raconté et que tu regrettes un peu ?",
+                "Si tu devais résumer notre semaine en un emoji, ce serait lequel ?",
+                "Quel surnom aimerais-tu qu’on arrête de te donner, et lequel veux-tu garder pour toujours ?",
+                "Quelle chose ridicule fais-tu quand tu es seul(e) à la maison ?",
+                "Quelle est la dernière recherche que tu as faite sur Internet à mon sujet ou à propos de nous ?",
+                "Quel cadeau complètement nul mais hilarant pourrais-je t’offrir ?",
+                "Quelle est ta pire habitude, celle que tu espères que je n’ai pas remarquée ?",
+                "Quel défaut de moi t’a fait rire au lieu de t’énerver cette année ?",
+                "Quelle scène de film te fait pleurer à chaque fois, même si tu dis le contraire ?",
+                "Quelle est la chose la plus bizarre que tu aies jamais mangée, et en reprendrais-tu ?",
+                "Si on échangeait nos vies pendant 24 heures, que ferais-tu en premier à ma place ?",
+                "Quelle chose fais-tu pour me faire plaisir alors qu’en vrai tu détestes ça ?",
+                "Quel est le plus gros fou rire que tu aies eu sans moi ? Raconte.",
+                "Quel est mon talent le plus sous-estimé, selon toi ?",
+                "Quelle chanson est ta honte musicale, celle que tu chantes à fond quand personne n’entend ?",
+                "Si j’avais un super-pouvoir, lequel serait-ce, et comment l’utiliserais-je mal ?",
+                "Qu’as-tu déjà caché de gentil : un cadeau, une surprise, un bon plan ?",
+                "Quelle est ta plus grande peur ridicule (araignées, ascenseurs, poupées…) ?",
+                "Quelle est la pire coupe de cheveux ou le pire style vestimentaire de ta vie ?",
+                "Quel moment de la semaine dernière t’a fait penser : « j’ai de la chance d’être avec toi » ?",
+                "Si on devait jouer un couple célèbre dans un film, lequel serait-ce ?",
+                "Quelle est ma phrase fétiche, celle que je répète tout le temps ?",
+                "Quel métier ferais-tu sans aucune contrainte, même le plus improbable ?",
+                "À quand remonte ton dernier mensonge pour sauver un moment sympa ?",
+                "Qu’aimerais-tu que je fasse plus souvent, mais tu n’oses pas le dire ?",
+                "Quel est ton plus beau souvenir de nous en voyage ou en week-end ?",
+                "Si on faisait une soirée déguisée, quel serait notre duo parfait ?",
+                "Quelle chose absurde as-tu déjà faite par amour ou pour impressionner quelqu’un ?",
+                "Quel plat de ton enfance rêverais-tu de me faire goûter ?",
+                "Quelle habitude de moi imites-tu parfois quand je ne suis pas là ?",
+                "Si j’étais un personnage de dessin animé, lequel serais-je, et pourquoi ?",
+                "Quelle est la plus grosse bêtise de ton adolescence que je ne connais pas ?",
+                "Quel est le compliment le plus maladroit que je t’aie fait ?",
+                "Quelle réaction ou quel emoji de ma part te fait le plus rire dans nos messages ?",
+                "Qu’est-ce que tu pourrais m’apprendre à faire en dix minutes ?",
+                "Quel rituel du matin trouves-tu normal alors que je le trouve bizarre ?",
+                "Quelle est la dispute la plus bête qu’on ait eue, et qui avait raison, honnêtement ?",
+                "Si on suivait un cours ensemble (danse, cuisine, poterie…), lequel choisirais-tu ?",
+                "Quel serait le nom de notre groupe de musique, et quel style jouerait-on ?",
+                "À quoi penses-tu quand je te regarde en silence ?",
+                "Quelle est la chose la plus romantique que tu aies imaginée pour nous sans jamais la faire ?",
+                "Quelle est ta plus grande manie ou superstition ?",
+                "Si j’étais un plat, un animal et une chanson, ce serait lesquels ?",
+                "Quel est le dernier rêve où j’apparaissais ?",
+                "Que fais-tu en cachette pendant que je regarde un film ou une série ?",
+                "Quelle est la dernière chose que tu as achetée sans me l’avouer ?",
+                "Quel mot de mon vocabulaire t’amuse le plus ?",
+                "Si on vivait dans une série ou un jeu vidéo, lequel choisirais-tu ?",
+                "Quelle différence entre nous deux fait le meilleur sujet de blague ?",
+                "Quelle est la chose la plus naïve que tu aies longtemps crue ?",
+                "Si je disparaissais une journée entière, que ferais-tu de la tienne ?",
+                "Quelle est la première chose que tu fais en rentrant, qui te fait te sentir chez toi ?",
+                "Quelle scène de nos débuts aimerais-tu rejouer en version comique ?",
+                "Quand t’es-tu senti(e) fier(ère) de moi pour la dernière fois ?",
+                "Quel animal te ressemble le plus, et lequel me ressemble le plus ?",
+                "Qu’est-ce qui te fait fondre chez moi quand je suis fatigué(e) ou grincheux(se) ?",
+                "Quelle est ta réplique préférée dans nos blagues internes ?",
+                "Quelle chose banale fais-tu mieux que personne ?",
+                "Quel est le pire cadeau que tu aies reçu, et qui te l’avait offert ?",
+                "Quelle activité à deux te fait oublier le temps ?",
+                "Si j’écrivais mon autobiographie, quel titre aurait le chapitre sur toi ?",
+                "À quoi ressemble ton « moi » en pleine crise de flemme ?",
+                "Quelle tradition familiale trouves-tu un peu étrange mais attachante ?",
+                "Que ferais-tu d’une journée où je dirais oui à tout ?",
+                "Quelle est ta façon préférée de me dire « je t’aime » sans le dire ?",
+                "Quelle star aimerais-tu rencontrer, et que lui dirais-tu en premier ?",
+                "Quelle odeur te rappelle immédiatement moi ?",
+                "Quel talent d’enfant avais-tu et as-tu perdu depuis ?",
+                "Que ferais-tu différemment si personne ne te regardait ?",
+                "Quel compliment as-tu eu envie de me faire récemment sans oser ?",
+                "Si on partait demain sans rien préparer, où irait-on et que mettrais-tu dans ton sac ?",
+                "Quel moment de la journée est ton préféré avec moi ?",
+                "Quelle phrase de moi te fait toujours craquer ?",
+                "Quelle est la pire chose que tu aies faite pour éviter une corvée ?",
+                "Quel est ton plaisir coupable alimentaire ?",
+                "Quelle erreur de ma part est devenue une légende à la maison ?",
+                "Que penses-tu vraiment de ma façon de cuisiner ?",
+                "Que voudrais-tu qu’on fasse un dimanche pluvieux ?",
+                "Quel défi absurde accepterais-tu pour 100 euros ?",
+                "Quelle est la dernière chose qui t’a fait craquer dans un film, un livre ou une chanson ?",
+                "Quel animal de compagnie imaginaire aurait notre couple ?",
+                "Quel est ton souvenir préféré d’un repas partagé avec moi ?",
+                "Quelle journée avec moi voudrais-tu revivre à l’identique ?",
+                "Quelle règle absurde ferais-tu appliquer chez nous si tu étais roi ou reine de la maison ?",
+                "Quelle première impression as-tu eue de moi quand j’étais malade ou au réveil ?",
+                "Quelle est la dernière chose qui t’a fait dire : « Ça, c’est tellement nous » ?",
+                "Quel petit rituel entre nous aimerais-tu garder pour toujours, même dans trente ans ?"
+            ],
+            "action": [
+                "Fais une déclaration d'amour en changeant ta voix (robot, star de cinéma, présentateur météo, à toi de choisir).",
+                "Trouve trois points communs entre nous en moins de 20 secondes.",
+                "Fais-moi un dessin express de nous deux sur un bout de papier ou dans les airs.",
+                "Raconte-moi ta version de notre premier vrai fou rire ensemble.",
+                "Invente un petit surnom rigolo pour moi, là, maintenant.",
+                "Mime ton émotion préférée quand tu me vois arriver.",
+                "Fais-moi un compliment en langage soutenu, comme si on était au 18e siècle.",
+                "Propose une activité qu'on n'a jamais faite ensemble et qu'on essaie ce mois-ci.",
+                "Chante ou fredonne la chanson qui te fait le plus penser à nous.",
+                "Raconte un souvenir gênant de ton enfance que je ne connais pas encore.",
+                "Fais-moi deviner un film ou une série juste en mimant une scène.",
+                "Décris, en 15 secondes chrono, ton moment préféré de la semaine avec moi.",
+                "Improvise un petit poème de deux lignes sur nous, même si c'est nul.",
+                "Fais-moi la liste de trois choses que tu changerais dans notre appartement/notre routine, version fun.",
+                "Propose un défi léger qu'on relève ensemble avant la fin de la semaine.",
+                "Fais-moi un câlin de 20 secondes en restant le plus sérieux(se) possible.",
+                "Imite-moi en train de faire quelque chose que je fais tous les jours.",
+                "Raconte-moi une histoire inventée de trente secondes dont nous sommes les héros.",
+                "Danse pendant 30 secondes sur une chanson que je choisis.",
+                "Prépare-moi une boisson ou une collation, avec une présentation de restaurant chic.",
+                "Fais-moi un massage des épaules d’une minute.",
+                "Écris-moi un petit mot doux et cache-le quelque part pour que je le trouve demain.",
+                "Invente une poignée de main secrète pour nous deux et exécute-la tout de suite.",
+                "Fais ton plus beau regard de séducteur(rice) de cinéma pendant 10 secondes, sans rire.",
+                "Mime un métier pendant que je devine lequel.",
+                "Dis-moi cinq choses que tu aimes chez moi, chacune en moins de trois secondes.",
+                "Prends un selfie de nous deux avec la grimace la plus ridicule possible.",
+                "Fais-moi un compliment pour chaque doigt de ma main.",
+                "Chante une chanson d’amour en remplaçant les paroles par des mots de notre quotidien.",
+                "Dessine mon portrait en trente secondes, les yeux fermés.",
+                "Fais-moi rire en moins de 15 secondes, sans me chatouiller.",
+                "Joue une dispute absurde pour un sujet ridicule (une chaussette ?), puis réconcilie-toi avec moi.",
+                "Raconte-moi ton dimanche parfait avec moi, heure par heure.",
+                "Porte un toast à notre couple avec un verre d’eau, comme dans un mariage.",
+                "Commente notre soirée pendant 20 secondes comme un journaliste sportif.",
+                "Fais-moi deviner un animal en faisant seulement ses bruits.",
+                "Prends-moi par la main et défilons dans la pièce comme sur un podium.",
+                "Invente un cri de ralliement pour notre équipe de deux.",
+                "Raconte-moi un souvenir d’enfance qui te fait sourire.",
+                "Soutiens mon regard intense pendant 15 secondes sans rire (tu perds si tu craques).",
+                "Fais une pub de 20 secondes pour moi, comme si j’étais un produit en promo.",
+                "Joue de la guitare imaginaire sur notre chanson.",
+                "Lis à voix haute le dernier message que je t’ai envoyé avec une voix dramatique.",
+                "Dis-moi « je t’aime » dans trois langues, même inventées.",
+                "Fais le tour de la pièce en dansant comme si c’était notre mariage.",
+                "Cuisine-moi quelque chose d’improvisé en moins de dix minutes avec ce qu’on a dans le frigo.",
+                "Prends-moi en photo et trouve-lui une légende drôle.",
+                "Fais-moi un bisou sur chaque joue, le front et le nez, dans cet ordre.",
+                "Mime une scène de film romantique et je devine laquelle.",
+                "Envoie-moi tout de suite un vocal de dix secondes avec une déclaration absurde.",
+                "Fais-moi un tour de magie, même complètement raté.",
+                "Prépare en trois minutes le plan de notre prochaine sortie surprise (lieu, heure, activité).",
+                "Parle avec un accent de ton choix pendant les trois prochaines minutes.",
+                "Dis-moi une phrase d’amour à l’envers, et je devine ce que tu as dit.",
+                "Fais-moi un compliment en rimes, même mauvaises.",
+                "Choisis un objet de la pièce et fais-moi un discours émouvant à son sujet.",
+                "Fais-moi un petit massage des mains.",
+                "Photographie-moi comme si j’étais une star de magazine.",
+                "Écris notre histoire en cinq mots et lis-les-moi.",
+                "Offre-moi un « bon » à échanger plus tard (petit-déj au lit, soirée film de mon choix…).",
+                "Faisons un concours de regards : on se fixe 30 secondes, le premier qui rit perd.",
+                "Raconte-moi notre première rencontre comme un conte pour enfants.",
+                "Parle-moi en chuchotant pendant une minute de ce que tu as aimé dans ta journée.",
+                "Choisis une chanson et dansons-la joue contre joue pendant au moins une minute.",
+                "Invente un high-five créatif avec moi : coude, pied, nez, ce que tu veux.",
+                "Dessine notre maison de rêve en 30 secondes.",
+                "Donne-moi une mission secrète amusante à accomplir d’ici demain.",
+                "Dis à voix haute trois choses dont tu es reconnaissant(e) cette semaine.",
+                "Fais-moi un compliment sincère, puis un compliment complètement absurde.",
+                "Pose-moi trois questions sur mon enfance que tu ne m’as jamais posées.",
+                "Mets une musique et fais-moi danser un slow dans la cuisine ou le salon.",
+                "Imite la voix de mon meilleur ami ou d’un proche (avec bienveillance !).",
+                "Fais-moi découvrir une chanson que tu aimes et dis-moi pourquoi.",
+                "Écris un mot sur mon dos avec ton doigt, et je dois le deviner.",
+                "Fais une grimace pour chaque émotion que je cite : joie, surprise, colère, tendresse.",
+                "Chante-moi la chanson de ton enfance qui te rend nostalgique.",
+                "Demande-moi comment je vais, vraiment, et écoute pendant deux minutes sans rien dire d’autre.",
+                "Fais-moi un compliment sur quelque chose que je ne considère pas comme mon point fort.",
+                "Fais-moi visiter notre salon comme un guide touristique devant un château.",
+                "Imite ton animal préféré en train de tomber amoureux.",
+                "Raconte-moi une blague nulle, avec beaucoup de conviction.",
+                "Fais un vœu pour nous deux à voix haute, les yeux fermés.",
+                "Échange un vêtement ou un accessoire avec moi pendant dix minutes.",
+                "Fais-moi une promesse rigolote mais tenable pour cette semaine.",
+                "Prépare-moi un « menu de la soirée » façon restaurant avec des plats inventés.",
+                "Joue les présentateurs télé et annonce nos prochaines vacances.",
+                "Raconte une histoire en trois gestes seulement, et je devine.",
+                "Fais-moi un câlin en me soulevant (si possible) ou en tournant sur toi-même.",
+                "Mime ton plus gros défaut avec humour.",
+                "Présente-moi chaque pièce de la maison comme un agent immobilier.",
+                "Dis à voix haute la phrase la plus gentille que quelqu’un t’ait dite récemment.",
+                "Fabrique-moi un cadeau improvisé avec un objet de la pièce, emballé dans une serviette.",
+                "Raconte-moi un moment de la journée où tu as pensé à moi.",
+                "Faisons un concours de grimaces : le/la perdant(e) fait une corvée.",
+                "Fais-moi une déclaration d’amour en personnage de dessin animé.",
+                "Écris un haïku sur moi, même approximatif (5-7-5).",
+                "Va chercher l’objet qui te rappelle le plus notre histoire et raconte pourquoi.",
+                "Présente ma pire habitude comme dans un documentaire animalier.",
+                "Fais-moi un compliment dans lequel tu dois placer un mot bizarre que je te donne.",
+                "Lance-moi un défi gentil pour toute la soirée (pas de téléphone, ne parler qu’en questions…)."
+            ]
+        },
+        "hard": {
+            "truth": [
+                "Quelle est la pensée la plus interdite que tu aies eue à mon sujet cette semaine ?",
+                "Si tu devais réécrire notre dernière nuit ensemble, qu'est-ce que tu changerais ?",
+                "Quel est le message le plus osé que tu aies tapé et jamais envoyé ?",
+                "Quelle partie de mon corps tu regardes le plus quand je ne m'en rends pas compte ?",
+                "Sur une échelle de 1 à 10, à quel point as-tu envie de moi là, maintenant ?",
+                "Quel est le scénario que tu rejoues le plus souvent dans ta tête ?",
+                "Qu'est-ce qui te retient le plus de me dire tes envies les plus osées ?",
+                "Quelle est la tenue (ou l'absence de tenue) qui te rend fou/folle chez moi ?",
+                "Raconte le moment où tu as eu le plus de mal à te contrôler devant moi.",
+                "Quel est le mot ou le son que je fais qui t'excite le plus ?",
+                "Si je te donnais carte blanche pour cette nuit, tu commencerais par où ?",
+                "Quelle limite n'as-tu jamais osé me proposer de repousser ?",
+                "Quel est ton fantasme récurrent que tu n'as encore jamais partagé avec moi ?",
+                "Quel souvenir de nous rejoues-tu quand tu es seul(e) et que tu penses à moi ?",
+                "Qu'est-ce qui te ferait perdre tout contrôle si je le faisais là, maintenant ?",
+                "À quel moment de la journée penses-tu à moi de la façon la plus coquine ?",
+                "Quel endroit inattendu te donne des idées à mon sujet ?",
+                "Quelle tenue de moi te fait toujours craquer ?",
+                "Quelle est la première chose que tu as remarquée physiquement chez moi, honnêtement ?",
+                "Quelle partie de toi aimerais-tu que j’embrasse plus souvent ?",
+                "Quelle est ta zone préférée à être caressée, et pourquoi ?",
+                "Quel est le moment le plus brûlant de notre histoire, selon toi ?",
+                "Quelle phrase aimes-tu que je te dise dans le creux de l’oreille ?",
+                "Quelle ambiance te met immédiatement dans de bonnes dispositions ?",
+                "Sur quel détail de moi ton regard s’attarde-t-il quand tu crois que je ne vois pas ?",
+                "Quelle tenue aimerais-tu me voir porter rien que pour toi ?",
+                "Quelle chose n’as-tu jamais osé me demander de peur que je la trouve bizarre ?",
+                "Quelle a été notre soirée la plus torride, et qu’est-ce qui la rendait si bonne ?",
+                "Si tu pouvais rejouer un seul de nos moments intimes, lequel choisirais-tu ?",
+                "Quel genre de baiser te rend complètement faible ?",
+                "Quelle différence entre tes envies et les miennes aimerais-tu qu’on explore ?",
+                "Quel endroit hors de la chambre te ferait envie pour un moment à deux ?",
+                "Quel est ton fantasme le plus doux, et le plus audacieux ?",
+                "Quelle musique te met dans l’ambiance en deux secondes ?",
+                "Préfères-tu mener ou te laisser mener, et pourquoi ?",
+                "Quelle est la chose la plus sensuelle que je fais sans le savoir ?",
+                "Quelle serait ta soirée sensuelle idéale avec carte blanche et trois heures devant nous ?",
+                "Comment aimes-tu être réveillé(e) quand j’ai envie de toi ?",
+                "Quel mot doux ou quel mot coquin te fait vibrer ?",
+                "Quelle fois as-tu eu le plus envie de moi en public, sans pouvoir rien montrer ?",
+                "Quelle partie de moi aimerais-tu pouvoir regarder plus longtemps ?",
+                "Quel rendez-vous romantique parfait finirait de façon un peu torride ?",
+                "Quelle sensation te fait le plus craquer : la chaleur, le frisson ou la douceur ?",
+                "Que fais-tu pour te mettre dans l’ambiance quand tu penses à moi ?",
+                "Qu’est-ce qui a changé depuis nos débuts, côté intimité, et qui te plaît ?",
+                "Quel genre de massage te donne envie d’aller plus loin ?",
+                "Quel regard de ma part te met dans tous tes états ?",
+                "Si on passait une nuit dans un hôtel de luxe, quel serait ton plan pour la soirée ?",
+                "Quel moment de la journée, tout habillé(e) ou presque, te semble le plus sensuel ?",
+                "Quel geste ou quelle parole de moi te fait comprendre que j’ai envie de toi ?",
+                "Quelle phrase te ferait fondre si je te la chuchotais en pleine rue ?",
+                "Quelle caresse te fait fermer les yeux ?",
+                "Qu’est-ce qui fait qu’un baiser devient plus qu’un baiser, pour toi ?",
+                "Quelle attente ou quelle frustration te rend encore plus impatient(e) ?",
+                "Quel souvenir de nous deux te fait rougir quand tu y repenses ?",
+                "Quelle surprise sensuelle aimerais-tu recevoir de ma part ?",
+                "Quel accessoire ou quelle tenue aimerais-tu que j’ose porter une fois ?",
+                "Quel détail te donne envie de rester au lit toute la journée avec moi ?",
+                "Quel moment (douche, bain, soirée en pyjama) te semble le plus intime ?",
+                "Quelle sensation de ma peau contre la tienne te manque quand on est loin ?",
+                "Qu’est-ce qui te donne confiance pour demander ce que tu veux avec moi ?",
+                "Quel talent de séduction chez moi t’impressionne ?",
+                "Que pourrais-tu faire pour me rendre fou/folle de désir sans me toucher ?",
+                "Comment aimerais-tu qu’on se retrouve après une longue absence ?",
+                "Quelle est la chose la plus audacieuse que tu aimerais me proposer un jour ?",
+                "Si on écrivait un film sensuel, quel serait son titre et sa scène d’ouverture ?",
+                "Quelle tension (un regard, un frôlement, un silence) trouves-tu la plus excitante ?",
+                "Préfères-tu un moment improvisé ou longuement préparé ?",
+                "Quelle lumière, quel parfum ou quelle musique te donne envie ?",
+                "Quel est le plus beau compliment sensuel que tu aies reçu de moi ?",
+                "Qu’est-ce qui t’attire chez moi sans que tu l’aies jamais dit à personne ?",
+                "Quelle conversation coquine aimerais-tu qu’on ait plus souvent ?",
+                "Quel est ton moment préféré juste après un moment intime ?",
+                "Qu’est-ce qui te traverse l’esprit quand je te regarde d’un certain air ?",
+                "Quel jeu de séduction t’amuserait le plus : défi, jeu de rôle, devinette ?",
+                "Si on avait 24 heures rien que pour nous, où irait-on et comment finirait la soirée ?",
+                "Qu’est-ce qui te donne envie de t’abandonner complètement avec moi ?",
+                "Quelle phrase te ferait fondre si je te la chuchotais devant des amis ?",
+                "Quelle sensation te fait te sentir le plus désiré(e) ?",
+                "Quelle partie de ma voix (ton, chuchotement, souffle) te fait de l’effet ?",
+                "À quel moment de la journée aimerais-tu que je te surprenne ?",
+                "Quelle règle de jeu sensuel aimerais-tu inventer avec moi ?",
+                "Quelle chanson mettrais-tu pour danser très, très proches ?",
+                "Qu’est-ce qui te fait te sentir sexy ?",
+                "Quelle idée aimerais-tu que je réalise pour te séduire à nouveau ?",
+                "Quel moment de retenue entre nous a été le plus intense ?",
+                "Quel geste de ma part te donne des frissons ?",
+                "Quelle différence ressens-tu entre le désir tendre et le désir fou avec moi ?",
+                "Quel endroit chez nous est le plus sensuel à tes yeux ?",
+                "Quelle surprise te ferait perdre tes moyens ?",
+                "Quel souvenir de vacances à deux te fait encore sourire de façon coquine ?",
+                "Quelle phrase de séduction aimerais-tu que je te dise une fois par semaine ?",
+                "Préfères-tu que les choses montent lentement ou rapidement ?",
+                "Que veux-tu que je fasse après un long baiser ?",
+                "Que ressens-tu quand tu vois que je te désire ?",
+                "Quelle atmosphère faut-il pour que l’on oublie tout le reste ?",
+                "Qu’est-ce qui te rend tout(e) chose dans nos moments de tendresse ?",
+                "Quelle différence fais-tu entre un moment « chaud » et un moment « fusionnel » ?",
+                "Qu’est-ce qui rendrait notre soirée de ce soir mémorable pour toi ?",
+                "Que feras-tu en premier quand on sera enfin seuls, sans interruption ?"
+            ],
+            "action": [
+                "Guide ma main vers l'endroit où tu as le plus envie d'être touché(e) en ce moment.",
+                "Chuchote-moi à l'oreille, sans filtre, ce que tu as envie qu'on fasse ce soir.",
+                "Embrasse-moi comme si c'était la toute première fois.",
+                "Enlève un vêtement de mon choix, lentement.",
+                "Laisse-moi t'embrasser où je veux pendant 30 secondes, sans bouger.",
+                "Décris à voix haute, en détail, ta position préférée avec moi.",
+                "Trace du doigt un chemin lent depuis mon oreille jusqu'à ma clavicule.",
+                "Montre-moi, sans un mot, ton geste préféré pour commencer une soirée à deux.",
+                "Assieds-toi face à moi, très proche, et regarde-moi dans les yeux pendant une minute complète.",
+                "Chuchote la fin de ta phrase la plus coquine, celle que tu n'as jamais terminée.",
+                "Choisis un endroit de la pièce et emmène-moi là pour le reste de la soirée.",
+                "Décris, geste à l'appui, comment tu aimes être déshabillé(e).",
+                "Fais-moi languir : approche-toi, puis arrête-toi à un souffle de mes lèvres pendant 10 secondes.",
+                "Envoie-moi maintenant, par message, la phrase la plus explicite que tu oses écrire.",
+                "Propose-moi un « oui » ou un « défi » pour la suite de la nuit, et tiens ta promesse.",
+                "Embrasse-moi dans le cou pendant dix secondes.",
+                "Murmure-moi trois choses que tu aimes chez mon corps.",
+                "Tiens mon visage entre tes mains et dis-moi ce que tu as envie de faire de mes lèvres.",
+                "Fais-moi un massage lent du dos pendant deux minutes, en silence.",
+                "Danse très près de moi, sans me toucher, pendant toute une chanson.",
+                "Passe doucement tes doigts dans mes cheveux et chuchote-moi ce que ça te fait.",
+                "Bande-moi les yeux avec une écharpe et fais-moi deviner où tu m’embrasses.",
+                "Annonce-moi à l’avance où tu vas m’embrasser, puis fais-le lentement.",
+                "Raconte-moi en détail notre meilleur baiser.",
+                "Mets une musique sensuelle et fais-moi une danse privée de trente secondes.",
+                "Effleure mon bras avec tes lèvres, de la main jusqu’à l’épaule.",
+                "Dis-moi à l’oreille, avec ta voix la plus basse, ce que tu aurais envie de faire ce soir.",
+                "Retire-moi un vêtement de ton choix, doucement, en me regardant dans les yeux.",
+                "Caresse mon visage du bout des doigts, les yeux fermés, comme pour me redécouvrir.",
+                "Assieds-toi près de moi et embrasse-moi comme si on était seuls au monde.",
+                "Passe tes mains dans mon dos et attire-moi tout près, sans un mot.",
+                "Embrasse chacun de mes doigts, un par un.",
+                "Joue à « chaud/froid » : embrasse-moi et je dois deviner où tu iras ensuite.",
+                "Ferme les yeux et laisse-moi t’embrasser dans le cou, puis dis-moi si tu veux que je continue.",
+                "Écris du bout du doigt ta phrase la plus coquine dans la paume de ma main.",
+                "Fais-moi un strip-tease version élégante, à ton rythme et dans tes limites.",
+                "Choisis un morceau de ma tenue à enlever, et je choisis le tien.",
+                "Donne-moi un baiser qui dure au moins trente secondes, sans te retenir.",
+                "Dis-moi comment tu voudrais que je t’embrasse, et montre-moi sur ma main.",
+                "Prends mon visage et dis-moi, sans détour, ce qui te plaît le plus en moi ce soir.",
+                "Prends-moi par la main et emmène-moi vers l’endroit de la maison que tu choisis.",
+                "Baisse la lumière ou allume une bougie et dis-moi pourquoi tu aimes cette ambiance.",
+                "Dis-moi à voix basse trois mots qui te font envie.",
+                "Pose ta main dans mon dos et sens ma respiration pendant une minute.",
+                "Chuchote-moi ce que tu aimes sentir quand je te touche, sans me regarder.",
+                "Embrasse mon front, puis mon nez, puis chaque joue, et enfin mes lèvres.",
+                "Sers-moi un verre ou un thé en me regardant d’une façon qui en dit long.",
+                "Murmure mon prénom comme tu le dis quand tu penses à moi.",
+                "Pose ta tête sur mon torse et écoute mon cœur pendant une minute.",
+                "Déboutonne lentement ma chemise ou ouvre une fermeture, et arrête-toi quand tu veux.",
+                "Prends mon visage, approche-toi tout près et n’embrasse-moi qu’après dix secondes.",
+                "Tiens-moi par la nuque et dis-moi ce que tu as envie de faire de moi ce soir.",
+                "Fais-moi un massage de pieds de trois minutes.",
+                "Propose-moi trois idées de moments sensuels, et je choisis celle de ce soir.",
+                "Laisse-moi te masser la nuque pendant une minute, les yeux fermés.",
+                "Envoie-moi un vocal très bas que je dois écouter seul(e).",
+                "Écris trois mots coquins sur un papier et glisse-le dans ma poche.",
+                "Mime un baiser dans les airs, puis donne-le pour de vrai.",
+                "Joue à pile ou face : pile, tu m’embrasses où je veux ; face, je t’embrasse où tu veux.",
+                "Prends ma main dans la tienne et dis-moi ce dont tu as envie, là, maintenant.",
+                "Choisis une crème ou un parfum et applique-le doucement sur mes mains ou mon cou.",
+                "Souffle doucement sur mon cou et observe ma réaction.",
+                "Dis-moi ce que tu aimerais que je porte demain, et pourquoi.",
+                "Embrasse mes épaules en descendant jusqu’au coude.",
+                "Allonge-toi à côté de moi, sans bouger, et chuchote ce que tu ressens pendant une minute.",
+                "Pose ton front contre le mien et respire au même rythme que moi pendant trente secondes.",
+                "Ajuste mon col ou mes cheveux très lentement, en me disant des mots doux.",
+                "Fais-moi sentir ton envie sans un mot, avec un regard soutenu de dix secondes.",
+                "Choisis une chanson qui donne envie de se rapprocher et dansons-la serrés.",
+                "Termine la phrase « Ce soir, j’ai envie que… » sans filtre, dans les limites qui te conviennent.",
+                "Approche tes lèvres de mon oreille et raconte-moi ta fantaisie la plus douce.",
+                "Pose une main sur mon cœur et dis-moi ce que ça te fait de le sentir battre vite.",
+                "Prends dix secondes pour me regarder de la tête aux pieds, puis dis-moi ce qui t’attire le plus.",
+                "Fais-moi un massage du cuir chevelu, très lent, en me disant des mots doux.",
+                "Joue un(e) inconnu(e) qui me séduit dans un bar, pendant deux minutes.",
+                "Commence à voix basse une histoire sensuelle dont je dois inventer la suite.",
+                "Embrasse-moi, une main sur ma joue et l’autre dans mon dos, comme au cinéma.",
+                "Murmure-moi trois choses que tu aimerais qu’on fasse pendant un week-end sans interruption.",
+                "Fais-moi sentir, sans parler, que tu es heureux(se) de m’avoir près de toi.",
+                "Fais courir ton doigt le long de mon bras et devine ma zone la plus sensible.",
+                "Regarde-moi dix secondes sans rien dire, puis dis-moi à quoi tu penses.",
+                "Chuchote-moi en trois mots ce que tu veux qu’on fasse ce soir.",
+                "Dis-moi ce que j’ai de plus sexy à tes yeux, sans rire.",
+                "Installe-toi près de moi sur le canapé et dis-moi ce que tu aimerais qu’on fasse dans l’heure qui suit.",
+                "Caresse mes mains en me racontant ce que tu as aimé aujourd’hui.",
+                "Laisse-moi t’embrasser dans le cou pendant que tu me racontes ta journée.",
+                "Montre-moi ton plus beau sourire, puis dis-moi ce qui le provoque.",
+                "Pose tes lèvres près de mon oreille et dis-moi un compliment que tu n’as jamais dit.",
+                "Embrasse-moi à l’endroit de mon choix, mais en prenant ton temps.",
+                "Reste debout contre moi, dos contre torse, et respire avec moi pendant une minute.",
+                "Annonce chaque endroit où tu as envie de m’embrasser ce soir, puis fais-le un par un.",
+                "Dis-moi la phrase la plus romantique que tu aies jamais pensée pour moi.",
+                "Mets-moi un écouteur et laisse-moi te dire ce que cette chanson m’évoque pour nous.",
+                "Dis « stop » ou « encore » après chaque baiser que je te donne pendant une minute.",
+                "Prends-moi dans tes bras et balance-moi doucement, comme dans un slow.",
+                "Raconte-moi la scène de film la plus sensuelle à tes yeux, sans le titre, et je devine.",
+                "Dis-moi ce que tu veux qu’on se promette pour ce week-end.",
+                "Choisis un geste tendre que tu n’as jamais osé faire et fais-le maintenant.",
+                "Joue à « devine où je veux t’embrasser » : je donne trois indices, tu trouves.",
+                "Termine la phrase : « Ce que je préfère quand tu m’embrasses, c’est… »."
+            ]
+        }
+    }
+
+}

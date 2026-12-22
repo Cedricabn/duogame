@@ -375,6 +375,21 @@
   }
   .ttt-winner-choice .lbl{ font-size:11px; letter-spacing:.1em; text-transform:uppercase; color:var(--cream-dim); margin-bottom:10px; }
   .ttt-winner-choice .choice-row{ justify-content:flex-start; }
+  .ttt-punishment-overlay{
+    position:fixed; inset:0; z-index:240; display:none; align-items:center; justify-content:center;
+    padding:20px; background:rgba(39,34,58,.42); backdrop-filter:blur(8px); -webkit-backdrop-filter:blur(8px);
+  }
+  .ttt-punishment-overlay.open{ display:flex; animation:fadeIn .22s ease both; }
+  .ttt-punishment-popup{
+    width:100%; max-width:430px; padding:26px; border-radius:24px;
+    background:#fff; border:1px solid rgba(89,77,125,.14); box-shadow:0 28px 80px -30px rgba(39,34,58,.42);
+  }
+  .ttt-punishment-popup h3{ margin:0 0 8px; font-family:'Fraunces',serif; font-size:25px; }
+  .ttt-punishment-popup p{ margin:0 0 20px; color:var(--cream-dim); font-size:13px; }
+  .ttt-punishment-prompt{ display:none; margin:0 0 18px; font-family:'Fraunces',serif; font-size:21px; line-height:1.35; color:var(--ink); }
+  .ttt-punishment-answers{ display:none; }
+  .ttt-punishment-answers .answers{ gap:10px; margin-top:12px; }
+  .ttt-punishment-answers .answer-box{ padding:12px; }
 
   @keyframes rise{ from{ opacity:0; transform:translateY(14px);} to{ opacity:1; transform:translateY(0);} }
   @keyframes fadeIn{ from{ opacity:0; transform:translateY(6px);} to{ opacity:1; transform:translateY(0);} }
@@ -1088,8 +1103,7 @@
         <div class="lbl" id="tttWinnerChoiceLabel"></div>
         <div class="choice-row">
           <button class="nav-btn primary" id="tttPickThemeBtn">Choisir le prochain thème</button>
-          <button class="nav-btn primary" id="tttPickHardBtn">Passer Action/Vérité en Hard 🔥</button>
-          <button class="nav-btn primary" id="tttPickSoftBtn">Passer Action/Vérité en Soft</button>
+          <button class="nav-btn primary" id="tttPunishBtn">Faire subir Action ou Vérité au perdant</button>
         </div>
       </div>
 
@@ -1099,6 +1113,32 @@
     </div>
 
   </section>
+
+  <div class="ttt-punishment-overlay" id="tttPunishmentOverlay" aria-hidden="true">
+    <div class="ttt-punishment-popup" role="dialog" aria-modal="true" aria-labelledby="tttPunishmentTitle">
+      <h3 id="tttPunishmentTitle">Action ou Vérité ?</h3>
+      <p id="tttPunishmentCopy">Choisis si tu veux une Action ou une Vérité. Le niveau Soft ou Hard sera tiré au hasard.</p>
+      <div class="ttt-punishment-prompt" id="tttPunishmentPrompt"></div>
+      <div class="choice-row" id="tttPunishmentChoice">
+        <button class="nav-btn primary" id="tttChooseTruthBtn">Vérité</button>
+        <button class="nav-btn primary" id="tttChooseActionBtn">Action</button>
+      </div>
+      <div class="ttt-punishment-answers" id="tttPunishmentAnswers">
+        <div class="answers">
+          <div class="answer-box a">
+            <span class="answer-status" id="tttTruthStatusA"></span>
+            <div class="answer-name" id="tttTruthNameA"></div>
+            <div id="tttTruthSlotA"></div>
+          </div>
+          <div class="answer-box b">
+            <span class="answer-status" id="tttTruthStatusB"></span>
+            <div class="answer-name" id="tttTruthNameB"></div>
+            <div id="tttTruthSlotB"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
 
   <div class="chat-overlay" id="chatOverlay" aria-hidden="true">
     <div class="chat-panel" role="dialog" aria-modal="true" aria-labelledby="chatTitle">
@@ -1132,6 +1172,10 @@
 </div>
 
 <script>
+
+@php
+  $duoQuestionCatalog = json_decode(file_get_contents(resource_path('data/duo_question_catalog.json')), true);
+@endphp
 
 (function(){
   const THEMES = [
@@ -1296,56 +1340,9 @@
     }
   ];
 
-  const QUESTIONS = [];
-  THEMES.forEach(t => t.questions.forEach(q => QUESTIONS.push({theme:t.key, label:t.label, tagClass:t.tagClass, text:q})));
-
-  const DYNAMIC_QUESTION_TOPICS = {
-    origine:["nos premiers messages","notre première vraie conversation","le jour de notre rencontre","notre premier fou rire","la première impression que l'on s'est faite","les débuts de notre histoire","notre premier rendez-vous","le moment où on s'est rapprochés","nos petits rituels du début","la première fois qu'on s'est manqué","ce qui nous a donné envie de nous revoir","notre première photo ensemble","une surprise de nos débuts","les choses qui nous ont fait rire","la musique de cette période","les lieux qui comptent dans notre histoire","la façon dont notre lien a grandi","les premières fois qu'on a osé se confier","les détails qu'on avait remarqués l'un chez l'autre","les souvenirs qui nous ressemblent"],
-    profond:["la façon dont tu te sens aimé(e)","ce qui te rassure quand tu doutes","tes besoins quand tu traverses une période difficile","les moments où tu te sens vraiment compris(e)","ce qui t'aide à te sentir en sécurité","les émotions que tu exprimes difficilement","ta façon de demander du soutien","les petites choses qui te touchent profondément","ce que tu aimerais pouvoir dire sans filtre","les qualités que tu veux faire grandir","ce qui te rend fier/fière de toi","la manière dont tu imagines une relation équilibrée","tes limites et la façon de les respecter","les moments de silence à deux","ta façon de recevoir de l'affection","ce qui te donne confiance en nous","les choses que tu aimerais mieux comprendre chez toi","les gestes qui t'aident à te sentir écouté(e)","les changements que tu aimerais vivre","ce qui te fait te sentir pleinement toi-même"],
-    ombres:["les sujets qu'on évite parfois","les malentendus qui reviennent","les choses difficiles à exprimer avec douceur","les moments où tu as besoin de prendre du recul","les petites frustrations du quotidien","les façons de réparer après un désaccord","les différences qu'on apprend à accepter","les limites qui te semblent importantes","les attentes que tu n'oses pas toujours formuler","les habitudes qu'on pourrait faire évoluer","les peurs qui influencent tes réactions","les choses que tu aimerais clarifier","la meilleure façon de traverser un conflit","les moments où tu te sens incompris(e)","les compromis qui te semblent justes","les sujets qui demandent plus de délicatesse","les signes qui montrent que tu as besoin d'écoute","les choses que tu aimerais laisser derrière toi","la façon dont on peut se parler avec respect","ce qui t'aiderait à te sentir libre de dire non"],
-    engagement:["notre vision d'une relation solide","les engagements qui comptent pour toi","la confiance au quotidien","la façon de prendre des décisions à deux","les projets que l'on aimerait construire","la place de l'indépendance dans notre couple","les traditions qu'on pourrait créer","la manière de se soutenir dans les périodes chargées","les valeurs qu'on veut partager","les objectifs qui nous motivent ensemble","la façon dont on imagine notre avenir","l'équilibre entre nos envies personnelles et communes","les gestes qui montrent qu'on forme une équipe","les limites qui protègent notre relation","les habitudes qui nourrissent la confiance","les étapes qu'on aimerait franchir ensemble","la manière de gérer les imprévus","les rêves qu'on pourrait rendre concrets","les conversations à avoir avant une grande décision","la définition du bonheur à deux"],
-    desir:["les gestes tendres que tu préfères","les compliments qui te font du bien","les moments où tu te sens le plus proche de moi","la façon dont tu aimes recevoir de l'affection","les petites attentions qui créent une étincelle","les ambiances qui te mettent à l'aise","la tendresse dans les gestes du quotidien","les façons de se séduire encore","les moments où tu te sens désiré(e) et respecté(e)","les rendez-vous qui te donnent envie de te rapprocher","les détails qui rendent un moment spécial","la confiance dans l'intimité","les mots doux que tu aimerais entendre","les façons de prendre son temps à deux","les gestes qui expriment le mieux ton affection","les limites qui rendent l'intimité confortable","les souvenirs romantiques qui te font sourire","les petites surprises qui te plaisent","la manière de parler de ses envies avec bienveillance","les signes qui t'aident à te sentir en confiance"],
-    intime:["les envies que tu aimerais partager sans pression","les façons de créer un moment complice","les mots qui t'aident à exprimer tes limites","les gestes qui te font te sentir écouté(e)","les idées de rendez-vous rien qu'à deux","les choses nouvelles que tu aimerais découvrir ensemble","la façon de demander ou donner son accord","les ambiances où tu te sens pleinement à l'aise","les sujets intimes dont tu aimerais parler doucement","les façons de rendre un moment plus tendre","les attentions qui te font te sentir désiré(e)","les expériences à deux qui t'intriguent","la confiance quand on partage ses envies","les gestes qui te font te sentir respecté(e)","les moments où tu préfères simplement de la tendresse","les petites choses qui renforcent votre complicité","la façon de dire oui, non ou pas maintenant","les surprises romantiques que tu aimerais recevoir","les limites qui te permettent de profiter du moment","les envies que tu aimerais explorer à ton rythme"],
-    avenir:["les voyages dont tu rêves","les projets personnels que tu veux réaliser","les endroits où tu aimerais vivre une aventure","les traditions que tu voudrais créer","les choses à apprendre ensemble","les expériences que tu veux vivre avant la fin de l'année","les objectifs qui te tiennent à cœur","les rêves que tu n'as pas encore racontés","les habitudes que tu aimerais construire","les prochaines étapes de ta vie","les souvenirs que tu veux encore créer","les façons de rendre le quotidien plus joyeux","les activités que tu voudrais découvrir à deux","les changements qui te feraient du bien","les projets qui te donnent de l'énergie","les journées idéales que tu imagines","les personnes qui t'inspirent","les surprises que tu aimerais organiser","les petits défis qu'on pourrait relever ensemble","la manière dont tu souhaites évoluer"]
-  };
-  const QUESTION_MOMENTS = [
-    "à notre prochain rendez-vous","autour d'un café","pendant une promenade","un soir où l'on a le temps",
-    "en tête-à-tête","lors d'un prochain week-end","après une journée bien remplie","sans se presser",
-    "en se promenant","lors d'un dîner tranquille","pendant un trajet à deux","un dimanche au calme",
-    "quand on aura envie de se retrouver","lors d'une soirée sans téléphone","en partageant un bon repas",
-    "à la prochaine occasion","lors d'une petite escapade","quand on se sentira tous les deux disponibles"
-  ];
-
-  function generateQuestionPool(){
-    const frames = [
-      (topic,moment) => `Si on prenait le temps d'aborder ${topic} ${moment}, qu'aurais-tu envie de me raconter ?`,
-      (topic,moment) => `Quelle question sur ${topic} aimerais-tu qu'on explore ensemble ${moment} ?`,
-      (topic,moment) => `Qu'aimerais-tu que je découvre à travers ${topic} ${moment} ?`,
-      (topic) => `Qu'aimerais-tu que je comprenne mieux concernant ${topic} ?`,
-      (topic,moment) => `Qu'aimerais-tu partager avec moi concernant ${topic} ${moment} ?`,
-      (topic,moment) => `Quelle chose aimerais-tu qu'on essaie ensemble en lien avec ${topic} ${moment} ?`,
-      (topic,moment) => `Qu'aimerais-tu que je découvre sur ${topic} ${moment} ?`,
-      (topic,moment) => `Quelle expérience aimerais-tu vivre ensemble ${moment}, en lien avec ${topic} ?`,
-      (topic,moment) => `Comment aimerais-tu qu'on aborde ${topic} ${moment} ?`,
-      (topic) => `Quel petit pas nous aiderait à avancer sur ${topic} ?`,
-      (topic) => `Qu'est-ce qui te semble le plus important à partager sur ${topic} ?`
-    ];
-    const generated = [];
-    Object.entries(DYNAMIC_QUESTION_TOPICS).forEach(([theme, topics]) => {
-      const themeInfo = THEMES.find(item => item.key === theme);
-      topics.forEach(topic => QUESTION_MOMENTS.forEach(moment => {
-        frames.forEach(frame => generated.push({
-          theme,
-          label:themeInfo.label,
-          tagClass:themeInfo.tagClass,
-          text:frame(topic,moment)
-        }));
-      }));
-    });
-    const unique = new Map();
-    [...QUESTIONS,...generated].forEach(question => unique.set(question.text, question));
-    return Array.from(unique.values());
-  }
+  const QUESTION_CATALOG = @json($duoQuestionCatalog['items']);
+  const QUESTIONS = QUESTION_CATALOG;
+  const PROMPT_CATALOG = @json($duoQuestionCatalog['prompts']);
 
   function shuffle(list){
     const result = list.slice();
@@ -1357,8 +1354,7 @@
   }
 
   function buildQuestionDeck(count){
-    const pool = generateQuestionPool();
-    const byTheme = new Map(THEMES.map(theme => [theme.key, shuffle(pool.filter(q => q.theme === theme.key))]));
+    const byTheme = new Map(THEMES.map(theme => [theme.key, shuffle(QUESTION_CATALOG.filter(q => q.theme === theme.key))]));
     const deck = [];
     while(deck.length < count){
       let added = false;
@@ -1401,116 +1397,10 @@
     return Array.isArray(session.questions) && session.questions.length ? session.questions.length : QUESTIONS.length;
   }
 
-  const TRUTHS_SOFT_BASE = [
-    "Quelle est la chose la plus étrange que tu trouves attachante chez moi ?",
-    "Quel jour, cette semaine, tu as le plus pensé à moi sans raison particulière ?",
-    "Quel est ton pire mensonge tout doux pour me faire plaisir (\"non non, c'est délicieux\") ?",
-    "Si tu devais me choisir un deuxième prénom, ce serait lequel ?",
-    "Quelle est la chose que je fais et que tu trouves plus drôle que moi je ne le crois ?",
-    "Quel est ton souvenir le plus embarrassant devant moi ?",
-    "Quelle est la dernière chose que tu as apprise sur moi qui t'a surpris(e) ?",
-    "Si on devait fonder un mini-club juste tous les deux, ce serait autour de quoi ?",
-    "Quelle chose du quotidien deviendrait insupportable sans moi à côté ?",
-    "Quel est ton talent caché que je ne connais peut-être pas encore ?",
-    "Quelle habitude de couple aimerais-tu qu'on ajoute à notre liste ?",
-    "Quel est le compliment que tu te fais à toi-même en secret ?",
-    "Quelle photo de toi tu détestes mais que j'adore ?",
-    "Quel est le petit mensonge que tu m'as raconté et que tu regrettes un peu ?",
-    "Si tu devais résumer notre semaine en un emoji, ce serait lequel ?"
-  ];
-
-  const ACTIONS_SOFT_BASE = [
-    "Fais une déclaration d'amour en changeant ta voix (robot, star de cinéma, présentateur météo, à toi de choisir).",
-    "Trouve trois points communs entre nous en moins de 20 secondes.",
-    "Fais-moi un dessin express de nous deux sur un bout de papier ou dans les airs.",
-    "Raconte-moi ta version de notre premier vrai fou rire ensemble.",
-    "Invente un petit surnom rigolo pour moi, là, maintenant.",
-    "Mime ton émotion préférée quand tu me vois arriver.",
-    "Fais-moi un compliment en langage soutenu, comme si on était au 18e siècle.",
-    "Propose une activité qu'on n'a jamais faite ensemble et qu'on essaie ce mois-ci.",
-    "Chante ou fredonne la chanson qui te fait le plus penser à nous.",
-    "Raconte un souvenir gênant de ton enfance que je ne connais pas encore.",
-    "Fais-moi deviner un film ou une série juste en mimant une scène.",
-    "Décris, en 15 secondes chrono, ton moment préféré de la semaine avec moi.",
-    "Improvise un petit poème de deux lignes sur nous, même si c'est nul.",
-    "Fais-moi la liste de trois choses que tu changerais dans notre appartement/notre routine, version fun.",
-    "Propose un défi léger qu'on relève ensemble avant la fin de la semaine."
-  ];
-
-  const TRUTHS_HARD_BASE = [
-    "Quelle est la pensée la plus interdite que tu aies eue à mon sujet cette semaine ?",
-    "Si tu devais réécrire notre dernière nuit ensemble, qu'est-ce que tu changerais ?",
-    "Quel est le message le plus osé que tu aies tapé et jamais envoyé ?",
-    "Quelle partie de mon corps tu regardes le plus quand je ne m'en rends pas compte ?",
-    "Sur une échelle de 1 à 10, à quel point as-tu envie de moi là, maintenant ?",
-    "Quel est le scénario que tu rejoues le plus souvent dans ta tête ?",
-    "Qu'est-ce qui te retient le plus de me dire tes envies les plus osées ?",
-    "Quelle est la tenue (ou l'absence de tenue) qui te rend fou/folle chez moi ?",
-    "Raconte le moment où tu as eu le plus de mal à te contrôler devant moi.",
-    "Quel est le mot ou le son que je fais qui t'excite le plus ?",
-    "Si je te donnais carte blanche pour cette nuit, tu commencerais par où ?",
-    "Quelle limite n'as-tu jamais osé me proposer de repousser ?",
-    "Quel est ton fantasme récurrent que tu n'as encore jamais partagé avec moi ?",
-    "Quel souvenir de nous rejoues-tu quand tu es seul(e) et que tu penses à moi ?",
-    "Qu'est-ce qui te ferait perdre tout contrôle si je le faisais là, maintenant ?"
-  ];
-
-  const ACTIONS_HARD_BASE = [
-    "Guide ma main vers l'endroit où tu as le plus envie d'être touché(e) en ce moment.",
-    "Chuchote-moi à l'oreille, sans filtre, ce que tu as envie qu'on fasse ce soir.",
-    "Embrasse-moi comme si c'était la toute première fois.",
-    "Enlève un vêtement de mon choix, lentement.",
-    "Laisse-moi t'embrasser où je veux pendant 30 secondes, sans bouger.",
-    "Décris à voix haute, en détail, ta position préférée avec moi.",
-    "Trace du doigt un chemin lent depuis mon oreille jusqu'à ma clavicule.",
-    "Montre-moi, sans un mot, ton geste préféré pour commencer une soirée à deux.",
-    "Assieds-toi face à moi, très proche, et regarde-moi dans les yeux pendant une minute complète.",
-    "Chuchote la fin de ta phrase la plus coquine, celle que tu n'as jamais terminée.",
-    "Choisis un endroit de la pièce et emmène-moi là pour le reste de la soirée.",
-    "Décris, geste à l'appui, comment tu aimes être déshabillé(e).",
-    "Fais-moi languir : approche-toi, puis arrête-toi à un souffle de mes lèvres pendant 10 secondes.",
-    "Envoie-moi maintenant, par message, la phrase la plus explicite que tu oses écrire.",
-    "Propose-moi un « oui » ou un « défi » pour la suite de la nuit, et tiens ta promesse."
-  ];
-
-  function buildPromptPool(base, generated){
-    return Array.from(new Set([...base,...generated]));
-  }
-
-  function generateTruthPool(themes){
-    const topics = themes.flatMap(theme => DYNAMIC_QUESTION_TOPICS[theme]);
-    return topics.flatMap(topic => QUESTION_MOMENTS.flatMap(moment => [
-      `Qu'aurais-tu envie de me raconter sur ${topic} ${moment} ?`,
-      `Quelle est ta pensée la plus sincère à propos de ${topic} ${moment} ?`,
-      `Quelle question aimerais-tu me poser sur ${topic} ${moment} ?`
-    ]));
-  }
-
-  const ACTION_TASKS = [
-    "un compliment que tu n'as pas encore osé me faire","un souvenir drôle de nous","une chanson qui te met de bonne humeur",
-    "trois choses que tu apprécies chez moi","une activité qu'on devrait tester ensemble","un mini-poème sur notre duo",
-    "une imitation gentille de moi","un rendez-vous surprise à petit budget","une qualité que tu admires chez toi",
-    "un souvenir d'enfance amusant","une idée pour rendre notre semaine plus fun","une histoire en trois phrases sur nous",
-    "un surnom qui nous ferait rire","un film qui résume notre énergie","un rêve de voyage à deux",
-    "une danse improvisée de dix secondes","une chose nouvelle que tu as apprise récemment","une déclaration façon bande-annonce",
-    "un petit défi créatif à faire ensemble","une attention simple qui ferait plaisir à l'autre"
-  ];
-  const ACTION_STYLES = [
-    "comme un présentateur météo","avec une voix de robot","en moins de vingt secondes","comme dans un vieux film",
-    "sans prononcer le mot « amour »","en exagérant le suspense","avec une rime","en mime silencieux",
-    "comme si tu annonçais une grande nouvelle","avec le plus grand sérieux possible","en mode comédie musicale",
-    "en utilisant seulement trois mots"
-  ];
-  const ACTIONS_SOFT = buildPromptPool(ACTIONS_SOFT_BASE, ACTION_TASKS.flatMap(task => ACTION_STYLES.map(style =>
-    `Fais-moi découvrir ${task} ${style}.`
-  )));
-  const ACTIONS_HARD = buildPromptPool(ACTIONS_HARD_BASE, ACTION_TASKS.flatMap(task => [
-    `Choisis ${task} et partage-le avec moi avec une sincérité totale, uniquement si tu en as envie.`,
-    `Fais ${task} en me regardant dans les yeux, ou passe ton tour si tu préfères.`,
-    `Transforme ${task} en petit moment complice, en demandant d'abord ce qui ferait plaisir à l'autre.`
-  ]));
-  const TRUTHS_SOFT = buildPromptPool(TRUTHS_SOFT_BASE, generateTruthPool(Object.keys(DYNAMIC_QUESTION_TOPICS)));
-  const TRUTHS_HARD = buildPromptPool(TRUTHS_HARD_BASE, generateTruthPool(['profond','intime','desir','ombres']));
+  const ACTIONS_SOFT = PROMPT_CATALOG.soft.action;
+  const ACTIONS_HARD = PROMPT_CATALOG.hard.action;
+  const TRUTHS_SOFT = PROMPT_CATALOG.soft.truth;
+  const TRUTHS_HARD = PROMPT_CATALOG.hard.truth;
 
   function pickRandom(list, used){
     let available = list.map((_, index) => index).filter(index => !used.includes(index));
@@ -1567,7 +1457,8 @@
       sudden:false,
       stealsA:0, stealsB:0,
       lastToast:null,
-      winnerChoiceDone:false
+      winnerChoiceDone:false,
+      punishmentPending:false
     };
   }
 
@@ -1971,6 +1862,7 @@
         session.game = fresh.game || emptyGame();
         lastGameSnapshot = freshGameStr;
         renderGame();
+        renderTttPunishment();
       }
       if(tttChanged){
         session.ttt = fresh.ttt || emptyTtt();
@@ -2522,8 +2414,11 @@
       session.game = s.game || emptyGame();
       lastGameSnapshot = JSON.stringify(session.game);
       renderGame();
+      renderTttPunishment();
+      return true;
     }catch(e){
       alert("Action impossible pour le moment, réessaie.");
+      return false;
     }finally{
       localMutationBusy = false;
     }
@@ -2546,8 +2441,10 @@
       session.ttt = s.ttt || emptyTtt();
       lastTttSnapshot = JSON.stringify(session.ttt);
       renderTtt();
+      return true;
     }catch(e){
       alert("Action impossible pour le moment, réessaie.");
+      return false;
     }finally{
       localMutationBusy = false;
     }
@@ -2608,7 +2505,7 @@
     const picked = pickRandom(pools[poolKey], (usedPrompts[poolKey] || []).slice());
     try{
       editingTruth.clear();
-      await patchGame({
+      return await patchGame({
         choice:type,
         promptType:type,
         promptText:picked.text,
@@ -2693,8 +2590,8 @@
     slot.appendChild(row);
   }
 
-  function renderTruthSlot(letter, key, ta_obj, bothTruthDone){
-    const slot = document.getElementById('truthSlot'+letter);
+  function renderTruthSlot(letter, key, ta_obj, bothTruthDone, slotPrefix='truthSlot', rerender=renderGame){
+    const slot = document.getElementById(slotPrefix+letter);
     const mine = (ta_obj && ta_obj[key]) || '';
     const isMine = key === myRole;
     const isEditing = editingTruth.has(key);
@@ -2882,8 +2779,15 @@
   const tttWinnerChoiceEl = document.getElementById('tttWinnerChoice');
   const tttWinnerChoiceLabelEl = document.getElementById('tttWinnerChoiceLabel');
   const tttPickThemeBtn = document.getElementById('tttPickThemeBtn');
-  const tttPickHardBtn = document.getElementById('tttPickHardBtn');
-  const tttPickSoftBtn = document.getElementById('tttPickSoftBtn');
+  const tttPunishBtn = document.getElementById('tttPunishBtn');
+  const tttPunishmentOverlay = document.getElementById('tttPunishmentOverlay');
+  const tttPunishmentTitle = document.getElementById('tttPunishmentTitle');
+  const tttPunishmentCopy = document.getElementById('tttPunishmentCopy');
+  const tttPunishmentPrompt = document.getElementById('tttPunishmentPrompt');
+  const tttPunishmentChoice = document.getElementById('tttPunishmentChoice');
+  const tttPunishmentAnswers = document.getElementById('tttPunishmentAnswers');
+  const tttChooseTruthBtn = document.getElementById('tttChooseTruthBtn');
+  const tttChooseActionBtn = document.getElementById('tttChooseActionBtn');
   const tttResetBtn = document.getElementById('tttResetBtn');
   const tttSize3Btn = document.getElementById('tttSize3Btn');
   const tttSize4Btn = document.getElementById('tttSize4Btn');
@@ -3018,7 +2922,8 @@
       board: Array(n*n).fill(null), winner:null, line:null, turn: 'a',
       scoreA:0, scoreB:0, scoreTie:0,
       seriesA:0, seriesB:0, seriesWinner:null, seriesRound:1,
-      stealsA:0, stealsB:0, lastToast:null, winnerChoiceDone:false
+      stealsA:0, stealsB:0, lastToast:null,
+      winnerChoiceDone:false, punishmentPending:false
     });
   });
 
@@ -3054,16 +2959,85 @@
 
   tttPickThemeBtn.addEventListener('click', () => {
     activateAppMode('questions');
-    patchTtt({ winnerChoiceDone:true });
+    patchTtt({ winnerChoiceDone:true, punishmentPending:false });
   });
-  tttPickHardBtn.addEventListener('click', () => {
-    patchGame({ mode:'hard' });
-    patchTtt({ winnerChoiceDone:true });
+  function openTttPunishment(){
+    tttPunishmentOverlay.classList.add('open');
+    tttPunishmentOverlay.setAttribute('aria-hidden','false');
+  }
+
+  function closeTttPunishment(){
+    tttPunishmentOverlay.classList.remove('open');
+    tttPunishmentOverlay.setAttribute('aria-hidden','true');
+  }
+
+  function renderTttPunishment(){
+    const t = session.ttt || emptyTtt();
+    const g = session.game || emptyGame();
+    const hasPrompt = t.seriesWinner && t.winnerChoiceDone && g.promptType && g.promptText;
+    const waitingForChoice = t.seriesWinner && t.punishmentPending
+      && myRole !== t.seriesWinner && !g.promptType;
+
+    if(!hasPrompt && !waitingForChoice){
+      closeTttPunishment();
+      return;
+    }
+
+    openTttPunishment();
+    tttPunishmentChoice.style.display = hasPrompt ? 'none' : 'flex';
+    tttPunishmentCopy.style.display = hasPrompt ? 'none' : '';
+    tttPunishmentPrompt.style.display = hasPrompt ? 'block' : 'none';
+    tttPunishmentAnswers.style.display = hasPrompt && g.promptType === 'truth' ? 'block' : 'none';
+
+    if(!hasPrompt) return;
+
+    const mode = g.mode === 'hard' ? 'Hard 🔥' : 'Soft';
+    const type = g.promptType === 'truth' ? 'Vérité' : 'Action';
+    tttPunishmentTitle.textContent = `${type} · ${mode}`;
+    tttPunishmentPrompt.textContent = g.promptText;
+
+    if(g.promptType !== 'truth') return;
+
+    const ta = g.truthAnswers || {a:'', b:''};
+    const bothTruthDone = !!(ta.a && ta.a.trim() && ta.b && ta.b.trim());
+    document.getElementById('tttTruthNameA').textContent = session.nameA;
+    document.getElementById('tttTruthNameB').textContent = session.nameB;
+    document.getElementById('tttTruthStatusA').textContent = ta.a && ta.a.trim() ? (bothTruthDone ? '✓ partagée' : '✓ enregistrée') : '';
+    document.getElementById('tttTruthStatusB').textContent = ta.b && ta.b.trim() ? (bothTruthDone ? '✓ partagée' : '✓ enregistrée') : '';
+    renderTruthSlot('A','a',ta,bothTruthDone,'tttTruthSlot',renderTttPunishment);
+    renderTruthSlot('B','b',ta,bothTruthDone,'tttTruthSlot',renderTttPunishment);
+  }
+
+  async function startTttPunishment(type){
+    const t = session.ttt || emptyTtt();
+    if(!t.seriesWinner) return;
+
+    const loser = t.seriesWinner === 'a' ? 'b' : 'a';
+    const mode = Math.random() < 0.5 ? 'soft' : 'hard';
+    const gamePatched = await patchGame({
+      mode,
+      diceA: loser === 'a' ? 1 : 2,
+      diceB: loser === 'b' ? 1 : 2,
+      choice:null,
+      promptType:null,
+      promptText:null,
+      confirmed:false,
+      truthAnswers:{a:'', b:''}
+    });
+    if(!gamePatched) return;
+
+    const promptPatched = await pickPrompt(type);
+    if(!promptPatched) return;
+
+    const tttPatched = await patchTtt({ winnerChoiceDone:true, punishmentPending:false });
+    if(!tttPatched) return;
+  }
+
+  tttPunishBtn.addEventListener('click', () => {
+    patchTtt({ punishmentPending:true });
   });
-  tttPickSoftBtn.addEventListener('click', () => {
-    patchGame({ mode:'soft' });
-    patchTtt({ winnerChoiceDone:true });
-  });
+  tttChooseTruthBtn.addEventListener('click', () => startTttPunishment('truth'));
+  tttChooseActionBtn.addEventListener('click', () => startTttPunishment('action'));
 
   let lastBuiltTttSize = null;
   let suddenTimerHandle = null;
@@ -3168,27 +3142,34 @@
       const winnerName = t.seriesWinner === 'a' ? session.nameA : session.nameB;
       tttTurnEl.textContent = `${winnerName} remporte la série ${Math.max(t.seriesA,t.seriesB)} - ${Math.min(t.seriesA,t.seriesB)} 🏆`;
       if(!t.winnerChoiceDone){
-        tttWinnerChoiceEl.style.display = 'block';
-        tttWinnerChoiceLabelEl.textContent = myRole === t.seriesWinner
-          ? `Bravo ! À toi de décider la suite :`
-          : `${winnerName} a gagné la série et choisit la suite…`;
-        tttPickThemeBtn.style.display = myRole === t.seriesWinner ? '' : 'none';
-        tttPickHardBtn.style.display = myRole === t.seriesWinner ? '' : 'none';
-        tttPickSoftBtn.style.display = myRole === t.seriesWinner ? '' : 'none';
+        if(myRole === t.seriesWinner){
+          tttWinnerChoiceEl.style.display = 'block';
+          tttWinnerChoiceLabelEl.textContent = `Bravo ! À toi de décider la suite :`;
+          tttPickThemeBtn.style.display = '';
+          tttPunishBtn.style.display = '';
+          closeTttPunishment();
+        } else {
+          tttWinnerChoiceEl.style.display = 'none';
+          if(t.punishmentPending) openTttPunishment();
+          else closeTttPunishment();
+        }
       } else {
         tttWinnerChoiceEl.style.display = 'none';
       }
     } else if(t.winner === 'tie'){
       clearSuddenTimer();
       tttWinnerChoiceEl.style.display = 'none';
+      closeTttPunishment();
       tttTurnEl.textContent = "Match nul, personne ne gagne cette manche.";
     } else if(t.winner === 'X' || t.winner === 'O'){
       clearSuddenTimer();
       tttWinnerChoiceEl.style.display = 'none';
+      closeTttPunishment();
       const wname = t.winner === 'X' ? session.nameA : session.nameB;
       tttTurnEl.textContent = `${wname} gagne cette manche ! 🎉 (${(t.seriesA||0)} - ${(t.seriesB||0)})`;
     } else {
       tttWinnerChoiceEl.style.display = 'none';
+      closeTttPunishment();
       const turnName = t.turn === 'a' ? session.nameA : session.nameB;
       tttTurnEl.textContent = t.turn === myRole
         ? `À toi de jouer, ${turnName} !`
@@ -3196,6 +3177,7 @@
       startSuddenTimerIfNeeded(t);
       if(t.turn !== myRole || !t.sudden) clearSuddenTimer();
     }
+    renderTttPunishment();
   }
 
   (async function tryResume(){

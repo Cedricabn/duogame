@@ -147,4 +147,32 @@ class DuoGameQuestionOrderTest extends TestCase
             ->assertJsonPath('game.questionOrder', [3, 1, 2])
             ->assertJsonPath('game.round', 1);
     }
+
+    public function test_ttt_punishment_pending_state_is_merged(): void
+    {
+        DuoSession::create([
+            'code' => 'TTT123',
+            'ttt' => [
+                'seriesWinner' => 'a',
+                'winnerChoiceDone' => false,
+                'punishmentPending' => false,
+            ],
+        ]);
+
+        $this->postJson('/session/TTT123/ttt', [
+            'patch' => ['punishmentPending' => true],
+        ])->assertOk()
+            ->assertJsonPath('ttt.seriesWinner', 'a')
+            ->assertJsonPath('ttt.punishmentPending', true);
+
+        $this->postJson('/session/TTT123/ttt', [
+            'patch' => [
+                'winnerChoiceDone' => true,
+                'punishmentPending' => false,
+            ],
+        ])->assertOk()
+            ->assertJsonPath('ttt.seriesWinner', 'a')
+            ->assertJsonPath('ttt.winnerChoiceDone', true)
+            ->assertJsonPath('ttt.punishmentPending', false);
+    }
 }
